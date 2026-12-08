@@ -128,7 +128,7 @@ def article_parts(aid):
     return text, tiles
 
 
-def translate(aid, title, pics=None):
+def translate(aid, title):
     from google import genai  # noqa: F401
     from google.genai import types
     cfg = {**app.DEFAULT, **app.load_cfg()}
@@ -156,8 +156,6 @@ def translate(aid, title, pics=None):
             raise RuntimeError("Gemini tra ve rong.")
         return out
 
-    if pics is not None:
-        pics += pictures(tiles, ask)
     zh = ask(parts[:-1] + [OCR], None)
     found = names_in(zh + text, table)
     must = "Tên riêng có trong bài này (dùng đúng, đủ, không thay bằng tên khác):\n" + "\n".join(f"{z} = {e}" for z, e in found)
@@ -191,34 +189,6 @@ def translate(aid, title, pics=None):
     return f"AION 2 (Đài Loan) - BẢN DỊCH CẬP NHẬT\nNguồn: {VIEW}{aid}\nBản dịch máy, hãy đối chiếu bài gốc.\n\n{out}\n"
 
 
-PICK = """Tìm các HÌNH MINH HOẠ trong ảnh: ảnh chụp màn hình game, ảnh minh hoạ giao diện, tranh nhân vật hoặc ảnh bìa.
-KHÔNG lấy bảng chữ, khung chữ, tiêu đề, biểu tượng nhỏ. Không có thì trả [].
-Trả về JSON: [{"box_2d":[ymin,xmin,ymax,xmax],"vi":"chú thích tiếng Việt thật ngắn, không đặt tên riêng"}] (toạ độ 0-1000)."""
-
-
-def pictures(tiles, ask, limit=4):
-    """-> [(chu thich, JPEG)] cat tu bai goc. Loi o day khong duoc lam hong ban dich."""
-    from PIL import Image
-    from google.genai import types
-    found = []
-    for n, data in enumerate(tiles):
-        try:
-            raw = ask([types.Part.from_bytes(data=data, mime_type="image/jpeg"), PICK], None)
-            im = Image.open(io.BytesIO(data))
-            for item in json.loads(re.search(r"\[.*\]", raw, re.S).group(0)):
-                y0, x0, y1, x1 = item["box_2d"]
-                box = (x0 * im.width // 1000, y0 * im.height // 1000, x1 * im.width // 1000, y1 * im.height // 1000)
-                cut_off = (y0 < 5 and n > 0) or (y1 > 995 and n < len(tiles) - 1)   # hinh bi cat o mep manh
-                if box[2] - box[0] < im.width * 0.5 or box[3] - box[1] < 200 or cut_off:
-                    continue
-                buf = io.BytesIO()
-                im.crop(box).save(buf, "JPEG", quality=88)
-                found.append((tidy(str(item.get("vi", ""))), buf.getvalue()))
-        except Exception as e:
-            print("Bo qua hinh o manh", n + 1, "-", str(e)[:80], flush=True)
-    return found[:limit]
-
-
 def post(webhook, content, name, data, ctype):
     b = "----aion2patchbot"
     body = (f'--{b}\r\nContent-Disposition: form-data; name="payload_json"\r\n\r\n'
@@ -228,17 +198,11 @@ def post(webhook, content, name, data, ctype):
     http(webhook, data=body, headers={"Content-Type": f"multipart/form-data; boundary={b}", "User-Agent": "aion2-patchbot/1.0"})
 
 
-def send(webhook, aid, text, pics=()):
+def send(webhook, aid, text):
     """Gui tom tat + file .txt day du vao kenh Discord."""
     m = re.search(r"TÓM TẮT NHANH.*?(?=\n\n|\Z)", text, re.S | re.I)
     msg = f"📢 **AION 2 TW có bản cập nhật mới**\n<{VIEW}{aid}>\n\n{(m.group(0) if m else '')}"[:1900]
     post(webhook, msg, "aion2_cap_nhat.txt", text.encode("utf-8-sig"), "text/plain; charset=utf-8")
-    for i, (caption, data) in enumerate(pics, 1):
-        time.sleep(1)   # tranh gioi han toc do cua Discord
-        try:
-            post(webhook, f"🖼️ {caption}"[:300], f"minh_hoa_{i}.jpg", data, "image/jpeg")
-        except Exception as e:   # chu da gui roi, khong gui lai ca bai vi mot tam hinh
-            print("Khong gui duoc hinh", i, "-", e, flush=True)
 
 
 def write_txt(aid, text):
@@ -270,10 +234,9 @@ def main(argv):
     for aid, title in reversed(posts):
         if aid in cfg["seen"]:
             continue
-        pics = []
-        text = translate(aid, title, pics)
+        text = translate(aid, title)
         write_txt(aid, text)
-        send(hook, aid, text, pics)
+        send(hook, aid, text)
         cfg["seen"] = (cfg["seen"] + [aid])[-50:]
         save(CFG, cfg)
         print("Da gui:", aid)
