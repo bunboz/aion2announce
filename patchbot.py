@@ -15,7 +15,7 @@ CFG = os.path.join(DIR, "patchbot.json")      # {"webhook": "...", "seen": [...]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "patch_notes")
 HAN = re.compile(r"[㐀-鿿]")
 # Ten da kiem chung (nguoi dung xac nhan, hoac doi chieu questlog ban KR/TW)
-THAI = re.compile(r"[฀-๿]+")
+THAI = re.compile(r"[฀-๿가-힣]+")   # chu Thai / chu Han Quoc lot vao
 # Ten da kiem chung (nguoi dung xac nhan, hoac doi chieu questlog ban KR/TW)
 FIXED = {"劍星": "Gladiator", "守護星": "Templar", "殺星": "Assassin", "弓星": "Ranger", "魔道星": "Sorcerer",
          "精靈星": "Spiritmaster", "治癒星": "Cleric", "護法星": "Chanter", "拳星": "Fighter",
@@ -39,6 +39,10 @@ Quy tắc bắt buộc:
 - Thuật ngữ: Damage Boost, Damage Tolerance, Front Attack, Back Attack, Block, Block Penetration, "khắc ấn" (烙印), "chuyên hóa" (特化).
 - Dịch đủ MỌI mục của bài, kể cả mục sắp cập nhật (COMING SOON) và lịch áp dụng. Ngày viết dạng 16/12/2026.
 - Bỏ phần lưu ý pháp lý cuối bài.
+- Viết CHI TIẾT và DỄ HIỂU, câu ngắn, giọng tự nhiên như người chơi nói với nhau; không dịch kiểu từng chữ.
+  Thay đổi con số thì viết "trước → sau" (ví dụ "hút máu 5% → 7%").
+  Đầu mỗi dòng thay đổi class ghi [BUFF] (mạnh lên), [NERF] (yếu đi) hoặc [ĐỔI] (đổi cách hoạt động, hoặc không rõ mạnh hay yếu).
+  Thuật ngữ khó thì giải thích ngắn trong ngoặc ở lần xuất hiện đầu. Không bịa thêm tác dụng mà bài không nói.
 - Văn bản thuần: mở đầu bằng "TÓM TẮT NHANH" (3-6 gạch đầu dòng), sau đó từng mục có tiêu đề IN HOA; phần class chia theo từng class, mỗi skill một dòng. Không dùng bảng, không markdown.
 
 BẢNG TÊN (chữ Trung = tên Anh):
@@ -63,6 +67,7 @@ def names_in(zh, table):
 def tidy(out):
     """Don chu la con sot: ten chua kiem chung trong ngoac thi ghi ro, khong de ngoac rong."""
     out = re.sub(r"[【\[「《][^】\]」》\n]*[㐀-鿿][^】\]」》\n]*[】\]」》]|\[\s*\]", "(tên xem trong bài gốc)", out)
+    out = out.replace("Ma석", "Manastone").replace("Chén thánh Muspel", "Chalice of Muspel")
     out = THAI.sub("", HAN.sub("", out.replace("หลัง", " sau")))
     return re.sub(r"\b([A-Z][a-z]+) \(\1s?\)", r"\1", out)   # "Gladiator (Gladiator)"
 
@@ -123,7 +128,7 @@ def article_parts(aid):
     return text, tiles
 
 
-def translate(aid, title):
+def translate(aid, title, pics=None):
     from google import genai  # noqa: F401
     from google.genai import types
     cfg = {**app.DEFAULT, **app.load_cfg()}
@@ -151,6 +156,8 @@ def translate(aid, title):
             raise RuntimeError("Gemini tra ve rong.")
         return out
 
+    if pics is not None:
+        pics += pictures(tiles, ask)
     zh = ask(parts[:-1] + [OCR], None)
     found = names_in(zh + text, table)
     must = "Tên riêng có trong bài này (dùng đúng, đủ, không thay bằng tên khác):\n" + "\n".join(f"{z} = {e}" for z, e in found)
@@ -173,7 +180,7 @@ def translate(aid, title):
     for z, e in sorted(table.items(), key=lambda x: -len(x[0])):
         out = out.replace(z, e)
     if HAN.search(out) or THAI.search(out):
-        out = ask(["Trong văn bản tiếng Việt sau còn sót vài chữ Trung hoặc chữ Thái. Thay mỗi cụm đó bằng mô tả tiếng Việt thường "
+        out = ask(["Trong văn bản tiếng Việt sau còn sót vài chữ Trung, Hàn hoặc Thái. Thay mỗi cụm đó bằng mô tả tiếng Việt thường "
                    "(không đặt tên tiếng Anh). Giữ nguyên mọi phần khác, trả về toàn bộ văn bản.\n\n" + out], None)
     if len(HAN.findall(out)) > 15:
         raise RuntimeError("Ban dich con nhieu chu Han, khong gui. Thu lai sau.")
@@ -184,16 +191,54 @@ def translate(aid, title):
     return f"AION 2 (Đài Loan) - BẢN DỊCH CẬP NHẬT\nNguồn: {VIEW}{aid}\nBản dịch máy, hãy đối chiếu bài gốc.\n\n{out}\n"
 
 
-def send(webhook, aid, text):
+PICK = """Tìm các HÌNH MINH HOẠ trong ảnh: ảnh chụp màn hình game, ảnh minh hoạ giao diện, tranh nhân vật hoặc ảnh bìa.
+KHÔNG lấy bảng chữ, khung chữ, tiêu đề, biểu tượng nhỏ. Không có thì trả [].
+Trả về JSON: [{"box_2d":[ymin,xmin,ymax,xmax],"vi":"chú thích tiếng Việt thật ngắn, không đặt tên riêng"}] (toạ độ 0-1000)."""
+
+
+def pictures(tiles, ask, limit=4):
+    """-> [(chu thich, JPEG)] cat tu bai goc. Loi o day khong duoc lam hong ban dich."""
+    from PIL import Image
+    from google.genai import types
+    found = []
+    for n, data in enumerate(tiles):
+        try:
+            raw = ask([types.Part.from_bytes(data=data, mime_type="image/jpeg"), PICK], None)
+            im = Image.open(io.BytesIO(data))
+            for item in json.loads(re.search(r"\[.*\]", raw, re.S).group(0)):
+                y0, x0, y1, x1 = item["box_2d"]
+                box = (x0 * im.width // 1000, y0 * im.height // 1000, x1 * im.width // 1000, y1 * im.height // 1000)
+                cut_off = (y0 < 5 and n > 0) or (y1 > 995 and n < len(tiles) - 1)   # hinh bi cat o mep manh
+                if box[2] - box[0] < im.width * 0.5 or box[3] - box[1] < 200 or cut_off:
+                    continue
+                buf = io.BytesIO()
+                im.crop(box).save(buf, "JPEG", quality=88)
+                found.append((tidy(str(item.get("vi", ""))), buf.getvalue()))
+        except Exception as e:
+            print("Bo qua hinh o manh", n + 1, "-", str(e)[:80], flush=True)
+    return found[:limit]
+
+
+def post(webhook, content, name, data, ctype):
+    b = "----aion2patchbot"
+    body = (f'--{b}\r\nContent-Disposition: form-data; name="payload_json"\r\n\r\n'
+            f'{json.dumps({"content": content, "allowed_mentions": {"parse": []}})}\r\n'
+            f'--{b}\r\nContent-Disposition: form-data; name="files[0]"; filename="{name}"\r\n'
+            f'Content-Type: {ctype}\r\n\r\n').encode() + data + f"\r\n--{b}--\r\n".encode()
+    http(webhook, data=body, headers={"Content-Type": f"multipart/form-data; boundary={b}", "User-Agent": "aion2-patchbot/1.0"})
+
+
+def send(webhook, aid, text, pics=()):
     """Gui tom tat + file .txt day du vao kenh Discord."""
     m = re.search(r"TÓM TẮT NHANH.*?(?=\n\n|\Z)", text, re.S | re.I)
     msg = f"📢 **AION 2 TW có bản cập nhật mới**\n<{VIEW}{aid}>\n\n{(m.group(0) if m else '')}"[:1900]
-    b = "----aion2patchbot"
-    body = (f'--{b}\r\nContent-Disposition: form-data; name="payload_json"\r\n\r\n'
-            f'{json.dumps({"content": msg, "allowed_mentions": {"parse": []}})}\r\n'
-            f'--{b}\r\nContent-Disposition: form-data; name="files[0]"; filename="aion2_cap_nhat.txt"\r\n'
-            f'Content-Type: text/plain; charset=utf-8\r\n\r\n').encode() + text.encode("utf-8-sig") + f"\r\n--{b}--\r\n".encode()
-    http(webhook, data=body, headers={"Content-Type": f"multipart/form-data; boundary={b}", "User-Agent": "aion2-patchbot/1.0"})
+    post(webhook, msg, "aion2_cap_nhat.txt", text.encode("utf-8-sig"), "text/plain; charset=utf-8")
+    for i, (caption, data) in enumerate(pics, 1):
+        time.sleep(1)   # tranh gioi han toc do cua Discord
+        try:
+            post(webhook, f"🖼️ {caption}"[:300], f"minh_hoa_{i}.jpg", data, "image/jpeg")
+        except Exception as e:   # chu da gui roi, khong gui lai ca bai vi mot tam hinh
+            print("Khong gui duoc hinh", i, "-", e, flush=True)
 
 
 def write_txt(aid, text):
@@ -225,9 +270,10 @@ def main(argv):
     for aid, title in reversed(posts):
         if aid in cfg["seen"]:
             continue
-        text = translate(aid, title)
+        pics = []
+        text = translate(aid, title, pics)
         write_txt(aid, text)
-        send(hook, aid, text)
+        send(hook, aid, text, pics)
         cfg["seen"] = (cfg["seen"] + [aid])[-50:]
         save(CFG, cfg)
         print("Da gui:", aid)
