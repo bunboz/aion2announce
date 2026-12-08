@@ -33,17 +33,38 @@ Quy tắc bắt buộc:
 - Tên riêng (class, skill, dungeon, vật phẩm, hiệu ứng, pass, chế độ chơi): CHỈ dùng tên tiếng Anh trong BẢNG TÊN bên dưới.
   Tên không có trong bảng: không được tự đặt tên tiếng Anh và không dịch thành tên riêng; chỉ mô tả bằng tiếng Việt thường (ví dụ "một buff lửa", "pass năng lượng Od mới", "chế độ xâm nhập trong Shugo Festa").
 - Tên pass, tên sự kiện không có trong bảng: bỏ hẳn tên, kể cả trong tiêu đề và trong ngoặc kép (không viết bản dịch của tên đó). Tiêu đề mục dùng đúng tên Anh trong bảng, không dịch tên dungeon.
-- Trong phần class, mỗi dòng có dạng "Tên Skill: nội dung thay đổi". Không thêm nhãn kiểu "Kỹ năng khắc ấn", "chủ động/bị động".
+- Phần class: trình bày đúng theo MẪU CLASS bên dưới. Tên class chỉ viết tiếng Anh (viết "Gladiator", không viết "Đấu sĩ"). Không thêm nhãn kiểu "Kỹ năng khắc ấn", "chủ động/bị động".
 - Mọi chữ Trung có trong bảng (kể cả hiệu ứng như 跌打損傷, 萎縮) PHẢI viết đúng tên Anh tương ứng, không dịch nghĩa. Đọc kỹ tên skill ở cột bên trái từng bảng.
 - Dịch từng dòng một, giữ đúng mọi con số, ngày giờ, PVE hay PVP, tăng hay giảm, thêm hay bỏ. Không tóm lược mất ý, không thêm ý.
 - Thuật ngữ: Damage Boost, Damage Tolerance, Front Attack, Back Attack, Block, Block Penetration, "khắc ấn" (烙印), "chuyên hóa" (特化).
 - Dịch đủ MỌI mục của bài, kể cả mục sắp cập nhật (COMING SOON) và lịch áp dụng. Ngày viết dạng 16/12/2026.
 - Bỏ phần lưu ý pháp lý cuối bài.
 - Viết CHI TIẾT và DỄ HIỂU, câu ngắn, giọng tự nhiên như người chơi nói với nhau; không dịch kiểu từng chữ.
-  Thay đổi con số thì viết "trước → sau" (ví dụ "hút máu 5% → 7%").
-  Đầu mỗi dòng thay đổi class ghi [BUFF] (mạnh lên), [NERF] (yếu đi) hoặc [ĐỔI] (đổi cách hoạt động, hoặc không rõ mạnh hay yếu).
+  Đầu mỗi thay đổi class ghi một nhãn:
+  [BUFF] CHỈ khi con số tăng giảm rõ ràng theo hướng có lợi (sát thương, hút máu, thời gian hiệu ứng có lợi tăng; hồi chiêu, tiêu hao giảm).
+  [NERF] CHỈ khi con số tăng giảm rõ ràng theo hướng bất lợi.
+  [ĐỔI] cho MỌI trường hợp còn lại: đổi hiệu ứng này sang hiệu ứng khác, thêm hoặc bỏ hiệu ứng, sửa lỗi, hình ảnh, âm thanh,
+  vừa có phần lợi vừa có phần hại, hoặc bài không cho con số cũ và mới.
+- Trong bảng gốc, MỖI dòng có mũi tên "→" là một cụm riêng: bên trái mũi tên là "Cũ", bên phải là "Mới".
+  Chuyên hóa số 2 và số 5 là hai cụm khác nhau, mỗi cụm giữ đúng số của nó, không gộp. Đọc cả dòng nối tiếp bắt đầu bằng "→".
+- Thay đổi mà bài cho biết trước và sau (con số hoặc hiệu ứng) thì viết 3 dòng, KHÔNG gộp vào một câu:
+  [BUFF] Ground Smash
+    Mới: hút máu 7%
+    Cũ: hút máu 5%
+  "Mới" chỉ ghi trạng thái mới, "Cũ" chỉ ghi trạng thái cũ. Chỉ nói "tăng X%" mà không có trước/sau thì viết một dòng. Bài không nói trước đó thế nào thì viết một dòng "[ĐỔI] Tên Skill: nội dung", không tự bịa phần Cũ.
+  Một skill có nhiều thay đổi thì mỗi thay đổi một cụm riêng với nhãn riêng.
   Thuật ngữ khó thì giải thích ngắn trong ngoặc ở lần xuất hiện đầu. Không bịa thêm tác dụng mà bài không nói.
-- Văn bản thuần: mở đầu bằng "TÓM TẮT NHANH" (3-6 gạch đầu dòng), sau đó từng mục có tiêu đề IN HOA; phần class chia theo từng class, mỗi skill một dòng. Không dùng bảng, không markdown.
+- Văn bản thuần: mở đầu bằng "TÓM TẮT NHANH" (3-6 gạch đầu dòng), sau đó từng mục có tiêu đề IN HOA; phần class chia theo từng class theo MẪU CLASS. Không dùng bảng, không markdown.
+
+MẪU CLASS (bắt buộc; "Mới" và "Cũ" luôn nằm trên hai dòng riêng, không viết "từ A lên B" trong một câu):
+Gladiator
+[BUFF] Tên Skill: thời gian hiệu ứng
+  Mới: 20 giây
+  Cũ: 10 giây
+[ĐỔI] Tên Skill: chuyên hóa số 2
+  Mới: tàng hình 1 giây
+  Cũ: khiên bằng 10% máu
+[ĐỔI] Tên Skill: sửa lại âm thanh hiệu ứng
 
 BẢNG TÊN (chữ Trung = tên Anh):
 """
@@ -70,6 +91,23 @@ def tidy(out):
     out = out.replace("Ma석", "Manastone").replace("Chén thánh Muspel", "Chalice of Muspel")
     out = THAI.sub("", HAN.sub("", out.replace("หลัง", " sau")))
     return re.sub(r"\b([A-Z][a-z]+) \(\1s?\)", r"\1", out)   # "Gladiator (Gladiator)"
+
+
+def labels(out):
+    """Siet nhan bang code, khong tin AI: BUFF/NERF chi khi Moi/Cu khac nhau dung o con so."""
+    def block(m):
+        label, head, new, old = m.group(1), m.group(2), m.group(3).strip(), m.group(4).strip()
+        if old.lower().startswith("không có"):   # khong co gi de so: gop thanh 1 dong
+            return f"[{label}] {head.split(':')[0]}: {new}"
+        words = lambda s: re.sub(r"[\d.,]+", "#", s.lower())
+        if words(new) != words(old):
+            label = "ĐỔI"
+        return f"[{label}] {head}\n  Mới: {new}\n  Cũ: {old}"
+
+    out = re.sub(r"\[(BUFF|NERF|ĐỔI)\] ([^\n]+)\n[ \t]*Mới:([^\n]*)\n[ \t]*Cũ:([^\n]*)", block, out)
+    out = re.sub(r"(\[(?:BUFF|NERF|ĐỔI)\] [^\n]+)\n[ \t]*Mới:([^\n]*)(?!\n[ \t]*Cũ:)(?=\n|\Z)",
+                 lambda m: f"{m.group(1)}: {m.group(2).strip()}", out)   # chi co "Moi": gop 1 dong
+    return re.sub(r"(?mi)^\[(BUFF|NERF)\](?=[^\n]*(thêm hiệu ứng|bổ sung|thay đổi|chuyển))", "[ĐỔI]", out)
 
 
 def missing_dates(zh, out):
@@ -184,7 +222,7 @@ def translate(aid, title):
         raise RuntimeError("Ban dich con nhieu chu Han, khong gui. Thu lai sau.")
     if missing:
         out += "\n\nCẦN KIỂM TRA LẠI trong bài gốc (có thể thiếu): " + ", ".join(missing)
-    out = tidy(out)
+    out = labels(tidy(out))
     out = re.sub(r"(?mi)^(\s*-?\s*)Kỹ năng (chủ động/bị động|khắc ấn)\s+(?=[A-Z(])", r"\1", out)
     return f"AION 2 (Đài Loan) - BẢN DỊCH CẬP NHẬT\nNguồn: {VIEW}{aid}\nBản dịch máy, hãy đối chiếu bài gốc.\n\n{out}\n"
 
