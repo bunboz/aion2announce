@@ -1,0 +1,33 @@
+name: AION2 TW patch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,22,37,52 11-15 * * 2"   # thu Ba 18:00-23:00 gio Viet Nam
+    - cron: "7 16 * * 2"
+    - cron: "7 2 * * 3"                # sang thu Tu, bat bai dang tre
+permissions:
+  contents: write
+concurrency:
+  group: patch
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python run.py
+        env:
+          APPDATA: ${{ runner.temp }}
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+      - name: Luu danh sach bai da gui
+        if: always()
+        run: |
+          git diff --quiet seen.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "seen" seen.json && git push
