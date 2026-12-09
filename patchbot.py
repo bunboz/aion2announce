@@ -98,7 +98,7 @@ def labels(out):
     def block(m):
         label, head, new, old = m.group(1), m.group(2), m.group(3).strip(), m.group(4).strip()
         if old.lower().startswith("không có"):   # khong co gi de so: gop thanh 1 dong
-            return f"[{label}] {head.split(':')[0]}: {new}"
+            return f"[{label}] {head}: {new}"
         words = lambda s: re.sub(r"[\d.,]+", "#", s.lower())
         if words(new) != words(old):
             label = "ĐỔI"
