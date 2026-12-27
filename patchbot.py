@@ -159,10 +159,14 @@ def skill_names():
 
 
 def item_names():
-    """Ten trang bi (items_db.json, TW/KR/EN tu gamewith TW/KR)."""
+    """Ten trang bi, da, canh, ruong, vat pham (items_db.json + items_extra_db.json)."""
     base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
-    rows = load(os.path.join(base, "items_db.json"), [])
-    return {x["tw"]: x["en"] for x in rows if isinstance(x, dict) and x.get("tw") and x.get("en")}
+    out = {}
+    for fn in ("items_db.json", "items_extra_db.json"):
+        for x in load(os.path.join(base, fn), []):
+            if isinstance(x, dict) and x.get("tw") and x.get("en"):
+                out.setdefault(x["tw"], x["en"])
+    return out
 
 
 def all_names():
