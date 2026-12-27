@@ -1,0 +1,9106 @@
+[
+ {
+  "id": "110120001",
+  "tw": "應龍王巨劍",
+  "kr": "응룡왕의 대검",
+  "en": "Yinglong Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120003",
+  "tw": "盧德萊絕滅刀",
+  "kr": "루드라의 절멸도",
+  "en": "Ludra's Blade of Extinction",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120004",
+  "tw": "守衛者軍團長巨劍",
+  "kr": "가디언 군단장의 대검",
+  "en": "Guardian High Commander Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120005",
+  "tw": "執政官軍團長巨劍",
+  "kr": "아칸 군단장의 대검",
+  "en": "Archon High Commander Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120006",
+  "tw": "閃耀的應龍王巨劍",
+  "kr": "빛나는 응룡왕의 대검",
+  "en": "Splendent Yinglong Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120012",
+  "tw": "精銳守衛者軍團長巨劍",
+  "kr": "정예 가디언 군단장의 대검",
+  "en": "Elite Guardian High Commander Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120013",
+  "tw": "精銳執政官軍團長巨劍",
+  "kr": "정예 아칸 군단장의 대검",
+  "en": "Elite Archon High Commander Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120015",
+  "tw": "被侵蝕的支配者捕食巨劍",
+  "kr": "침식된 지배자의 포식대검",
+  "en": "Eroded Dominator's Devouring Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120017",
+  "tw": "創龍王巨劍",
+  "kr": "창룡왕의 대검",
+  "en": "Genesis Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120019",
+  "tw": "閃耀的創龍王巨劍",
+  "kr": "빛나는 창룡왕의 대검",
+  "en": "Splendent Genesis Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120029",
+  "tw": "熔岩心臟恐懼巨劍",
+  "kr": "용암 심장의 공포대검",
+  "en": "Lava Heart's Terror Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120031",
+  "tw": "守衛者親衛隊長巨劍",
+  "kr": "가디언 친위대장의 대검",
+  "en": "Guardian Praetorian Captain Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120032",
+  "tw": "執政官親衛隊長巨劍",
+  "kr": "아칸 친위대장의 대검",
+  "en": "Archon Praetorian Captain Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120033",
+  "tw": "精銳守衛者親衛隊長巨劍",
+  "kr": "정예 가디언 친위대장의 대검",
+  "en": "Elite Guardian Praetorian Captain Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120034",
+  "tw": "精銳執政官親衛隊長巨劍",
+  "kr": "정예 아칸 친위대장의 대검",
+  "en": "Elite Archon Praetorian Captain Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120035",
+  "tw": "[真]創龍王巨劍",
+  "kr": "[진] 창룡왕의 대검",
+  "en": "[True] Genesis Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120037",
+  "tw": "[真]閃耀的創龍王巨劍",
+  "kr": "[진] 빛나는 창룡왕의 대검",
+  "en": "[True] Splendent Genesis Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120043",
+  "tw": "解放白夜冰霜巨劍",
+  "kr": "해방된 백야의 서리대검",
+  "en": "Liberated White Night's Frost Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120045",
+  "tw": "[真]守衛者親衛隊長巨劍",
+  "kr": "[진] 가디언 친위대장의 대검",
+  "en": "[True] Guardian Praetorian Captain Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110120046",
+  "tw": "[真]執政官親衛隊長巨劍",
+  "kr": "[진] 아칸 친위대장의 대검",
+  "en": "[True] Archon Praetorian Captain Greatsword",
+  "cat": "대검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110130002",
+  "tw": "智慧巨劍",
+  "kr": "지혜의 대검",
+  "en": "Wisdom Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130003",
+  "tw": "聖靈巨劍",
+  "kr": "성령의 대검",
+  "en": "Holy Spirit Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130006",
+  "tw": "幻象巨劍",
+  "kr": "환상의 대검",
+  "en": "Fantasy Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130007",
+  "tw": "死靈巨劍",
+  "kr": "사령의 대검",
+  "en": "Spectral Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130010",
+  "tw": "平靜巨劍",
+  "kr": "평정의 대검",
+  "en": "Tranquility Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130011",
+  "tw": "勇氣巨劍",
+  "kr": "용기의 대검",
+  "en": "Courage Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130012",
+  "tw": "沒落古代神巨劍",
+  "kr": "몰락한 고대신의 대검",
+  "en": "Fallen Ancient God Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130013",
+  "tw": "達人閃耀的奧里哈康巨劍",
+  "kr": "달인의 빛나는 오리하르콘 대검",
+  "en": "Artisan's Splendent Orichalcum Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130015",
+  "tw": "真龍王巨劍",
+  "kr": "진룡왕의 대검",
+  "en": "True Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130016",
+  "tw": "白龍王巨劍",
+  "kr": "백룡왕의 대검",
+  "en": "White Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130017",
+  "tw": "閃耀的真龍王巨劍",
+  "kr": "빛나는 진룡왕의 대검",
+  "en": "Splendent True Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130018",
+  "tw": "閃耀的白龍王巨劍",
+  "kr": "빛나는 백룡왕의 대검",
+  "en": "Splendent White Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130023",
+  "tw": "鳴龍王巨劍",
+  "kr": "명룡왕의 대검",
+  "en": "Wise Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130026",
+  "tw": "守衛者十夫長巨劍",
+  "kr": "가디언 십부장의 대검",
+  "en": "Guardian Decurion Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130027",
+  "tw": "守衛者百夫長巨劍",
+  "kr": "가디언 백부장의 대검",
+  "en": "Guardian Centurion Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130028",
+  "tw": "守衛者千夫長巨劍",
+  "kr": "가디언 천부장의 대검",
+  "en": "Guardian Chiliarch Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130030",
+  "tw": "執政官十夫長巨劍",
+  "kr": "아칸 십부장의 대검",
+  "en": "Archon Decurion Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130031",
+  "tw": "執政官百夫長巨劍",
+  "kr": "아칸 백부장의 대검",
+  "en": "Archon Centurion Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130032",
+  "tw": "執政官千夫長巨劍",
+  "kr": "아칸 천부장의 대검",
+  "en": "Archon Chiliarch Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130033",
+  "tw": "克羅梅德雙手劍",
+  "kr": "크로메데의 양손검",
+  "en": "Kromede Claymore",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130035",
+  "tw": "破裂雙手劍",
+  "kr": "파열의 양손검",
+  "en": "Rupture Claymore",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130036",
+  "tw": "奧拉姆斯巨劍",
+  "kr": "아울라무스의 대검",
+  "en": "Aulamus Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130037",
+  "tw": "憤怒的克羅梅德雙手劍",
+  "kr": "분노한 크로메데의 양손검",
+  "en": "Enraged Kromede Claymore",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130039",
+  "tw": "殘忍無道",
+  "kr": "잔인무도",
+  "en": "Utter Ruthlessness",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130044",
+  "tw": "地面權威",
+  "kr": "지상의 권위",
+  "en": "Earthly Authority",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130045",
+  "tw": "閃耀的鳴龍王巨劍",
+  "kr": "빛나는 명룡왕의 대검",
+  "en": "Splendent Wise Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130047",
+  "tw": "魂魄巨劍",
+  "kr": "혼백의 대검",
+  "en": "Spiritforged Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130060",
+  "tw": "深淵雙手劍",
+  "kr": "심연의 양손검",
+  "en": "Abyssal Claymore",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130085",
+  "tw": "苦惱的巴卡爾摩雙手劍",
+  "kr": "고뇌하는 바카르마의 양손검",
+  "en": "Anguished Bakarma Claymore",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130087",
+  "tw": "天龍王巨劍",
+  "kr": "천룡왕의 대검",
+  "en": "Heavenly Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130089",
+  "tw": "閃耀的天龍王巨劍",
+  "kr": "빛나는 천룡왕의 대검",
+  "en": "Splendent Heavenly Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130110",
+  "tw": "納特哈拉雙手劍",
+  "kr": "나트하라의 양손검",
+  "en": "Nathara Claymore",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130112",
+  "tw": "玄龍王巨劍",
+  "kr": "현룡왕의 대검",
+  "en": "Obsidian Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130114",
+  "tw": "閃耀的玄龍王巨劍",
+  "kr": "빛나는 현룡왕의 대검",
+  "en": "Splendent Obsidian Dragon Lord Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130120",
+  "tw": "飛翔的守護者雙手劍",
+  "kr": "비상하는 데바의 양손검",
+  "en": "Soaring Daeva Claymore",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130121",
+  "tw": "玄祕巨劍",
+  "kr": "신비의 대검",
+  "en": "Mystic Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130122",
+  "tw": "救援巨劍",
+  "kr": "구원의 대검",
+  "en": "Salvation Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130123",
+  "tw": "悲嘆巨劍",
+  "kr": "비탄의 대검",
+  "en": "Lament Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130124",
+  "tw": "詛咒巨劍",
+  "kr": "저주의 대검",
+  "en": "Cursed Greatsword",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110130129",
+  "tw": "亞提埃爾雙手劍",
+  "kr": "아티엘의 양손검",
+  "en": "Atiel Claymore",
+  "cat": "대검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110140002",
+  "tw": "元老巨劍",
+  "kr": "원로의 대검",
+  "en": "Elder Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140003",
+  "tw": "神殿守護者巨劍",
+  "kr": "신전 수호자의 대검",
+  "en": "Temple Guardian Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140004",
+  "tw": "幻影巨劍",
+  "kr": "환영의 대검",
+  "en": "Illusion Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140006",
+  "tw": "遺物發現者巨劍",
+  "kr": "유물 발견자의 대검",
+  "en": "Relic Collector Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140007",
+  "tw": "實利主義者巨劍",
+  "kr": "실리주의자의 대검",
+  "en": "Pragmatist Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140008",
+  "tw": "破壞巨劍",
+  "kr": "파괴의 대검",
+  "en": "Destruction Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140009",
+  "tw": "防衛兵巨劍",
+  "kr": "방위병의 대검",
+  "en": "Defender Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140010",
+  "tw": "呢喃忘卻巨劍",
+  "kr": "속삭이는 망각의 대검",
+  "en": "Whispering Oblivion Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140011",
+  "tw": "求血巨劍",
+  "kr": "피를 부르는 대검",
+  "en": "Bloodthirsty Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140012",
+  "tw": "匠人閃耀的奧里哈康巨劍",
+  "kr": "장인의 빛나는 오리하르콘 대검",
+  "en": "Expert's Splendent Orichalcum Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140013",
+  "tw": "達人奧里哈康巨劍",
+  "kr": "달인의 오리하르콘 대검",
+  "en": "Artisan's Orichalcum Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140022",
+  "tw": "赤剛玉巨劍",
+  "kr": "붉은 강옥의 대검",
+  "en": "Red Agate Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140023",
+  "tw": "信仰巨劍",
+  "kr": "신앙의 대검",
+  "en": "Faith Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140025",
+  "tw": "煩惱巨劍",
+  "kr": "번뇌의 대검",
+  "en": "Anguish Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140026",
+  "tw": "分裂巨劍",
+  "kr": "분열의 대검",
+  "en": "Division Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140027",
+  "tw": "神聖峽谷巨劍",
+  "kr": "신성한 협곡의 대검",
+  "en": "Divine Canyon Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140028",
+  "tw": "墮落審判官巨劍",
+  "kr": "타락한 심판관의 대검",
+  "en": "Corrupted Judicator Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140030",
+  "tw": "漂流者巨劍",
+  "kr": "표류자의 대검",
+  "en": "Drifter Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140031",
+  "tw": "朝聖者巨劍",
+  "kr": "순례자의 대검",
+  "en": "Pilgrim Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140034",
+  "tw": "復仇者巨劍",
+  "kr": "복수자의 대검",
+  "en": "Avenger Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140035",
+  "tw": "解放者巨劍",
+  "kr": "해방자의 대검",
+  "en": "Liberator Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140038",
+  "tw": "秩序巨劍",
+  "kr": "질서의 대검",
+  "en": "Order Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140039",
+  "tw": "規律巨劍",
+  "kr": "규율의 대검",
+  "en": "Discipline Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140040",
+  "tw": "誓約巨劍",
+  "kr": "서약의 대검",
+  "en": "Vowed Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140045",
+  "tw": "不屈巨劍",
+  "kr": "불굴의 대검",
+  "en": "Unyielding Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140046",
+  "tw": "黑爪巨劍",
+  "kr": "검은 발톱의 대검",
+  "en": "Black Claw Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140053",
+  "tw": "狂氣巨劍",
+  "kr": "광기의 대검",
+  "en": "Lunatic Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110140056",
+  "tw": "密約巨劍",
+  "kr": "밀약의 대검",
+  "en": "Pact-Bound Greatsword",
+  "cat": "대검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110150003",
+  "tw": "雨林巨劍",
+  "kr": "비오는 숲의 대검",
+  "en": "Rainy Forest Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150004",
+  "tw": "青空巨劍",
+  "kr": "천공의 대검",
+  "en": "Ethereal Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150005",
+  "tw": "流星巨劍",
+  "kr": "유성의 대검",
+  "en": "Comet Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150008",
+  "tw": "暴風巨劍",
+  "kr": "폭풍의 대검",
+  "en": "Tempest Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150009",
+  "tw": "渾沌巨劍",
+  "kr": "혼돈의 대검",
+  "en": "Chaos Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150010",
+  "tw": "光明巨劍",
+  "kr": "광명의 대검",
+  "en": "Luminous Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150011",
+  "tw": "戰線巨劍",
+  "kr": "전선의 대검",
+  "en": "Frontline Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150012",
+  "tw": "侵入者巨劍",
+  "kr": "침입자의 대검",
+  "en": "Intruder Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150013",
+  "tw": "浪人巨劍",
+  "kr": "떠돌이의 대검",
+  "en": "Vagabond Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150014",
+  "tw": "閃耀的奧里哈康巨劍",
+  "kr": "빛나는 오리하르콘 대검",
+  "en": "Splendent Orichalcum Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150015",
+  "tw": "匠人奧里哈康巨劍",
+  "kr": "장인의 오리하르콘 대검",
+  "en": "Expert's Orichalcum Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150026",
+  "tw": "微風巨劍",
+  "kr": "산들바람의 대검",
+  "en": "Wind Breeze Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150027",
+  "tw": "清晨巨劍",
+  "kr": "새벽의 대검",
+  "en": "Dawn Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150028",
+  "tw": "黎明巨劍",
+  "kr": "여명의 대검",
+  "en": "Twilight Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150033",
+  "tw": "追趕者巨劍",
+  "kr": "쫓는 자의 대검",
+  "en": "Chaser Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150034",
+  "tw": "昔日傭兵團長巨劍",
+  "kr": "옛 용병단장의 대검",
+  "en": "Old Mercenary Commander Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150035",
+  "tw": "奇緣巨劍",
+  "kr": "기연의 대검",
+  "en": "Strange Karma Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110150046",
+  "tw": "褪色的剛玉巨劍",
+  "kr": "빛바랜 강옥의 대검",
+  "en": "Faded Agate Greatsword",
+  "cat": "대검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110160001",
+  "tw": "老舊巨劍",
+  "kr": "낡은 대검",
+  "en": "Worn Greatsword",
+  "cat": "대검",
+  "grade": "Common"
+ },
+ {
+  "id": "110160008",
+  "tw": "訓練用巨劍",
+  "kr": "훈련용 대검",
+  "en": "Training Greatsword",
+  "cat": "대검",
+  "grade": "Common"
+ },
+ {
+  "id": "110160017",
+  "tw": "被遺忘的巨劍",
+  "kr": "잊혀진 대검",
+  "en": "Forgotten Greatsword",
+  "cat": "대검",
+  "grade": "Common"
+ },
+ {
+  "id": "110160018",
+  "tw": "河邊巨劍",
+  "kr": "강가의 대검",
+  "en": "Riverside Greatsword",
+  "cat": "대검",
+  "grade": "Common"
+ },
+ {
+  "id": "110160021",
+  "tw": "陰影巨劍",
+  "kr": "그늘의 대검",
+  "en": "Shade Greatsword",
+  "cat": "대검",
+  "grade": "Common"
+ },
+ {
+  "id": "110160022",
+  "tw": "幻夢巨劍",
+  "kr": "환몽의 대검",
+  "en": "Phantasm Greatsword",
+  "cat": "대검",
+  "grade": "Common"
+ },
+ {
+  "id": "110160023",
+  "tw": "奧里哈康巨劍",
+  "kr": "오리하르콘 대검",
+  "en": "Orichalcum Greatsword",
+  "cat": "대검",
+  "grade": "Common"
+ },
+ {
+  "id": "110160025",
+  "tw": "大地巨劍",
+  "kr": "대지의 대검",
+  "en": "Earth Greatsword",
+  "cat": "대검",
+  "grade": "Common"
+ },
+ {
+  "id": "110220001",
+  "tw": "應龍王長劍",
+  "kr": "응룡왕의 장검",
+  "en": "Yinglong Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220003",
+  "tw": "盧德萊鱗片劍",
+  "kr": "루드라의 비늘검",
+  "en": "Ludra's Scale Sword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220004",
+  "tw": "守衛者軍團長長劍",
+  "kr": "가디언 군단장의 장검",
+  "en": "Guardian High Commander Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220005",
+  "tw": "執政官軍團長長劍",
+  "kr": "아칸 군단장의 장검",
+  "en": "Archon High Commander Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220006",
+  "tw": "閃耀的應龍王長劍",
+  "kr": "빛나는 응룡왕의 장검",
+  "en": "Splendent Yinglong Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220012",
+  "tw": "精銳守衛者軍團長長劍",
+  "kr": "정예 가디언 군단장의 장검",
+  "en": "Elite Guardian High Commander Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220013",
+  "tw": "精銳執政官軍團長長劍",
+  "kr": "정예 아칸 군단장의 장검",
+  "en": "Elite Archon High Commander Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220015",
+  "tw": "被侵蝕的支配者灼熱劍",
+  "kr": "침식된 지배자의 작열검",
+  "en": "Eroded Dominator's Scorching Sword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220017",
+  "tw": "創龍王長劍",
+  "kr": "창룡왕의 장검",
+  "en": "Genesis Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220019",
+  "tw": "閃耀的創龍王長劍",
+  "kr": "빛나는 창룡왕의 장검",
+  "en": "Splendent Genesis Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220029",
+  "tw": "熔岩心臟火焰劍",
+  "kr": "용암 심장의 화염검",
+  "en": "Lava Heart Flame Sword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220031",
+  "tw": "守衛者親衛隊長長劍",
+  "kr": "가디언 친위대장의 장검",
+  "en": "Guardian Praetorian Captain Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220032",
+  "tw": "執政官親衛隊長長劍",
+  "kr": "아칸 친위대장의 장검",
+  "en": "Archon Praetorian Captain Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220033",
+  "tw": "精銳守衛者親衛隊長長劍",
+  "kr": "정예 가디언 친위대장의 장검",
+  "en": "Elite Guardian Praetorian Captain Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220034",
+  "tw": "精銳執政官親衛隊長長劍",
+  "kr": "정예 아칸 친위대장의 장검",
+  "en": "Elite Archon Praetorian Captain Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220035",
+  "tw": "[真]創龍王長劍",
+  "kr": "[진] 창룡왕의 장검",
+  "en": "[True] Genesis Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220037",
+  "tw": "[真]閃耀的創龍王長劍",
+  "kr": "[진] 빛나는 창룡왕의 장검",
+  "en": "[True] Splendent Genesis Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220043",
+  "tw": "解放白夜冰凍劍",
+  "kr": "해방된 백야의 얼음검",
+  "en": "Liberated White Night's Ice Sword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220045",
+  "tw": "[真]守衛者親衛隊長長劍",
+  "kr": "[진] 가디언 친위대장의 장검",
+  "en": "[True] Guardian Praetorian Captain Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110220046",
+  "tw": "[真]執政官親衛隊長長劍",
+  "kr": "[진] 아칸 친위대장의 장검",
+  "en": "[True] Archon Praetorian Captain Longsword",
+  "cat": "장검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110230002",
+  "tw": "智慧長劍",
+  "kr": "지혜의 장검",
+  "en": "Wisdom Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230003",
+  "tw": "聖靈長劍",
+  "kr": "성령의 장검",
+  "en": "Holy Spirit Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230006",
+  "tw": "幻象長劍",
+  "kr": "환상의 장검",
+  "en": "Fantasy Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230007",
+  "tw": "死靈長劍",
+  "kr": "사령의 장검",
+  "en": "Spectral Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230010",
+  "tw": "平靜長劍",
+  "kr": "평정의 장검",
+  "en": "Tranquility Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230011",
+  "tw": "勇氣長劍",
+  "kr": "용기의 장검",
+  "en": "Courage Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230012",
+  "tw": "沒落古代神長劍",
+  "kr": "몰락한 고대신의 장검",
+  "en": "Fallen Ancient God Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230013",
+  "tw": "達人閃耀的奧里哈康長劍",
+  "kr": "달인의 빛나는 오리하르콘 장검",
+  "en": "Artisan's Splendent Orichalcum Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230015",
+  "tw": "真龍王長劍",
+  "kr": "진룡왕의 장검",
+  "en": "True Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230016",
+  "tw": "白龍王長劍",
+  "kr": "백룡왕의 장검",
+  "en": "White Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230017",
+  "tw": "閃耀的真龍王長劍",
+  "kr": "빛나는 진룡왕의 장검",
+  "en": "Splendent True Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230018",
+  "tw": "閃耀的白龍王長劍",
+  "kr": "빛나는 백룡왕의 장검",
+  "en": "Splendent White Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230023",
+  "tw": "鳴龍王長劍",
+  "kr": "명룡왕의 장검",
+  "en": "Wise Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230026",
+  "tw": "守衛者十夫長長劍",
+  "kr": "가디언 십부장의 장검",
+  "en": "Guardian Decurion Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230027",
+  "tw": "守衛者百夫長長劍",
+  "kr": "가디언 백부장의 장검",
+  "en": "Guardian Centurion Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230028",
+  "tw": "守衛者千夫長長劍",
+  "kr": "가디언 천부장의 장검",
+  "en": "Guardian Chiliarch Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230030",
+  "tw": "執政官十夫長長劍",
+  "kr": "아칸 십부장의 장검",
+  "en": "Archon Decurion Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230031",
+  "tw": "執政官百夫長長劍",
+  "kr": "아칸 백부장의 장검",
+  "en": "Archon Centurion Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230032",
+  "tw": "執政官千夫長長劍",
+  "kr": "아칸 천부장의 장검",
+  "en": "Archon Chiliarch Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230033",
+  "tw": "克羅梅德劍",
+  "kr": "크로메데의 검",
+  "en": "Kromede Sword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230035",
+  "tw": "破裂劍",
+  "kr": "파열의 검",
+  "en": "Rupture Sword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230036",
+  "tw": "奧拉姆斯長劍",
+  "kr": "아울라무스의 장검",
+  "en": "Aulamus Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230037",
+  "tw": "憤怒的克羅梅德劍",
+  "kr": "분노한 크로메데의 검",
+  "en": "Enraged Kromede Sword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230039",
+  "tw": "不死存在",
+  "kr": "불사의 존재",
+  "en": "Immortal Being",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230044",
+  "tw": "死亡工具",
+  "kr": "죽음의 도구",
+  "en": "Deadly Instrument",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230045",
+  "tw": "閃耀的鳴龍王長劍",
+  "kr": "빛나는 명룡왕의 장검",
+  "en": "Splendent Wise Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230047",
+  "tw": "魂魄長劍",
+  "kr": "혼백의 장검",
+  "en": "Spiritforged Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230060",
+  "tw": "深淵長劍",
+  "kr": "심연의 장검",
+  "en": "Abyssal Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230085",
+  "tw": "苦惱的巴卡爾摩劍",
+  "kr": "고뇌하는 바카르마의 검",
+  "en": "Anguished Bakarma Sword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230087",
+  "tw": "天龍王長劍",
+  "kr": "천룡왕의 장검",
+  "en": "Heavenly Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230089",
+  "tw": "閃耀的天龍王長劍",
+  "kr": "빛나는 천룡왕의 장검",
+  "en": "Splendent Heavenly Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230110",
+  "tw": "納特哈拉劍",
+  "kr": "나트하라의 검",
+  "en": "Nathara Sword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230112",
+  "tw": "玄龍王長劍",
+  "kr": "현룡왕의 장검",
+  "en": "Obsidian Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230114",
+  "tw": "閃耀的玄龍王長劍",
+  "kr": "빛나는 현룡왕의 장검",
+  "en": "Splendent Obsidian Dragon Lord Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230120",
+  "tw": "飛翔的守護者劍",
+  "kr": "비상하는 데바의 검",
+  "en": "Soaring Daeva Sword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230121",
+  "tw": "玄祕長劍",
+  "kr": "신비의 장검",
+  "en": "Mystic Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230122",
+  "tw": "救援長劍",
+  "kr": "구원의 장검",
+  "en": "Salvation Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230123",
+  "tw": "悲嘆長劍",
+  "kr": "비탄의 장검",
+  "en": "Lament Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230124",
+  "tw": "詛咒長劍",
+  "kr": "저주의 장검",
+  "en": "Cursed Longsword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110230129",
+  "tw": "亞提埃爾劍",
+  "kr": "아티엘의 검",
+  "en": "Atiel Sword",
+  "cat": "장검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110240002",
+  "tw": "元老長劍",
+  "kr": "원로의 장검",
+  "en": "Elder Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240003",
+  "tw": "神殿守護者長劍",
+  "kr": "신전 수호자의 장검",
+  "en": "Temple Guardian Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240004",
+  "tw": "幻影長劍",
+  "kr": "환영의 장검",
+  "en": "Illusion Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240006",
+  "tw": "遺物發現者長劍",
+  "kr": "유물 발견자의 장검",
+  "en": "Relic Collector Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240007",
+  "tw": "實利主義者長劍",
+  "kr": "실리주의자의 장검",
+  "en": "Pragmatist Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240008",
+  "tw": "破壞長劍",
+  "kr": "파괴의 장검",
+  "en": "Destruction Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240009",
+  "tw": "防衛兵長劍",
+  "kr": "방위병의 장검",
+  "en": "Defender Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240010",
+  "tw": "呢喃忘卻長劍",
+  "kr": "속삭이는 망각의 장검",
+  "en": "Whispering Oblivion Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240011",
+  "tw": "求血長劍",
+  "kr": "피를 부르는 장검",
+  "en": "Bloodthirsty Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240012",
+  "tw": "匠人閃耀的奧里哈康長劍",
+  "kr": "장인의 빛나는 오리하르콘 장검",
+  "en": "Expert's Splendent Orichalcum Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240013",
+  "tw": "達人奧里哈康長劍",
+  "kr": "달인의 오리하르콘 장검",
+  "en": "Artisan's Orichalcum Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240022",
+  "tw": "赤剛玉長劍",
+  "kr": "붉은 강옥의 장검",
+  "en": "Red Agate Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240023",
+  "tw": "信仰長劍",
+  "kr": "신앙의 장검",
+  "en": "Faith Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240025",
+  "tw": "煩惱長劍",
+  "kr": "번뇌의 장검",
+  "en": "Anguish Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240026",
+  "tw": "分裂長劍",
+  "kr": "분열의 장검",
+  "en": "Division Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240027",
+  "tw": "神聖峽谷長劍",
+  "kr": "신성한 협곡의 장검",
+  "en": "Divine Canyon Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240028",
+  "tw": "墮落審判官長劍",
+  "kr": "타락한 심판관의 장검",
+  "en": "Corrupted Judicator Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240030",
+  "tw": "漂流者長劍",
+  "kr": "표류자의 장검",
+  "en": "Drifter Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240031",
+  "tw": "朝聖者長劍",
+  "kr": "순례자의 장검",
+  "en": "Pilgrim Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240034",
+  "tw": "復仇者長劍",
+  "kr": "복수자의 장검",
+  "en": "Avenger Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240035",
+  "tw": "解放者長劍",
+  "kr": "해방자의 장검",
+  "en": "Liberator Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240038",
+  "tw": "秩序長劍",
+  "kr": "질서의 장검",
+  "en": "Order Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240039",
+  "tw": "規律長劍",
+  "kr": "규율의 장검",
+  "en": "Discipline Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240040",
+  "tw": "誓約長劍",
+  "kr": "서약의 장검",
+  "en": "Vowed Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240045",
+  "tw": "不屈長劍",
+  "kr": "불굴의 장검",
+  "en": "Unyielding Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240046",
+  "tw": "黑爪長劍",
+  "kr": "검은 발톱의 장검",
+  "en": "Black Claw Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240053",
+  "tw": "狂氣長劍",
+  "kr": "광기의 장검",
+  "en": "Lunatic Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110240056",
+  "tw": "密約長劍",
+  "kr": "밀약의 장검",
+  "en": "Pact-Bound Longsword",
+  "cat": "장검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110250003",
+  "tw": "雨林長劍",
+  "kr": "비오는 숲의 장검",
+  "en": "Rainy Forest Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250004",
+  "tw": "青空長劍",
+  "kr": "천공의 장검",
+  "en": "Ethereal Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250005",
+  "tw": "流星長劍",
+  "kr": "유성의 장검",
+  "en": "Comet Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250008",
+  "tw": "暴風長劍",
+  "kr": "폭풍의 장검",
+  "en": "Tempest Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250009",
+  "tw": "渾沌長劍",
+  "kr": "혼돈의 장검",
+  "en": "Chaos Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250010",
+  "tw": "光明長劍",
+  "kr": "광명의 장검",
+  "en": "Luminous Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250011",
+  "tw": "戰線長劍",
+  "kr": "전선의 장검",
+  "en": "Frontline Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250012",
+  "tw": "侵入者長劍",
+  "kr": "침입자의 장검",
+  "en": "Intruder Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250013",
+  "tw": "浪人長劍",
+  "kr": "떠돌이의 장검",
+  "en": "Vagabond Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250014",
+  "tw": "閃耀的奧里哈康長劍",
+  "kr": "빛나는 오리하르콘 장검",
+  "en": "Splendent Orichalcum Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250015",
+  "tw": "匠人奧里哈康長劍",
+  "kr": "장인의 오리하르콘 장검",
+  "en": "Expert's Orichalcum Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250026",
+  "tw": "微風長劍",
+  "kr": "산들바람의 장검",
+  "en": "Wind Breeze Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250027",
+  "tw": "清晨長劍",
+  "kr": "새벽의 장검",
+  "en": "Dawn Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250028",
+  "tw": "黎明長劍",
+  "kr": "여명의 장검",
+  "en": "Twilight Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250033",
+  "tw": "追趕者長劍",
+  "kr": "쫓는 자의 장검",
+  "en": "Chaser Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250034",
+  "tw": "昔日傭兵團長長劍",
+  "kr": "옛 용병단장의 장검",
+  "en": "Old Mercenary Commander Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250035",
+  "tw": "奇緣長劍",
+  "kr": "기연의 장검",
+  "en": "Strange Karma Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110250046",
+  "tw": "褪色的剛玉長劍",
+  "kr": "빛바랜 강옥의 장검",
+  "en": "Faded Agate Longsword",
+  "cat": "장검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110260001",
+  "tw": "老舊長劍",
+  "kr": "낡은 장검",
+  "en": "Worn Longsword",
+  "cat": "장검",
+  "grade": "Common"
+ },
+ {
+  "id": "110260008",
+  "tw": "訓練用長劍",
+  "kr": "훈련용 장검",
+  "en": "Training Longsword",
+  "cat": "장검",
+  "grade": "Common"
+ },
+ {
+  "id": "110260017",
+  "tw": "被遺忘的長劍",
+  "kr": "잊혀진 장검",
+  "en": "Forgotten Longsword",
+  "cat": "장검",
+  "grade": "Common"
+ },
+ {
+  "id": "110260018",
+  "tw": "河邊長劍",
+  "kr": "강가의 장검",
+  "en": "Riverside Longsword",
+  "cat": "장검",
+  "grade": "Common"
+ },
+ {
+  "id": "110260021",
+  "tw": "陰影長劍",
+  "kr": "그늘의 장검",
+  "en": "Shade Longsword",
+  "cat": "장검",
+  "grade": "Common"
+ },
+ {
+  "id": "110260022",
+  "tw": "幻夢長劍",
+  "kr": "환몽의 장검",
+  "en": "Phantasm Longsword",
+  "cat": "장검",
+  "grade": "Common"
+ },
+ {
+  "id": "110260023",
+  "tw": "奧里哈康長劍",
+  "kr": "오리하르콘 장검",
+  "en": "Orichalcum Longsword",
+  "cat": "장검",
+  "grade": "Common"
+ },
+ {
+  "id": "110260025",
+  "tw": "大地長劍",
+  "kr": "대지의 장검",
+  "en": "Earth Longsword",
+  "cat": "장검",
+  "grade": "Common"
+ },
+ {
+  "id": "110320001",
+  "tw": "應龍王短劍",
+  "kr": "응룡왕의 단검",
+  "en": "Yinglong Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320003",
+  "tw": "盧德萊腳爪",
+  "kr": "루드라의 발톱",
+  "en": "Ludra's Claw",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320004",
+  "tw": "守衛者軍團長短劍",
+  "kr": "가디언 군단장의 단검",
+  "en": "Guardian High Commander Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320005",
+  "tw": "執政官軍團長短劍",
+  "kr": "아칸 군단장의 단검",
+  "en": "Archon High Commander Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320006",
+  "tw": "閃耀的應龍王短劍",
+  "kr": "빛나는 응룡왕의 단검",
+  "en": "Splendent Yinglong Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320012",
+  "tw": "精銳守衛者軍團長短劍",
+  "kr": "정예 가디언 군단장의 단검",
+  "en": "Elite Guardian High Commander Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320013",
+  "tw": "精銳執政官軍團長短劍",
+  "kr": "정예 아칸 군단장의 단검",
+  "en": "Elite Archon High Commander Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320015",
+  "tw": "被侵蝕的支配者惡意",
+  "kr": "침식된 지배자의 악의",
+  "en": "Eroded Dominator's Malice",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320017",
+  "tw": "創龍王短劍",
+  "kr": "창룡왕의 단검",
+  "en": "Genesis Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320019",
+  "tw": "閃耀的創龍王短劍",
+  "kr": "빛나는 창룡왕의 단검",
+  "en": "Splendent Genesis Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320029",
+  "tw": "熔岩心臟匕首",
+  "kr": "용암 심장의 비수",
+  "en": "Lava Heart Stiletto",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320031",
+  "tw": "守衛者親衛隊長短劍",
+  "kr": "가디언 친위대장의 단검",
+  "en": "Guardian Praetorian Captain Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320032",
+  "tw": "執政官親衛隊長短劍",
+  "kr": "아칸 친위대장의 단검",
+  "en": "Archon Praetorian Captain Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320033",
+  "tw": "精銳守衛者親衛隊長短劍",
+  "kr": "정예 가디언 친위대장의 단검",
+  "en": "Elite Guardian Praetorian Captain Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320034",
+  "tw": "精銳執政官親衛隊長短劍",
+  "kr": "정예 아칸 친위대장의 단검",
+  "en": "Elite Archon Praetorian Captain Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320035",
+  "tw": "[真]創龍王短劍",
+  "kr": "[진] 창룡왕의 단검",
+  "en": "[True] Genesis Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320037",
+  "tw": "[真]閃耀的創龍王短劍",
+  "kr": "[진] 빛나는 창룡왕의 단검",
+  "en": "[True] Splendent Genesis Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320043",
+  "tw": "解放白夜尖刺",
+  "kr": "해방된 백야의 가시",
+  "en": "Liberated White Night's Thorn",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320045",
+  "tw": "[真]守衛者親衛隊長短劍",
+  "kr": "[진] 가디언 친위대장의 단검",
+  "en": "[True] Guardian Praetorian Captain Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110320046",
+  "tw": "[真]執政官親衛隊長短劍",
+  "kr": "[진] 아칸 친위대장의 단검",
+  "en": "[True] Archon Praetorian Captain Dagger",
+  "cat": "단검",
+  "grade": "Epic"
+ },
+ {
+  "id": "110330002",
+  "tw": "智慧短刀",
+  "kr": "지혜의 단도",
+  "en": "Wisdom Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330003",
+  "tw": "聖靈短刀",
+  "kr": "성령의 단도",
+  "en": "Holy Spirit Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330006",
+  "tw": "幻象短刀",
+  "kr": "환상의 단도",
+  "en": "Fantasy Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330007",
+  "tw": "死靈短刀",
+  "kr": "사령의 단도",
+  "en": "Spectral Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330010",
+  "tw": "平靜短劍",
+  "kr": "평정의 단검",
+  "en": "Tranquility Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330011",
+  "tw": "勇氣短劍",
+  "kr": "용기의 단검",
+  "en": "Courage Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330012",
+  "tw": "沒落古代神短劍",
+  "kr": "몰락한 고대신의 단검",
+  "en": "Fallen Ancient God Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330013",
+  "tw": "達人閃耀的奧里哈康短劍",
+  "kr": "달인의 빛나는 오리하르콘 단검",
+  "en": "Artisan's Splendent Orichalcum Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330015",
+  "tw": "真龍王短劍",
+  "kr": "진룡왕의 단검",
+  "en": "True Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330016",
+  "tw": "白龍王短劍",
+  "kr": "백룡왕의 단검",
+  "en": "White Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330017",
+  "tw": "閃耀的真龍王短劍",
+  "kr": "빛나는 진룡왕의 단검",
+  "en": "Splendent True Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330018",
+  "tw": "閃耀的白龍王短劍",
+  "kr": "빛나는 백룡왕의 단검",
+  "en": "Splendent White Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330023",
+  "tw": "鳴龍王短劍",
+  "kr": "명룡왕의 단검",
+  "en": "Wise Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330026",
+  "tw": "守衛者十夫長短劍",
+  "kr": "가디언 십부장의 단검",
+  "en": "Guardian Decurion Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330027",
+  "tw": "守衛者百夫長短劍",
+  "kr": "가디언 백부장의 단검",
+  "en": "Guardian Centurion Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330028",
+  "tw": "守衛者千夫長短劍",
+  "kr": "가디언 천부장의 단검",
+  "en": "Guardian Chiliarch Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330030",
+  "tw": "執政官十夫長短劍",
+  "kr": "아칸 십부장의 단검",
+  "en": "Archon Decurion Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330031",
+  "tw": "執政官百夫長短劍",
+  "kr": "아칸 백부장의 단검",
+  "en": "Archon Centurion Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330032",
+  "tw": "執政官千夫長短劍",
+  "kr": "아칸 천부장의 단검",
+  "en": "Archon Chiliarch Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330033",
+  "tw": "克羅梅德銀妝刀",
+  "kr": "크로메데의 은장도",
+  "en": "Kromede Silver Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330035",
+  "tw": "破裂短刀",
+  "kr": "파열의 단도",
+  "en": "Rupture Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330036",
+  "tw": "奧拉姆斯短劍",
+  "kr": "아울라무스의 단검",
+  "en": "Aulamus Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330037",
+  "tw": "憤怒的克羅梅德銀妝刀",
+  "kr": "분노한 크로메데의 은장도",
+  "en": "Enraged Kromede Silver Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330039",
+  "tw": "捕食者狂氣",
+  "kr": "포식자의 광기",
+  "en": "Predator's Madness",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330044",
+  "tw": "徹骨之痛",
+  "kr": "사무치는 고통",
+  "en": "Resentful Pain",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330045",
+  "tw": "閃耀的鳴龍王短劍",
+  "kr": "빛나는 명룡왕의 단검",
+  "en": "Splendent Wise Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330047",
+  "tw": "魂魄短劍",
+  "kr": "혼백의 단검",
+  "en": "Spiritforged Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330060",
+  "tw": "深淵短劍",
+  "kr": "심연의 단검",
+  "en": "Abyssal Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330085",
+  "tw": "苦惱的巴卡爾摩匕首",
+  "kr": "고뇌하는 바카르마의 비수",
+  "en": "Anguished Bakarma Stiletto",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330087",
+  "tw": "天龍王短劍",
+  "kr": "천룡왕의 단검",
+  "en": "Heavenly Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330089",
+  "tw": "閃耀的天龍王短劍",
+  "kr": "빛나는 천룡왕의 단검",
+  "en": "Splendent Heavenly Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330110",
+  "tw": "納特哈拉匕首",
+  "kr": "나트하라의 비수",
+  "en": "Nathara Stiletto",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330112",
+  "tw": "玄龍王短劍",
+  "kr": "현룡왕의 단검",
+  "en": "Obsidian Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330114",
+  "tw": "閃耀的玄龍王短劍",
+  "kr": "빛나는 현룡왕의 단검",
+  "en": "Splendent Obsidian Dragon Lord Dagger",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330120",
+  "tw": "飛翔的守護者匕首",
+  "kr": "비상하는 데바의 비수",
+  "en": "Soaring Daeva Stiletto",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330121",
+  "tw": "玄祕短刀",
+  "kr": "신비의 단도",
+  "en": "Mystic Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330122",
+  "tw": "救援短刀",
+  "kr": "구원의 단도",
+  "en": "Salvation Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330123",
+  "tw": "悲嘆短刀",
+  "kr": "비탄의 단도",
+  "en": "Lament Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330124",
+  "tw": "詛咒短刀",
+  "kr": "저주의 단도",
+  "en": "Cursed Knife",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110330129",
+  "tw": "亞提埃爾匕首",
+  "kr": "아티엘의 비수",
+  "en": "Atiel Stiletto",
+  "cat": "단검",
+  "grade": "Unique"
+ },
+ {
+  "id": "110340002",
+  "tw": "元老短劍",
+  "kr": "원로의 단검",
+  "en": "Elder Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340003",
+  "tw": "神殿守護者短劍",
+  "kr": "신전 수호자의 단검",
+  "en": "Temple Guardian Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340004",
+  "tw": "幻影短劍",
+  "kr": "환영의 단검",
+  "en": "Illusion Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340006",
+  "tw": "遺物發現者短劍",
+  "kr": "유물 발견자의 단검",
+  "en": "Relic Collector Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340007",
+  "tw": "實利主義者短劍",
+  "kr": "실리주의자의 단검",
+  "en": "Pragmatist Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340008",
+  "tw": "破壞短劍",
+  "kr": "파괴의 단검",
+  "en": "Destruction Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340009",
+  "tw": "防衛兵短劍",
+  "kr": "방위병의 단검",
+  "en": "Defender Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340010",
+  "tw": "呢喃忘卻短劍",
+  "kr": "속삭이는 망각의 단검",
+  "en": "Whispering Oblivion Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340011",
+  "tw": "求血短劍",
+  "kr": "피를 부르는 단검",
+  "en": "Bloodthirsty Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340012",
+  "tw": "匠人閃耀的奧里哈康短劍",
+  "kr": "장인의 빛나는 오리하르콘 단검",
+  "en": "Expert's Splendent Orichalcum Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340013",
+  "tw": "達人奧里哈康短劍",
+  "kr": "달인의 오리하르콘 단검",
+  "en": "Artisan's Orichalcum Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340022",
+  "tw": "赤剛玉短劍",
+  "kr": "붉은 강옥의 단검",
+  "en": "Red Agate Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340023",
+  "tw": "信仰短劍",
+  "kr": "신앙의 단검",
+  "en": "Faith Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340025",
+  "tw": "煩惱短劍",
+  "kr": "번뇌의 단검",
+  "en": "Anguish Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340026",
+  "tw": "分裂短劍",
+  "kr": "분열의 단검",
+  "en": "Division Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340027",
+  "tw": "神聖峽谷短劍",
+  "kr": "신성한 협곡의 단검",
+  "en": "Divine Canyon Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340028",
+  "tw": "墮落審判官短劍",
+  "kr": "타락한 심판관의 단검",
+  "en": "Corrupted Judicator Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340030",
+  "tw": "漂流者短劍",
+  "kr": "표류자의 단검",
+  "en": "Drifter Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340031",
+  "tw": "朝聖者短劍",
+  "kr": "순례자의 단검",
+  "en": "Pilgrim Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340034",
+  "tw": "復仇者短劍",
+  "kr": "복수자의 단검",
+  "en": "Avenger Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340035",
+  "tw": "解放者短劍",
+  "kr": "해방자의 단검",
+  "en": "Liberator Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340038",
+  "tw": "秩序短劍",
+  "kr": "질서의 단검",
+  "en": "Order Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340039",
+  "tw": "規律短劍",
+  "kr": "규율의 단검",
+  "en": "Discipline Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340040",
+  "tw": "誓約短劍",
+  "kr": "서약의 단검",
+  "en": "Vowed Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340045",
+  "tw": "不屈短劍",
+  "kr": "불굴의 단검",
+  "en": "Unyielding Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340046",
+  "tw": "黑爪短劍",
+  "kr": "검은 발톱의 단검",
+  "en": "Black Claw Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340053",
+  "tw": "狂氣短劍",
+  "kr": "광기의 단검",
+  "en": "Lunatic Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110340056",
+  "tw": "密約短劍",
+  "kr": "밀약의 단검",
+  "en": "Pact-Bound Dagger",
+  "cat": "단검",
+  "grade": "Legend"
+ },
+ {
+  "id": "110350003",
+  "tw": "雨林短劍",
+  "kr": "비오는 숲의 단검",
+  "en": "Rainy Forest Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350004",
+  "tw": "青空短劍",
+  "kr": "천공의 단검",
+  "en": "Ethereal Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350005",
+  "tw": "流星短劍",
+  "kr": "유성의 단검",
+  "en": "Comet Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350008",
+  "tw": "暴風短劍",
+  "kr": "폭풍의 단검",
+  "en": "Tempest Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350009",
+  "tw": "渾沌短劍",
+  "kr": "혼돈의 단검",
+  "en": "Chaos Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350010",
+  "tw": "光明短劍",
+  "kr": "광명의 단검",
+  "en": "Luminous Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350011",
+  "tw": "戰線短劍",
+  "kr": "전선의 단검",
+  "en": "Frontline Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350012",
+  "tw": "侵入者短劍",
+  "kr": "침입자의 단검",
+  "en": "Intruder Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350013",
+  "tw": "浪人短劍",
+  "kr": "떠돌이의 단검",
+  "en": "Vagabond Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350014",
+  "tw": "閃耀的奧里哈康短劍",
+  "kr": "빛나는 오리하르콘 단검",
+  "en": "Splendent Orichalcum Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350015",
+  "tw": "匠人奧里哈康短劍",
+  "kr": "장인의 오리하르콘 단검",
+  "en": "Expert's Orichalcum Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350026",
+  "tw": "微風短劍",
+  "kr": "산들바람의 단검",
+  "en": "Wind Breeze Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350027",
+  "tw": "清晨短劍",
+  "kr": "새벽의 단검",
+  "en": "Dawn Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350028",
+  "tw": "黎明短劍",
+  "kr": "여명의 단검",
+  "en": "Twilight Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350033",
+  "tw": "追趕者短劍",
+  "kr": "쫓는 자의 단검",
+  "en": "Chaser Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350034",
+  "tw": "昔日傭兵團長短劍",
+  "kr": "옛 용병단장의 단검",
+  "en": "Old Mercenary Commander Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350035",
+  "tw": "奇緣短劍",
+  "kr": "기연의 단검",
+  "en": "Strange Karma Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110350046",
+  "tw": "褪色的剛玉短劍",
+  "kr": "빛바랜 강옥의 단검",
+  "en": "Faded Agate Dagger",
+  "cat": "단검",
+  "grade": "Rare"
+ },
+ {
+  "id": "110360001",
+  "tw": "老舊短劍",
+  "kr": "낡은 단검",
+  "en": "Worn Dagger",
+  "cat": "단검",
+  "grade": "Common"
+ },
+ {
+  "id": "110360008",
+  "tw": "訓練用短劍",
+  "kr": "훈련용 단검",
+  "en": "Training Dagger",
+  "cat": "단검",
+  "grade": "Common"
+ },
+ {
+  "id": "110360017",
+  "tw": "被遺忘的短劍",
+  "kr": "잊혀진 단검",
+  "en": "Forgotten Dagger",
+  "cat": "단검",
+  "grade": "Common"
+ },
+ {
+  "id": "110360018",
+  "tw": "河邊短劍",
+  "kr": "강가의 단검",
+  "en": "Riverside Dagger",
+  "cat": "단검",
+  "grade": "Common"
+ },
+ {
+  "id": "110360021",
+  "tw": "陰影短劍",
+  "kr": "그늘의 단검",
+  "en": "Shade Dagger",
+  "cat": "단검",
+  "grade": "Common"
+ },
+ {
+  "id": "110360022",
+  "tw": "幻夢短劍",
+  "kr": "환몽의 단검",
+  "en": "Phantasm Dagger",
+  "cat": "단검",
+  "grade": "Common"
+ },
+ {
+  "id": "110360023",
+  "tw": "奧里哈康短劍",
+  "kr": "오리하르콘 단검",
+  "en": "Orichalcum Dagger",
+  "cat": "단검",
+  "grade": "Common"
+ },
+ {
+  "id": "110360025",
+  "tw": "大地短劍",
+  "kr": "대지의 단검",
+  "en": "Earth Dagger",
+  "cat": "단검",
+  "grade": "Common"
+ },
+ {
+  "id": "110420001",
+  "tw": "應龍王弓",
+  "kr": "응룡왕의 활",
+  "en": "Yinglong Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420003",
+  "tw": "盧德萊絕命弓",
+  "kr": "루드라의 절명궁",
+  "en": "Ludra's Fatal Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420004",
+  "tw": "守衛者軍團長弓",
+  "kr": "가디언 군단장의 활",
+  "en": "Guardian High Commander Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420005",
+  "tw": "執政官軍團長弓",
+  "kr": "아칸 군단장의 활",
+  "en": "Archon High Commander Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420006",
+  "tw": "閃耀的應龍王弓",
+  "kr": "빛나는 응룡왕의 활",
+  "en": "Splendent Yinglong Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420012",
+  "tw": "精銳守衛者軍團長弓",
+  "kr": "정예 가디언 군단장의 활",
+  "en": "Elite Guardian High Commander Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420013",
+  "tw": "精銳執政官軍團長弓",
+  "kr": "정예 아칸 군단장의 활",
+  "en": "Elite Archon High Commander Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420015",
+  "tw": "被侵蝕的支配者灼熱弓",
+  "kr": "침식된 지배자의 작열궁",
+  "en": "Eroded Dominator's Scorching Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420017",
+  "tw": "創龍王弓",
+  "kr": "창룡왕의 활",
+  "en": "Genesis Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420019",
+  "tw": "閃耀的創龍王弓",
+  "kr": "빛나는 창룡왕의 활",
+  "en": "Splendent Genesis Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420029",
+  "tw": "熔岩心臟火焰弓",
+  "kr": "용암 심장의 화염궁",
+  "en": "Lava Heart Flame Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420031",
+  "tw": "守衛者親衛隊長弓",
+  "kr": "가디언 친위대장의 활",
+  "en": "Guardian Praetorian Captain Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420032",
+  "tw": "執政官親衛隊長弓",
+  "kr": "아칸 친위대장의 활",
+  "en": "Archon Praetorian Captain Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420033",
+  "tw": "精銳守衛者親衛隊長弓",
+  "kr": "정예 가디언 친위대장의 활",
+  "en": "Elite Guardian Praetorian Captain Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420034",
+  "tw": "精銳執政官親衛隊長弓",
+  "kr": "정예 아칸 친위대장의 활",
+  "en": "Elite Archon Praetorian Captain Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420035",
+  "tw": "[真]創龍王弓",
+  "kr": "[진] 창룡왕의 활",
+  "en": "[True] Genesis Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420037",
+  "tw": "[真]閃耀的創龍王弓",
+  "kr": "[진] 빛나는 창룡왕의 활",
+  "en": "[True] Splendent Genesis Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420043",
+  "tw": "解放白夜酷寒弓",
+  "kr": "해방된 백야의 혹한궁",
+  "en": "Liberated White Night's Frigid Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420045",
+  "tw": "[真]守衛者親衛隊長弓",
+  "kr": "[진] 가디언 친위대장의 활",
+  "en": "[True] Guardian Praetorian Captain Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110420046",
+  "tw": "[真]執政官親衛隊長弓",
+  "kr": "[진] 아칸 친위대장의 활",
+  "en": "[True] Archon Praetorian Captain Bow",
+  "cat": "활",
+  "grade": "Epic"
+ },
+ {
+  "id": "110430002",
+  "tw": "智慧弓",
+  "kr": "지혜의 활",
+  "en": "Wisdom Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430003",
+  "tw": "聖靈弓",
+  "kr": "성령의 활",
+  "en": "Holy Spirit Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430006",
+  "tw": "幻象弓",
+  "kr": "환상의 활",
+  "en": "Fantasy Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430007",
+  "tw": "死靈弓",
+  "kr": "사령의 활",
+  "en": "Spectral Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430010",
+  "tw": "平靜弓",
+  "kr": "평정의 활",
+  "en": "Tranquility Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430011",
+  "tw": "勇氣弓",
+  "kr": "용기의 활",
+  "en": "Courage Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430012",
+  "tw": "沒落古代神弓",
+  "kr": "몰락한 고대신의 활",
+  "en": "Fallen Ancient God Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430013",
+  "tw": "達人閃耀的世界樹弓",
+  "kr": "달인의 빛나는 이그드라실 활",
+  "en": "Artisan's Splendent Yggdrasil Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430015",
+  "tw": "真龍王弓",
+  "kr": "진룡왕의 활",
+  "en": "True Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430016",
+  "tw": "白龍王弓",
+  "kr": "백룡왕의 활",
+  "en": "White Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430017",
+  "tw": "閃耀的真龍王弓",
+  "kr": "빛나는 진룡왕의 활",
+  "en": "Splendent True Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430018",
+  "tw": "閃耀的白龍王弓",
+  "kr": "빛나는 백룡왕의 활",
+  "en": "Splendent White Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430023",
+  "tw": "鳴龍王弓",
+  "kr": "명룡왕의 활",
+  "en": "Wise Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430026",
+  "tw": "守衛者十夫長弓",
+  "kr": "가디언 십부장의 활",
+  "en": "Guardian Decurion Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430027",
+  "tw": "守衛者百夫長弓",
+  "kr": "가디언 백부장의 활",
+  "en": "Guardian Centurion Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430028",
+  "tw": "守衛者千夫長弓",
+  "kr": "가디언 천부장의 활",
+  "en": "Guardian Chiliarch Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430030",
+  "tw": "執政官十夫長弓",
+  "kr": "아칸 십부장의 활",
+  "en": "Archon Decurion Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430031",
+  "tw": "執政官百夫長弓",
+  "kr": "아칸 백부장의 활",
+  "en": "Archon Centurion Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430032",
+  "tw": "執政官千夫長弓",
+  "kr": "아칸 천부장의 활",
+  "en": "Archon Chiliarch Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430033",
+  "tw": "克羅梅德長弓",
+  "kr": "크로메데의 장궁",
+  "en": "Kromede Longbow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430035",
+  "tw": "破裂長弓",
+  "kr": "파열의 장궁",
+  "en": "Rupture Longbow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430036",
+  "tw": "奧拉姆斯弓",
+  "kr": "아울라무스의 활",
+  "en": "Aulamus Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430037",
+  "tw": "憤怒的克羅梅德長弓",
+  "kr": "분노한 크로메데의 장궁",
+  "en": "Enraged Kromede Longbow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430039",
+  "tw": "殺氣凝聚",
+  "kr": "살기적중",
+  "en": "Lethal Intent",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430044",
+  "tw": "天之傳令",
+  "kr": "하늘의 전령",
+  "en": "Sky Messenger",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430045",
+  "tw": "閃耀的鳴龍王弓",
+  "kr": "빛나는 명룡왕의 활",
+  "en": "Splendent Wise Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430047",
+  "tw": "魂魄弓",
+  "kr": "혼백의 활",
+  "en": "Spiritforged Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430060",
+  "tw": "深淵弓",
+  "kr": "심연의 활",
+  "en": "Abyssal Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430085",
+  "tw": "苦惱的巴卡爾摩長弓",
+  "kr": "고뇌하는 바카르마의 장궁",
+  "en": "Anguished Bakarma Longbow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430087",
+  "tw": "天龍王弓",
+  "kr": "천룡왕의 활",
+  "en": "Heavenly Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430089",
+  "tw": "閃耀的天龍王弓",
+  "kr": "빛나는 천룡왕의 활",
+  "en": "Splendent Heavenly Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430110",
+  "tw": "納特哈拉弓",
+  "kr": "나트하라의 활",
+  "en": "Nathara Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430112",
+  "tw": "玄龍王弓",
+  "kr": "현룡왕의 활",
+  "en": "Obsidian Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430114",
+  "tw": "閃耀的玄龍王弓",
+  "kr": "빛나는 현룡왕의 활",
+  "en": "Splendent Obsidian Dragon Lord Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430120",
+  "tw": "飛翔的守護者弓",
+  "kr": "비상하는 데바의 활",
+  "en": "Soaring Daeva Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430121",
+  "tw": "玄祕弓",
+  "kr": "신비의 활",
+  "en": "Mystic Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430122",
+  "tw": "救援弓",
+  "kr": "구원의 활",
+  "en": "Salvation Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430123",
+  "tw": "悲嘆弓",
+  "kr": "비탄의 활",
+  "en": "Lament Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430124",
+  "tw": "詛咒弓",
+  "kr": "저주의 활",
+  "en": "Cursed Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110430129",
+  "tw": "亞提埃爾弓",
+  "kr": "아티엘의 활",
+  "en": "Atiel Bow",
+  "cat": "활",
+  "grade": "Unique"
+ },
+ {
+  "id": "110440002",
+  "tw": "元老弓",
+  "kr": "원로의 활",
+  "en": "Elder Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440003",
+  "tw": "神殿守護者弓",
+  "kr": "신전 수호자의 활",
+  "en": "Temple Guardian Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440004",
+  "tw": "幻影弓",
+  "kr": "환영의 활",
+  "en": "Illusion Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440006",
+  "tw": "遺物發現者弓",
+  "kr": "유물 발견자의 활",
+  "en": "Relic Collector Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440007",
+  "tw": "實利主義者弓",
+  "kr": "실리주의자의 활",
+  "en": "Pragmatist Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440008",
+  "tw": "破壞弓",
+  "kr": "파괴의 활",
+  "en": "Destruction Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440009",
+  "tw": "防衛兵弓",
+  "kr": "방위병의 활",
+  "en": "Defender Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440010",
+  "tw": "呢喃忘卻弓",
+  "kr": "속삭이는 망각의 활",
+  "en": "Whispering Oblivion Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440011",
+  "tw": "求血弓",
+  "kr": "피를 부르는 활",
+  "en": "Bloodthirsty Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440012",
+  "tw": "匠人閃耀的世界樹弓",
+  "kr": "장인의 빛나는 이그드라실 활",
+  "en": "Expert's Splendent Yggdrasil Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440013",
+  "tw": "達人世界樹弓",
+  "kr": "달인의 이그드라실 활",
+  "en": "Artisan's Yggdrasil Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440022",
+  "tw": "赤剛玉弓",
+  "kr": "붉은 강옥의 활",
+  "en": "Red Agate Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440023",
+  "tw": "信仰弓",
+  "kr": "신앙의 활",
+  "en": "Faith Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440025",
+  "tw": "煩惱弓",
+  "kr": "번뇌의 활",
+  "en": "Anguish Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440026",
+  "tw": "分裂弓",
+  "kr": "분열의 활",
+  "en": "Division Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440027",
+  "tw": "神聖峽谷弓",
+  "kr": "신성한 협곡의 활",
+  "en": "Divine Canyon Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440028",
+  "tw": "墮落審判官弓",
+  "kr": "타락한 심판관의 활",
+  "en": "Corrupted Judicator Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440030",
+  "tw": "漂流者弓",
+  "kr": "표류자의 활",
+  "en": "Drifter Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440031",
+  "tw": "朝聖者弓",
+  "kr": "순례자의 활",
+  "en": "Pilgrim Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440034",
+  "tw": "復仇者弓",
+  "kr": "복수자의 활",
+  "en": "Avenger Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440035",
+  "tw": "解放者弓",
+  "kr": "해방자의 활",
+  "en": "Liberator Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440038",
+  "tw": "秩序弓",
+  "kr": "질서의 활",
+  "en": "Order Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440039",
+  "tw": "規律弓",
+  "kr": "규율의 활",
+  "en": "Discipline Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440040",
+  "tw": "誓約弓",
+  "kr": "서약의 활",
+  "en": "Vowed Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440045",
+  "tw": "不屈弓",
+  "kr": "불굴의 활",
+  "en": "Unyielding Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440046",
+  "tw": "黑爪弓",
+  "kr": "검은 발톱의 활",
+  "en": "Black Claw Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440053",
+  "tw": "狂氣弓",
+  "kr": "광기의 활",
+  "en": "Lunatic Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110440056",
+  "tw": "密約弓",
+  "kr": "밀약의 활",
+  "en": "Pact-Bound Bow",
+  "cat": "활",
+  "grade": "Legend"
+ },
+ {
+  "id": "110450003",
+  "tw": "雨林弓",
+  "kr": "비오는 숲의 활",
+  "en": "Rainy Forest Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450004",
+  "tw": "青空弓",
+  "kr": "천공의 활",
+  "en": "Ethereal Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450005",
+  "tw": "流星弓",
+  "kr": "유성의 활",
+  "en": "Comet Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450008",
+  "tw": "暴風弓",
+  "kr": "폭풍의 활",
+  "en": "Tempest Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450009",
+  "tw": "渾沌弓",
+  "kr": "혼돈의 활",
+  "en": "Chaos Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450010",
+  "tw": "光明弓",
+  "kr": "광명의 활",
+  "en": "Luminous Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450011",
+  "tw": "戰線弓",
+  "kr": "전선의 활",
+  "en": "Frontline Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450012",
+  "tw": "侵入者弓",
+  "kr": "침입자의 활",
+  "en": "Intruder Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450013",
+  "tw": "浪人弓",
+  "kr": "떠돌이의 활",
+  "en": "Vagabond Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450014",
+  "tw": "閃耀的世界樹弓",
+  "kr": "빛나는 이그드라실 활",
+  "en": "Splendent Yggdrasil Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450015",
+  "tw": "匠人世界樹弓",
+  "kr": "장인의 이그드라실 활",
+  "en": "Expert's Yggdrasil Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450026",
+  "tw": "微風弓",
+  "kr": "산들바람의 활",
+  "en": "Wind Breeze Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450027",
+  "tw": "清晨弓",
+  "kr": "새벽의 활",
+  "en": "Dawn Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450028",
+  "tw": "黎明弓",
+  "kr": "여명의 활",
+  "en": "Twilight Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450033",
+  "tw": "追趕者弓",
+  "kr": "쫓는 자의 활",
+  "en": "Chaser Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450034",
+  "tw": "昔日傭兵團長弓",
+  "kr": "옛 용병단장의 활",
+  "en": "Old Mercenary Commander Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450035",
+  "tw": "奇緣弓",
+  "kr": "기연의 활",
+  "en": "Strange Karma Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110450046",
+  "tw": "褪色的剛玉弓",
+  "kr": "빛바랜 강옥의 활",
+  "en": "Faded Agate Bow",
+  "cat": "활",
+  "grade": "Rare"
+ },
+ {
+  "id": "110460001",
+  "tw": "老舊弓",
+  "kr": "낡은 활",
+  "en": "Worn Bow",
+  "cat": "활",
+  "grade": "Common"
+ },
+ {
+  "id": "110460008",
+  "tw": "訓練用弓",
+  "kr": "훈련용 활",
+  "en": "Training Bow",
+  "cat": "활",
+  "grade": "Common"
+ },
+ {
+  "id": "110460017",
+  "tw": "被遺忘的弓",
+  "kr": "잊혀진 활",
+  "en": "Forgotten Bow",
+  "cat": "활",
+  "grade": "Common"
+ },
+ {
+  "id": "110460018",
+  "tw": "河邊弓",
+  "kr": "강가의 활",
+  "en": "Riverside Bow",
+  "cat": "활",
+  "grade": "Common"
+ },
+ {
+  "id": "110460021",
+  "tw": "陰影弓",
+  "kr": "그늘의 활",
+  "en": "Shade Bow",
+  "cat": "활",
+  "grade": "Common"
+ },
+ {
+  "id": "110460022",
+  "tw": "幻夢弓",
+  "kr": "환몽의 활",
+  "en": "Phantasm Bow",
+  "cat": "활",
+  "grade": "Common"
+ },
+ {
+  "id": "110460023",
+  "tw": "世界樹弓",
+  "kr": "이그드라실 활",
+  "en": "Yggdrasil Bow",
+  "cat": "활",
+  "grade": "Common"
+ },
+ {
+  "id": "110460025",
+  "tw": "大地弓",
+  "kr": "대지의 활",
+  "en": "Earth Bow",
+  "cat": "활",
+  "grade": "Common"
+ },
+ {
+  "id": "110520001",
+  "tw": "應龍王魔法書",
+  "kr": "응룡왕의 마법서",
+  "en": "Yinglong Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520003",
+  "tw": "盧德萊禁書",
+  "kr": "루드라의 금서",
+  "en": "Ludra's Grimoire",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520004",
+  "tw": "守衛者軍團長魔法書",
+  "kr": "가디언 군단장의 마법서",
+  "en": "Guardian High Commander Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520005",
+  "tw": "執政官軍團長魔法書",
+  "kr": "아칸 군단장의 마법서",
+  "en": "Archon High Commander Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520006",
+  "tw": "閃耀的應龍王魔法書",
+  "kr": "빛나는 응룡왕의 마법서",
+  "en": "Splendent Yinglong Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520012",
+  "tw": "精銳守衛者軍團長魔法書",
+  "kr": "정예 가디언 군단장의 마법서",
+  "en": "Elite Guardian High Commander Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520013",
+  "tw": "精銳執政官軍團長魔法書",
+  "kr": "정예 아칸 군단장의 마법서",
+  "en": "Elite Archon High Commander Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520015",
+  "tw": "被侵蝕的支配者炎火",
+  "kr": "침식된 지배자의 염화",
+  "en": "Eroded Dominator's Blaze",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520017",
+  "tw": "創龍王魔法書",
+  "kr": "창룡왕의 마법서",
+  "en": "Genesis Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520019",
+  "tw": "閃耀的創龍王魔法書",
+  "kr": "빛나는 창룡왕의 마법서",
+  "en": "Splendent Genesis Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520029",
+  "tw": "熔岩心臟古書",
+  "kr": "용암 심장의 고서",
+  "en": "Lava Heart's Ancient Tome",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520031",
+  "tw": "守衛者親衛隊長魔法書",
+  "kr": "가디언 친위대장의 마법서",
+  "en": "Guardian Praetorian Captain Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520032",
+  "tw": "執政官親衛隊長魔法書",
+  "kr": "아칸 친위대장의 마법서",
+  "en": "Archon Praetorian Captain Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520033",
+  "tw": "精銳守衛者親衛隊長魔法書",
+  "kr": "정예 가디언 친위대장의 마법서",
+  "en": "Elite Guardian Praetorian Captain Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520034",
+  "tw": "精銳執政官親衛隊長魔法書",
+  "kr": "정예 아칸 친위대장의 마법서",
+  "en": "Elite Archon Praetorian Captain Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520035",
+  "tw": "[真]創龍王魔法書",
+  "kr": "[진] 창룡왕의 마법서",
+  "en": "[True] Genesis Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520037",
+  "tw": "[真]閃耀的創龍王魔法書",
+  "kr": "[진] 빛나는 창룡왕의 마법서",
+  "en": "[True] Splendent Genesis Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520043",
+  "tw": "解放白夜祕傳書",
+  "kr": "해방된 백야의 비전서",
+  "en": "Liberated White Night's Arcane Tome",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520045",
+  "tw": "[真]守衛者親衛隊長魔法書",
+  "kr": "[진] 가디언 친위대장의 마법서",
+  "en": "[True] Guardian Praetorian Captain Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110520046",
+  "tw": "[真]執政官親衛隊長魔法書",
+  "kr": "[진] 아칸 친위대장의 마법서",
+  "en": "[True] Archon Praetorian Captain Spellbook",
+  "cat": "법서",
+  "grade": "Epic"
+ },
+ {
+  "id": "110530002",
+  "tw": "智慧魔法書",
+  "kr": "지혜의 마법서",
+  "en": "Wisdom Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530003",
+  "tw": "聖靈魔法書",
+  "kr": "성령의 마법서",
+  "en": "Holy Spirit Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530006",
+  "tw": "幻象魔法書",
+  "kr": "환상의 마법서",
+  "en": "Fantasy Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530007",
+  "tw": "死靈魔法書",
+  "kr": "사령의 마법서",
+  "en": "Spectral Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530010",
+  "tw": "平靜魔法書",
+  "kr": "평정의 마법서",
+  "en": "Tranquility Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530011",
+  "tw": "勇氣魔法書",
+  "kr": "용기의 마법서",
+  "en": "Courage Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530012",
+  "tw": "沒落古代神魔法書",
+  "kr": "몰락한 고대신의 마법서",
+  "en": "Fallen Ancient God Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530013",
+  "tw": "達人閃耀的真實魔法書",
+  "kr": "달인의 빛나는 진실의 마법서",
+  "en": "Artisan's Splendent Truth Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530015",
+  "tw": "真龍王魔法書",
+  "kr": "진룡왕의 마법서",
+  "en": "True Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530016",
+  "tw": "白龍王魔法書",
+  "kr": "백룡왕의 마법서",
+  "en": "White Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530017",
+  "tw": "閃耀的真龍王魔法書",
+  "kr": "빛나는 진룡왕의 마법서",
+  "en": "Splendent True Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530018",
+  "tw": "閃耀的白龍王魔法書",
+  "kr": "빛나는 백룡왕의 마법서",
+  "en": "Splendent White Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530023",
+  "tw": "鳴龍王魔法書",
+  "kr": "명룡왕의 마법서",
+  "en": "Wise Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530026",
+  "tw": "守衛者十夫長魔法書",
+  "kr": "가디언 십부장의 마법서",
+  "en": "Guardian Decurion Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530027",
+  "tw": "守衛者百夫長魔法書",
+  "kr": "가디언 백부장의 마법서",
+  "en": "Guardian Centurion Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530028",
+  "tw": "守衛者千夫長魔法書",
+  "kr": "가디언 천부장의 마법서",
+  "en": "Guardian Chiliarch Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530030",
+  "tw": "執政官十夫長魔法書",
+  "kr": "아칸 십부장의 마법서",
+  "en": "Archon Decurion Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530031",
+  "tw": "執政官百夫長魔法書",
+  "kr": "아칸 백부장의 마법서",
+  "en": "Archon Centurion Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530032",
+  "tw": "執政官千夫長魔法書",
+  "kr": "아칸 천부장의 마법서",
+  "en": "Archon Chiliarch Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530033",
+  "tw": "克羅梅德魔法書",
+  "kr": "크로메데의 마법서",
+  "en": "Kromede Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530035",
+  "tw": "破裂之書",
+  "kr": "파열의 서",
+  "en": "Rupture Tome",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530036",
+  "tw": "奧拉姆斯魔法書",
+  "kr": "아울라무스의 마법서",
+  "en": "Aulamus Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530037",
+  "tw": "憤怒的克羅梅德魔法書",
+  "kr": "분노한 크로메데의 마법서",
+  "en": "Enraged Kromede Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530039",
+  "tw": "高貴智慧",
+  "kr": "고귀한 지혜",
+  "en": "Noble Wisdom",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530044",
+  "tw": "禁斷真理",
+  "kr": "금단의 진리",
+  "en": "Forbidden Truth",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530045",
+  "tw": "閃耀的鳴龍王魔法書",
+  "kr": "빛나는 명룡왕의 마법서",
+  "en": "Splendent Wise Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530047",
+  "tw": "魂魄魔法書",
+  "kr": "혼백의 마법서",
+  "en": "Spiritforged Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530060",
+  "tw": "深淵魔法書",
+  "kr": "심연의 마법서",
+  "en": "Abyssal Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530085",
+  "tw": "苦惱的巴卡爾摩律法書",
+  "kr": "고뇌하는 바카르마의 율법서",
+  "en": "Anguished Bakarma Lawbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530087",
+  "tw": "天龍王魔法書",
+  "kr": "천룡왕의 마법서",
+  "en": "Heavenly Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530089",
+  "tw": "閃耀的天龍王魔法書",
+  "kr": "빛나는 천룡왕의 마법서",
+  "en": "Splendent Heavenly Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530110",
+  "tw": "納特哈拉法書",
+  "kr": "나트하라의 법서",
+  "en": "Nathara Codex",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530112",
+  "tw": "玄龍王魔法書",
+  "kr": "현룡왕의 마법서",
+  "en": "Obsidian Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530114",
+  "tw": "閃耀的玄龍王魔法書",
+  "kr": "빛나는 현룡왕의 마법서",
+  "en": "Splendent Obsidian Dragon Lord Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530120",
+  "tw": "飛翔的守護者法書",
+  "kr": "비상하는 데바의 법서",
+  "en": "Soaring Daeva Codex",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530121",
+  "tw": "玄祕魔法書",
+  "kr": "신비의 마법서",
+  "en": "Mystic Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530122",
+  "tw": "救援魔法書",
+  "kr": "구원의 마법서",
+  "en": "Salvation Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530123",
+  "tw": "悲嘆魔法書",
+  "kr": "비탄의 마법서",
+  "en": "Lament Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530124",
+  "tw": "詛咒魔法書",
+  "kr": "저주의 마법서",
+  "en": "Cursed Spellbook",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110530129",
+  "tw": "亞提埃爾法書",
+  "kr": "아티엘의 법서",
+  "en": "Atiel Codex",
+  "cat": "법서",
+  "grade": "Unique"
+ },
+ {
+  "id": "110540002",
+  "tw": "元老魔法書",
+  "kr": "원로의 마법서",
+  "en": "Elder Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540003",
+  "tw": "神殿守護者魔法書",
+  "kr": "신전 수호자의 마법서",
+  "en": "Temple Guardian Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540004",
+  "tw": "幻影魔法書",
+  "kr": "환영의 마법서",
+  "en": "Illusion Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540006",
+  "tw": "遺物發現者魔法書",
+  "kr": "유물 발견자의 마법서",
+  "en": "Relic Collector Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540007",
+  "tw": "實利主義者魔法書",
+  "kr": "실리주의자의 마법서",
+  "en": "Pragmatist Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540008",
+  "tw": "破壞魔法書",
+  "kr": "파괴의 마법서",
+  "en": "Destruction Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540009",
+  "tw": "防衛兵魔法書",
+  "kr": "방위병의 마법서",
+  "en": "Defender Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540010",
+  "tw": "呢喃忘卻魔法書",
+  "kr": "속삭이는 망각의 마법서",
+  "en": "Whispering Oblivion Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540011",
+  "tw": "求血魔法書",
+  "kr": "피를 부르는 마법서",
+  "en": "Bloodthirsty Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540012",
+  "tw": "匠人閃耀的真實魔法書",
+  "kr": "장인의 빛나는 진실의 마법서",
+  "en": "Expert's Splendent Truth Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540013",
+  "tw": "達人真實魔法書",
+  "kr": "달인의 진실의 마법서",
+  "en": "Artisan's Truth Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540022",
+  "tw": "赤剛玉魔法書",
+  "kr": "붉은 강옥의 마법서",
+  "en": "Red Agate Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540023",
+  "tw": "信仰魔法書",
+  "kr": "신앙의 마법서",
+  "en": "Faith Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540025",
+  "tw": "煩惱魔法書",
+  "kr": "번뇌의 마법서",
+  "en": "Anguish Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540026",
+  "tw": "分裂魔法書",
+  "kr": "분열의 마법서",
+  "en": "Division Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540027",
+  "tw": "神聖峽谷魔法書",
+  "kr": "신성한 협곡의 마법서",
+  "en": "Divine Canyon Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540028",
+  "tw": "墮落審判官魔法書",
+  "kr": "타락한 심판관의 마법서",
+  "en": "Corrupted Judicator Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540030",
+  "tw": "漂流者魔法書",
+  "kr": "표류자의 마법서",
+  "en": "Drifter Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540031",
+  "tw": "朝聖者魔法書",
+  "kr": "순례자의 마법서",
+  "en": "Pilgrim Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540034",
+  "tw": "復仇者魔法書",
+  "kr": "복수자의 마법서",
+  "en": "Avenger Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540035",
+  "tw": "解放者魔法書",
+  "kr": "해방자의 마법서",
+  "en": "Liberator Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540038",
+  "tw": "秩序魔法書",
+  "kr": "질서의 마법서",
+  "en": "Order Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540039",
+  "tw": "規律魔法書",
+  "kr": "규율의 마법서",
+  "en": "Discipline Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540040",
+  "tw": "誓約魔法書",
+  "kr": "서약의 마법서",
+  "en": "Vowed Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540045",
+  "tw": "不屈魔法書",
+  "kr": "불굴의 마법서",
+  "en": "Unyielding Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540046",
+  "tw": "黑爪魔法書",
+  "kr": "검은 발톱의 마법서",
+  "en": "Black Claw Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540053",
+  "tw": "狂氣魔法書",
+  "kr": "광기의 마법서",
+  "en": "Lunatic Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110540056",
+  "tw": "密約魔法書",
+  "kr": "밀약의 마법서",
+  "en": "Pact-Bound Spellbook",
+  "cat": "법서",
+  "grade": "Legend"
+ },
+ {
+  "id": "110550003",
+  "tw": "雨林魔法書",
+  "kr": "비오는 숲의 마법서",
+  "en": "Rainy Forest Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550004",
+  "tw": "青空魔法書",
+  "kr": "천공의 마법서",
+  "en": "Ethereal Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550005",
+  "tw": "流星魔法書",
+  "kr": "유성의 마법서",
+  "en": "Comet Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550008",
+  "tw": "暴風魔法書",
+  "kr": "폭풍의 마법서",
+  "en": "Tempest Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550009",
+  "tw": "渾沌魔法書",
+  "kr": "혼돈의 마법서",
+  "en": "Chaos Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550010",
+  "tw": "光明魔法書",
+  "kr": "광명의 마법서",
+  "en": "Luminous Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550011",
+  "tw": "戰線魔法書",
+  "kr": "전선의 마법서",
+  "en": "Frontline Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550012",
+  "tw": "侵入者魔法書",
+  "kr": "침입자의 마법서",
+  "en": "Intruder Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550013",
+  "tw": "浪人魔法書",
+  "kr": "떠돌이의 마법서",
+  "en": "Vagabond Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550014",
+  "tw": "閃耀的真實魔法書",
+  "kr": "빛나는 진실의 마법서",
+  "en": "Splendent Truth Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550015",
+  "tw": "匠人真實魔法書",
+  "kr": "장인의 진실의 마법서",
+  "en": "Expert's Truth Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550026",
+  "tw": "微風魔法書",
+  "kr": "산들바람의 마법서",
+  "en": "Wind Breeze Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550027",
+  "tw": "清晨魔法書",
+  "kr": "새벽의 마법서",
+  "en": "Dawn Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550028",
+  "tw": "黎明魔法書",
+  "kr": "여명의 마법서",
+  "en": "Twilight Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550033",
+  "tw": "追趕者魔法書",
+  "kr": "쫓는 자의 마법서",
+  "en": "Chaser Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550034",
+  "tw": "昔日傭兵團長魔法書",
+  "kr": "옛 용병단장의 마법서",
+  "en": "Old Mercenary Commander Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550035",
+  "tw": "奇緣魔法書",
+  "kr": "기연의 마법서",
+  "en": "Strange Karma Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110550046",
+  "tw": "褪色的剛玉魔法書",
+  "kr": "빛바랜 강옥의 마법서",
+  "en": "Faded Agate Spellbook",
+  "cat": "법서",
+  "grade": "Rare"
+ },
+ {
+  "id": "110560001",
+  "tw": "老舊魔法書",
+  "kr": "낡은 마법서",
+  "en": "Worn Spellbook",
+  "cat": "법서",
+  "grade": "Common"
+ },
+ {
+  "id": "110560008",
+  "tw": "訓練用魔法書",
+  "kr": "훈련용 마법서",
+  "en": "Training Spellbook",
+  "cat": "법서",
+  "grade": "Common"
+ },
+ {
+  "id": "110560017",
+  "tw": "被遺忘的魔法書",
+  "kr": "잊혀진 마법서",
+  "en": "Forgotten Spellbook",
+  "cat": "법서",
+  "grade": "Common"
+ },
+ {
+  "id": "110560018",
+  "tw": "河邊魔法書",
+  "kr": "강가의 마법서",
+  "en": "Riverside Spellbook",
+  "cat": "법서",
+  "grade": "Common"
+ },
+ {
+  "id": "110560021",
+  "tw": "陰影魔法書",
+  "kr": "그늘의 마법서",
+  "en": "Shade Spellbook",
+  "cat": "법서",
+  "grade": "Common"
+ },
+ {
+  "id": "110560022",
+  "tw": "幻夢魔法書",
+  "kr": "환몽의 마법서",
+  "en": "Phantasm Spellbook",
+  "cat": "법서",
+  "grade": "Common"
+ },
+ {
+  "id": "110560023",
+  "tw": "真實魔法書",
+  "kr": "진실의 마법서",
+  "en": "Truth Spellbook",
+  "cat": "법서",
+  "grade": "Common"
+ },
+ {
+  "id": "110560025",
+  "tw": "大地魔法書",
+  "kr": "대지의 마법서",
+  "en": "Earth Spellbook",
+  "cat": "법서",
+  "grade": "Common"
+ },
+ {
+  "id": "110620001",
+  "tw": "應龍王法珠",
+  "kr": "응룡왕의 보주",
+  "en": "Yinglong Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620003",
+  "tw": "盧德萊深淵玉",
+  "kr": "루드라의 심연옥",
+  "en": "Ludra's Abyssal Jade",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620004",
+  "tw": "守衛者軍團長法珠",
+  "kr": "가디언 군단장의 보주",
+  "en": "Guardian High Commander Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620005",
+  "tw": "執政官軍團長法珠",
+  "kr": "아칸 군단장의 보주",
+  "en": "Archon High Commander Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620006",
+  "tw": "閃耀的應龍王法珠",
+  "kr": "빛나는 응룡왕의 보주",
+  "en": "Splendent Yinglong Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620012",
+  "tw": "精銳守衛者軍團長法珠",
+  "kr": "정예 가디언 군단장의 보주",
+  "en": "Elite Guardian High Commander Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620013",
+  "tw": "精銳執政官軍團長法珠",
+  "kr": "정예 아칸 군단장의 보주",
+  "en": "Elite Archon High Commander Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620015",
+  "tw": "被侵蝕的支配者紅焰玉",
+  "kr": "침식된 지배자의 홍염옥",
+  "en": "Eroded Dominator's Crimson Flame Jade",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620017",
+  "tw": "創龍王法珠",
+  "kr": "창룡왕의 보주",
+  "en": "Genesis Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620019",
+  "tw": "閃耀的創龍王法珠",
+  "kr": "빛나는 창룡왕의 보주",
+  "en": "Splendent Genesis Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620029",
+  "tw": "熔岩心臟空虛玉",
+  "kr": "용암 심장의 공허옥",
+  "en": "Lava Heart's Void Jade",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620031",
+  "tw": "守衛者親衛隊長法珠",
+  "kr": "가디언 친위대장의 보주",
+  "en": "Guardian Praetorian Captain Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620032",
+  "tw": "執政官親衛隊長法珠",
+  "kr": "아칸 친위대장의 보주",
+  "en": "Archon Praetorian Captain Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620033",
+  "tw": "精銳守衛者親衛隊長法珠",
+  "kr": "정예 가디언 친위대장의 보주",
+  "en": "Elite Guardian Praetorian Captain Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620034",
+  "tw": "精銳執政官親衛隊長法珠",
+  "kr": "정예 아칸 친위대장의 보주",
+  "en": "Elite Archon Praetorian Captain Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620035",
+  "tw": "[真]創龍王法珠",
+  "kr": "[진] 창룡왕의 보주",
+  "en": "[True] Genesis Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620037",
+  "tw": "[真]閃耀的創龍王法珠",
+  "kr": "[진] 빛나는 창룡왕의 보주",
+  "en": "[True] Splendent Genesis Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620043",
+  "tw": "解放白夜真理",
+  "kr": "해방된 백야의 진리",
+  "en": "Liberated White Night's Truth",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620045",
+  "tw": "[真]守衛者親衛隊長法珠",
+  "kr": "[진] 가디언 친위대장의 보주",
+  "en": "[True] Guardian Praetorian Captain Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110620046",
+  "tw": "[真]執政官親衛隊長法珠",
+  "kr": "[진] 아칸 친위대장의 보주",
+  "en": "[True] Archon Praetorian Captain Orb",
+  "cat": "보주",
+  "grade": "Epic"
+ },
+ {
+  "id": "110630002",
+  "tw": "智慧法珠",
+  "kr": "지혜의 보주",
+  "en": "Wisdom Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630003",
+  "tw": "聖靈法珠",
+  "kr": "성령의 보주",
+  "en": "Holy Spirit Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630006",
+  "tw": "幻象法珠",
+  "kr": "환상의 보주",
+  "en": "Fantasy Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630007",
+  "tw": "死靈法珠",
+  "kr": "사령의 보주",
+  "en": "Spectral Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630010",
+  "tw": "平靜法珠",
+  "kr": "평정의 보주",
+  "en": "Tranquility Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630011",
+  "tw": "勇氣法珠",
+  "kr": "용기의 보주",
+  "en": "Courage Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630012",
+  "tw": "沒落古代神法珠",
+  "kr": "몰락한 고대신의 보주",
+  "en": "Fallen Ancient God Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630013",
+  "tw": "達人閃耀的真實法珠",
+  "kr": "달인의 빛나는 진실의 보주",
+  "en": "Artisan's Splendent Truth Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630015",
+  "tw": "真龍王法珠",
+  "kr": "진룡왕의 보주",
+  "en": "True Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630016",
+  "tw": "白龍王法珠",
+  "kr": "백룡왕의 보주",
+  "en": "White Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630017",
+  "tw": "閃耀的真龍王法珠",
+  "kr": "빛나는 진룡왕의 보주",
+  "en": "Splendent True Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630018",
+  "tw": "閃耀的白龍王法珠",
+  "kr": "빛나는 백룡왕의 보주",
+  "en": "Splendent White Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630023",
+  "tw": "鳴龍王法珠",
+  "kr": "명룡왕의 보주",
+  "en": "Wise Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630026",
+  "tw": "守衛者十夫長法珠",
+  "kr": "가디언 십부장의 보주",
+  "en": "Guardian Decurion Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630027",
+  "tw": "守衛者百夫長法珠",
+  "kr": "가디언 백부장의 보주",
+  "en": "Guardian Centurion Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630028",
+  "tw": "守衛者千夫長法珠",
+  "kr": "가디언 천부장의 보주",
+  "en": "Guardian Chiliarch Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630030",
+  "tw": "執政官十夫長法珠",
+  "kr": "아칸 십부장의 보주",
+  "en": "Archon Decurion Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630031",
+  "tw": "執政官百夫長法珠",
+  "kr": "아칸 백부장의 보주",
+  "en": "Archon Centurion Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630032",
+  "tw": "執政官千夫長法珠",
+  "kr": "아칸 천부장의 보주",
+  "en": "Archon Chiliarch Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630033",
+  "tw": "克羅梅德寶玉",
+  "kr": "크로메데의 보옥",
+  "en": "Kromede Jewel",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630035",
+  "tw": "破裂寶玉",
+  "kr": "파열의 보옥",
+  "en": "Rupture Jewel",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630036",
+  "tw": "奧拉姆斯法珠",
+  "kr": "아울라무스의 보주",
+  "en": "Aulamus Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630037",
+  "tw": "憤怒的克羅梅德寶玉",
+  "kr": "분노한 크로메데의 보옥",
+  "en": "Enraged Kromede Jewel",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630039",
+  "tw": "真理宇宙",
+  "kr": "진리의 우주",
+  "en": "Universe of Truth",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630044",
+  "tw": "迷宮中心",
+  "kr": "미궁의 중심",
+  "en": "Labyrinth's Heart",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630045",
+  "tw": "閃耀的鳴龍王法珠",
+  "kr": "빛나는 명룡왕의 보주",
+  "en": "Splendent Wise Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630047",
+  "tw": "魂魄法珠",
+  "kr": "혼백의 보주",
+  "en": "Spiritforged Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630060",
+  "tw": "深淵法珠",
+  "kr": "심연의 보주",
+  "en": "Abyssal Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630085",
+  "tw": "苦惱的巴卡爾摩寶玉",
+  "kr": "고뇌하는 바카르마의 보옥",
+  "en": "Anguished Bakarma Jewel",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630087",
+  "tw": "天龍王法珠",
+  "kr": "천룡왕의 보주",
+  "en": "Heavenly Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630089",
+  "tw": "閃耀的天龍王法珠",
+  "kr": "빛나는 천룡왕의 보주",
+  "en": "Splendent Heavenly Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630110",
+  "tw": "納特哈拉寶玉",
+  "kr": "나트하라의 보옥",
+  "en": "Nathara Jewel",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630112",
+  "tw": "玄龍王法珠",
+  "kr": "현룡왕의 보주",
+  "en": "Obsidian Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630114",
+  "tw": "閃耀的玄龍王法珠",
+  "kr": "빛나는 현룡왕의 보주",
+  "en": "Splendent Obsidian Dragon Lord Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630120",
+  "tw": "飛翔的守護者寶玉",
+  "kr": "비상하는 데바의 보옥",
+  "en": "Soaring Daeva Jewel",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630121",
+  "tw": "玄祕法珠",
+  "kr": "신비의 보주",
+  "en": "Mystic Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630122",
+  "tw": "救援法珠",
+  "kr": "구원의 보주",
+  "en": "Salvation Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630123",
+  "tw": "悲嘆法珠",
+  "kr": "비탄의 보주",
+  "en": "Lament Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630124",
+  "tw": "詛咒法珠",
+  "kr": "저주의 보주",
+  "en": "Cursed Orb",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110630129",
+  "tw": "亞提埃爾寶玉",
+  "kr": "아티엘의 보옥",
+  "en": "Atiel Jewel",
+  "cat": "보주",
+  "grade": "Unique"
+ },
+ {
+  "id": "110640002",
+  "tw": "元老法珠",
+  "kr": "원로의 보주",
+  "en": "Elder Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640003",
+  "tw": "神殿守護者法珠",
+  "kr": "신전 수호자의 보주",
+  "en": "Temple Guardian Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640004",
+  "tw": "幻影法珠",
+  "kr": "환영의 보주",
+  "en": "Illusion Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640006",
+  "tw": "遺物發現者法珠",
+  "kr": "유물 발견자의 보주",
+  "en": "Relic Collector Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640007",
+  "tw": "實利主義者法珠",
+  "kr": "실리주의자의 보주",
+  "en": "Pragmatist Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640008",
+  "tw": "破壞法珠",
+  "kr": "파괴의 보주",
+  "en": "Destruction Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640009",
+  "tw": "防衛兵法珠",
+  "kr": "방위병의 보주",
+  "en": "Defender Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640010",
+  "tw": "呢喃忘卻法珠",
+  "kr": "속삭이는 망각의 보주",
+  "en": "Whispering Oblivion Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640011",
+  "tw": "求血法珠",
+  "kr": "피를 부르는 보주",
+  "en": "Bloodthirsty Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640012",
+  "tw": "匠人閃耀的真實法珠",
+  "kr": "장인의 빛나는 진실의 보주",
+  "en": "Expert's Splendent Truth Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640013",
+  "tw": "達人真實法珠",
+  "kr": "달인의 진실의 보주",
+  "en": "Artisan's Truth Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640022",
+  "tw": "赤剛玉法珠",
+  "kr": "붉은 강옥의 보주",
+  "en": "Red Agate Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640023",
+  "tw": "信仰法珠",
+  "kr": "신앙의 보주",
+  "en": "Faith Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640025",
+  "tw": "煩惱法珠",
+  "kr": "번뇌의 보주",
+  "en": "Anguish Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640026",
+  "tw": "分裂法珠",
+  "kr": "분열의 보주",
+  "en": "Division Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640027",
+  "tw": "神聖峽谷法珠",
+  "kr": "신성한 협곡의 보주",
+  "en": "Divine Canyon Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640028",
+  "tw": "墮落審判官法珠",
+  "kr": "타락한 심판관의 보주",
+  "en": "Corrupted Judicator Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640030",
+  "tw": "漂流者法珠",
+  "kr": "표류자의 보주",
+  "en": "Drifter Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640031",
+  "tw": "朝聖者法珠",
+  "kr": "순례자의 보주",
+  "en": "Pilgrim Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640034",
+  "tw": "復仇者法珠",
+  "kr": "복수자의 보주",
+  "en": "Avenger Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640035",
+  "tw": "解放者法珠",
+  "kr": "해방자의 보주",
+  "en": "Liberator Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640038",
+  "tw": "秩序法珠",
+  "kr": "질서의 보주",
+  "en": "Order Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640039",
+  "tw": "規律法珠",
+  "kr": "규율의 보주",
+  "en": "Discipline Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640040",
+  "tw": "誓約法珠",
+  "kr": "서약의 보주",
+  "en": "Vowed Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640045",
+  "tw": "不屈法珠",
+  "kr": "불굴의 보주",
+  "en": "Unyielding Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640046",
+  "tw": "黑爪法珠",
+  "kr": "검은 발톱의 보주",
+  "en": "Black Claw Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640053",
+  "tw": "狂氣法珠",
+  "kr": "광기의 보주",
+  "en": "Lunatic Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110640056",
+  "tw": "密約法珠",
+  "kr": "밀약의 보주",
+  "en": "Pact-Bound Orb",
+  "cat": "보주",
+  "grade": "Legend"
+ },
+ {
+  "id": "110650003",
+  "tw": "雨林法珠",
+  "kr": "비오는 숲의 보주",
+  "en": "Rainy Forest Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650004",
+  "tw": "青空法珠",
+  "kr": "천공의 보주",
+  "en": "Ethereal Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650005",
+  "tw": "流星法珠",
+  "kr": "유성의 보주",
+  "en": "Comet Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650008",
+  "tw": "暴風法珠",
+  "kr": "폭풍의 보주",
+  "en": "Tempest Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650009",
+  "tw": "渾沌法珠",
+  "kr": "혼돈의 보주",
+  "en": "Chaos Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650010",
+  "tw": "光明法珠",
+  "kr": "광명의 보주",
+  "en": "Luminous Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650011",
+  "tw": "戰線法珠",
+  "kr": "전선의 보주",
+  "en": "Frontline Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650012",
+  "tw": "侵入者法珠",
+  "kr": "침입자의 보주",
+  "en": "Intruder Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650013",
+  "tw": "浪人法珠",
+  "kr": "떠돌이의 보주",
+  "en": "Vagabond Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650014",
+  "tw": "閃耀的真實法珠",
+  "kr": "빛나는 진실의 보주",
+  "en": "Splendent Truth Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650015",
+  "tw": "匠人真實法珠",
+  "kr": "장인의 진실의 보주",
+  "en": "Expert's Truth Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650026",
+  "tw": "微風法珠",
+  "kr": "산들바람의 보주",
+  "en": "Wind Breeze Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650027",
+  "tw": "清晨法珠",
+  "kr": "새벽의 보주",
+  "en": "Dawn Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650028",
+  "tw": "黎明法珠",
+  "kr": "여명의 보주",
+  "en": "Twilight Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650033",
+  "tw": "追趕者法珠",
+  "kr": "쫓는 자의 보주",
+  "en": "Chaser Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650034",
+  "tw": "昔日傭兵團長法珠",
+  "kr": "옛 용병단장의 보주",
+  "en": "Old Mercenary Commander Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650035",
+  "tw": "奇緣法珠",
+  "kr": "기연의 보주",
+  "en": "Strange Karma Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110650046",
+  "tw": "褪色的剛玉法珠",
+  "kr": "빛바랜 강옥의 보주",
+  "en": "Faded Agate Orb",
+  "cat": "보주",
+  "grade": "Rare"
+ },
+ {
+  "id": "110660001",
+  "tw": "老舊法珠",
+  "kr": "낡은 보주",
+  "en": "Worn Orb",
+  "cat": "보주",
+  "grade": "Common"
+ },
+ {
+  "id": "110660008",
+  "tw": "訓練用法珠",
+  "kr": "훈련용 보주",
+  "en": "Training Orb",
+  "cat": "보주",
+  "grade": "Common"
+ },
+ {
+  "id": "110660017",
+  "tw": "被遺忘的法珠",
+  "kr": "잊혀진 보주",
+  "en": "Forgotten Orb",
+  "cat": "보주",
+  "grade": "Common"
+ },
+ {
+  "id": "110660018",
+  "tw": "河邊法珠",
+  "kr": "강가의 보주",
+  "en": "Riverside Orb",
+  "cat": "보주",
+  "grade": "Common"
+ },
+ {
+  "id": "110660021",
+  "tw": "陰影法珠",
+  "kr": "그늘의 보주",
+  "en": "Shade Orb",
+  "cat": "보주",
+  "grade": "Common"
+ },
+ {
+  "id": "110660022",
+  "tw": "幻夢法珠",
+  "kr": "환몽의 보주",
+  "en": "Phantasm Orb",
+  "cat": "보주",
+  "grade": "Common"
+ },
+ {
+  "id": "110660023",
+  "tw": "真實法珠",
+  "kr": "진실의 보주",
+  "en": "Truth Orb",
+  "cat": "보주",
+  "grade": "Common"
+ },
+ {
+  "id": "110660025",
+  "tw": "大地法珠",
+  "kr": "대지의 보주",
+  "en": "Earth Orb",
+  "cat": "보주",
+  "grade": "Common"
+ },
+ {
+  "id": "110720001",
+  "tw": "應龍王釘錘",
+  "kr": "응룡왕의 전곤",
+  "en": "Yinglong Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720003",
+  "tw": "盧德萊滅錘",
+  "kr": "루드라의 멸곤",
+  "en": "Ludra's Fatal Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720004",
+  "tw": "守衛者軍團長釘錘",
+  "kr": "가디언 군단장의 전곤",
+  "en": "Guardian High Commander Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720005",
+  "tw": "執政官軍團長釘錘",
+  "kr": "아칸 군단장의 전곤",
+  "en": "Archon High Commander Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720006",
+  "tw": "閃耀的應龍王釘錘",
+  "kr": "빛나는 응룡왕의 전곤",
+  "en": "Splendent Yinglong Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720012",
+  "tw": "精銳守衛者軍團長釘錘",
+  "kr": "정예 가디언 군단장의 전곤",
+  "en": "Elite Guardian High Commander Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720013",
+  "tw": "精銳執政官軍團長釘錘",
+  "kr": "정예 아칸 군단장의 전곤",
+  "en": "Elite Archon High Commander Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720015",
+  "tw": "被侵蝕的支配者赤熱錘",
+  "kr": "침식된 지배자의 적열망치",
+  "en": "Eroded Dominator's Searing Hammer",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720017",
+  "tw": "創龍王釘錘",
+  "kr": "창룡왕의 전곤",
+  "en": "Genesis Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720019",
+  "tw": "閃耀的創龍王釘錘",
+  "kr": "빛나는 창룡왕의 전곤",
+  "en": "Splendent Genesis Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720029",
+  "tw": "熔岩心臟火碎錘",
+  "kr": "용암 심장의 화쇄곤",
+  "en": "Lava Heart Pyroclastic Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720031",
+  "tw": "守衛者親衛隊長釘錘",
+  "kr": "가디언 친위대장의 전곤",
+  "en": "Guardian Praetorian Captain Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720032",
+  "tw": "執政官親衛隊長釘錘",
+  "kr": "아칸 친위대장의 전곤",
+  "en": "Archon Praetorian Captain Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720033",
+  "tw": "精銳守衛者親衛隊長釘錘",
+  "kr": "정예 가디언 친위대장의 전곤",
+  "en": "Elite Guardian Praetorian Captain Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720034",
+  "tw": "精銳執政官親衛隊長釘錘",
+  "kr": "정예 아칸 친위대장의 전곤",
+  "en": "Elite Archon Praetorian Captain Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720035",
+  "tw": "[真]創龍王釘錘",
+  "kr": "[진] 창룡왕의 전곤",
+  "en": "[True] Genesis Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720037",
+  "tw": "[真]閃耀的創龍王釘錘",
+  "kr": "[진] 빛나는 창룡왕의 전곤",
+  "en": "[True] Splendent Genesis Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720043",
+  "tw": "解放白夜冰碎錘",
+  "kr": "해방된 백야의 빙쇄곤",
+  "en": "Liberated White Night's Icebreaker Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720045",
+  "tw": "[真]守衛者親衛隊長釘錘",
+  "kr": "[진] 가디언 친위대장의 전곤",
+  "en": "[True] Guardian Praetorian Captain Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110720046",
+  "tw": "[真]執政官親衛隊長釘錘",
+  "kr": "[진] 아칸 친위대장의 전곤",
+  "en": "[True] Archon Praetorian Captain Mace",
+  "cat": "전곤",
+  "grade": "Epic"
+ },
+ {
+  "id": "110730002",
+  "tw": "智慧釘錘",
+  "kr": "지혜의 전곤",
+  "en": "Wisdom Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730003",
+  "tw": "聖靈釘錘",
+  "kr": "성령의 전곤",
+  "en": "Holy Spirit Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730006",
+  "tw": "幻象釘錘",
+  "kr": "환상의 전곤",
+  "en": "Fantasy Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730007",
+  "tw": "死靈釘錘",
+  "kr": "사령의 전곤",
+  "en": "Spectral Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730010",
+  "tw": "平靜釘錘",
+  "kr": "평정의 전곤",
+  "en": "Tranquility Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730011",
+  "tw": "勇氣釘錘",
+  "kr": "용기의 전곤",
+  "en": "Courage Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730012",
+  "tw": "沒落古代神釘錘",
+  "kr": "몰락한 고대신의 전곤",
+  "en": "Fallen Ancient God Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730013",
+  "tw": "達人閃耀的奧里哈康釘錘",
+  "kr": "달인의 빛나는 오리하르콘 전곤",
+  "en": "Artisan's Splendent Orichalcum Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730015",
+  "tw": "真龍王釘錘",
+  "kr": "진룡왕의 전곤",
+  "en": "True Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730016",
+  "tw": "白龍王釘錘",
+  "kr": "백룡왕의 전곤",
+  "en": "White Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730017",
+  "tw": "閃耀的真龍王釘錘",
+  "kr": "빛나는 진룡왕의 전곤",
+  "en": "Splendent True Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730018",
+  "tw": "閃耀的白龍王釘錘",
+  "kr": "빛나는 백룡왕의 전곤",
+  "en": "Splendent White Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730023",
+  "tw": "鳴龍王釘錘",
+  "kr": "명룡왕의 전곤",
+  "en": "Wise Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730026",
+  "tw": "守衛者十夫長釘錘",
+  "kr": "가디언 십부장의 전곤",
+  "en": "Guardian Decurion Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730027",
+  "tw": "守衛者百夫長釘錘",
+  "kr": "가디언 백부장의 전곤",
+  "en": "Guardian Centurion Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730028",
+  "tw": "守衛者千夫長釘錘",
+  "kr": "가디언 천부장의 전곤",
+  "en": "Guardian Chiliarch Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730030",
+  "tw": "執政官十夫長釘錘",
+  "kr": "아칸 십부장의 전곤",
+  "en": "Archon Decurion Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730031",
+  "tw": "執政官百夫長釘錘",
+  "kr": "아칸 백부장의 전곤",
+  "en": "Archon Centurion Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730032",
+  "tw": "執政官千夫長釘錘",
+  "kr": "아칸 천부장의 전곤",
+  "en": "Archon Chiliarch Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730033",
+  "tw": "克羅梅德戰鬥錘",
+  "kr": "크로메데의 전투망치",
+  "en": "Kromede Warhammer",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730035",
+  "tw": "破裂戰鬥錘",
+  "kr": "파열의 전투망치",
+  "en": "Rupture Warhammer",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730036",
+  "tw": "奧拉姆斯釘錘",
+  "kr": "아울라무스의 전곤",
+  "en": "Aulamus Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730037",
+  "tw": "憤怒的克羅梅德戰鬥錘",
+  "kr": "분노한 크로메데의 전투망치",
+  "en": "Enraged Kromede Warhammer",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730039",
+  "tw": "殘酷面貌",
+  "kr": "잔혹한 면모",
+  "en": "Cruel Visage",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730044",
+  "tw": "無窮潛力",
+  "kr": "무궁한 잠재력",
+  "en": "Infinite Potential",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730045",
+  "tw": "閃耀的鳴龍王釘錘",
+  "kr": "빛나는 명룡왕의 전곤",
+  "en": "Splendent Wise Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730047",
+  "tw": "魂魄釘錘",
+  "kr": "혼백의 전곤",
+  "en": "Spiritforged Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730060",
+  "tw": "深淵釘錘",
+  "kr": "심연의 전곤",
+  "en": "Abyssal Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730085",
+  "tw": "苦惱的巴卡爾摩釘錘",
+  "kr": "고뇌하는 바카르마의 전곤",
+  "en": "Anguished Bakarma Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730087",
+  "tw": "天龍王釘錘",
+  "kr": "천룡왕의 전곤",
+  "en": "Heavenly Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730089",
+  "tw": "閃耀的天龍王釘錘",
+  "kr": "빛나는 천룡왕의 전곤",
+  "en": "Splendent Heavenly Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730110",
+  "tw": "納特哈拉釘錘",
+  "kr": "나트하라의 전곤",
+  "en": "Nathara Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730112",
+  "tw": "玄龍王釘錘",
+  "kr": "현룡왕의 전곤",
+  "en": "Obsidian Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730114",
+  "tw": "閃耀的玄龍王釘錘",
+  "kr": "빛나는 현룡왕의 전곤",
+  "en": "Splendent Obsidian Dragon Lord Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730120",
+  "tw": "飛翔的守護者釘錘",
+  "kr": "비상하는 데바의 전곤",
+  "en": "Soaring Daeva Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730121",
+  "tw": "玄祕釘錘",
+  "kr": "신비의 전곤",
+  "en": "Mystic Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730122",
+  "tw": "救援釘錘",
+  "kr": "구원의 전곤",
+  "en": "Salvation Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730123",
+  "tw": "悲嘆釘錘",
+  "kr": "비탄의 전곤",
+  "en": "Lament Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730124",
+  "tw": "詛咒釘錘",
+  "kr": "저주의 전곤",
+  "en": "Cursed Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110730129",
+  "tw": "亞提埃爾釘錘",
+  "kr": "아티엘의 전곤",
+  "en": "Atiel Mace",
+  "cat": "전곤",
+  "grade": "Unique"
+ },
+ {
+  "id": "110740002",
+  "tw": "元老釘錘",
+  "kr": "원로의 전곤",
+  "en": "Elder Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740003",
+  "tw": "神殿守護者釘錘",
+  "kr": "신전 수호자의 전곤",
+  "en": "Temple Guardian Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740004",
+  "tw": "幻影釘錘",
+  "kr": "환영의 전곤",
+  "en": "Illusion Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740006",
+  "tw": "遺物發現者釘錘",
+  "kr": "유물 발견자의 전곤",
+  "en": "Relic Collector Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740007",
+  "tw": "實利主義者釘錘",
+  "kr": "실리주의자의 전곤",
+  "en": "Pragmatist Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740008",
+  "tw": "破壞釘錘",
+  "kr": "파괴의 전곤",
+  "en": "Destruction Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740009",
+  "tw": "防衛兵釘錘",
+  "kr": "방위병의 전곤",
+  "en": "Defender Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740010",
+  "tw": "呢喃忘卻釘錘",
+  "kr": "속삭이는 망각의 전곤",
+  "en": "Whispering Oblivion Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740011",
+  "tw": "求血釘錘",
+  "kr": "피를 부르는 전곤",
+  "en": "Bloodthirsty Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740012",
+  "tw": "匠人閃耀的奧里哈康釘錘",
+  "kr": "장인의 빛나는 오리하르콘 전곤",
+  "en": "Expert's Splendent Orichalcum Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740013",
+  "tw": "達人奧里哈康釘錘",
+  "kr": "달인의 오리하르콘 전곤",
+  "en": "Artisan's Orichalcum Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740022",
+  "tw": "赤剛玉釘錘",
+  "kr": "붉은 강옥의 전곤",
+  "en": "Red Agate Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740023",
+  "tw": "信仰釘錘",
+  "kr": "신앙의 전곤",
+  "en": "Faith Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740025",
+  "tw": "煩惱釘錘",
+  "kr": "번뇌의 전곤",
+  "en": "Anguish Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740026",
+  "tw": "分裂釘錘",
+  "kr": "분열의 전곤",
+  "en": "Division Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740027",
+  "tw": "神聖峽谷釘錘",
+  "kr": "신성한 협곡의 전곤",
+  "en": "Divine Canyon Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740028",
+  "tw": "墮落審判官釘錘",
+  "kr": "타락한 심판관의 전곤",
+  "en": "Corrupted Judicator Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740030",
+  "tw": "漂流者釘錘",
+  "kr": "표류자의 전곤",
+  "en": "Drifter Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740031",
+  "tw": "朝聖者釘錘",
+  "kr": "순례자의 전곤",
+  "en": "Pilgrim Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740034",
+  "tw": "復仇者釘錘",
+  "kr": "복수자의 전곤",
+  "en": "Avenger Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740035",
+  "tw": "解放者釘錘",
+  "kr": "해방자의 전곤",
+  "en": "Liberator Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740038",
+  "tw": "秩序釘錘",
+  "kr": "질서의 전곤",
+  "en": "Order Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740039",
+  "tw": "規律釘錘",
+  "kr": "규율의 전곤",
+  "en": "Discipline Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740040",
+  "tw": "誓約釘錘",
+  "kr": "서약의 전곤",
+  "en": "Vowed Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740045",
+  "tw": "不屈釘錘",
+  "kr": "불굴의 전곤",
+  "en": "Unyielding Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740046",
+  "tw": "黑爪釘錘",
+  "kr": "검은 발톱의 전곤",
+  "en": "Black Claw Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740053",
+  "tw": "狂氣釘錘",
+  "kr": "광기의 전곤",
+  "en": "Lunatic Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110740056",
+  "tw": "密約釘錘",
+  "kr": "밀약의 전곤",
+  "en": "Pact-Bound Mace",
+  "cat": "전곤",
+  "grade": "Legend"
+ },
+ {
+  "id": "110750003",
+  "tw": "雨林釘錘",
+  "kr": "비오는 숲의 전곤",
+  "en": "Rainy Forest Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750004",
+  "tw": "青空釘錘",
+  "kr": "천공의 전곤",
+  "en": "Ethereal Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750005",
+  "tw": "流星釘錘",
+  "kr": "유성의 전곤",
+  "en": "Comet Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750008",
+  "tw": "暴風釘錘",
+  "kr": "폭풍의 전곤",
+  "en": "Tempest Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750009",
+  "tw": "渾沌釘錘",
+  "kr": "혼돈의 전곤",
+  "en": "Chaos Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750010",
+  "tw": "光明釘錘",
+  "kr": "광명의 전곤",
+  "en": "Luminous Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750011",
+  "tw": "戰線釘錘",
+  "kr": "전선의 전곤",
+  "en": "Frontline Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750012",
+  "tw": "侵入者釘錘",
+  "kr": "침입자의 전곤",
+  "en": "Intruder Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750013",
+  "tw": "浪人釘錘",
+  "kr": "떠돌이의 전곤",
+  "en": "Vagabond Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750014",
+  "tw": "閃耀的奧里哈康釘錘",
+  "kr": "빛나는 오리하르콘 전곤",
+  "en": "Splendent Orichalcum Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750015",
+  "tw": "匠人奧里哈康釘錘",
+  "kr": "장인의 오리하르콘 전곤",
+  "en": "Expert's Orichalcum Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750026",
+  "tw": "微風釘錘",
+  "kr": "산들바람의 전곤",
+  "en": "Wind Breeze Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750027",
+  "tw": "清晨釘錘",
+  "kr": "새벽의 전곤",
+  "en": "Dawn Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750028",
+  "tw": "黎明釘錘",
+  "kr": "여명의 전곤",
+  "en": "Twilight Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750033",
+  "tw": "追趕者釘錘",
+  "kr": "쫓는 자의 전곤",
+  "en": "Chaser Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750034",
+  "tw": "昔日傭兵團長釘錘",
+  "kr": "옛 용병단장의 전곤",
+  "en": "Old Mercenary Commander Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750035",
+  "tw": "奇緣釘錘",
+  "kr": "기연의 전곤",
+  "en": "Strange Karma Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110750046",
+  "tw": "褪色的剛玉釘錘",
+  "kr": "빛바랜 강옥의 전곤",
+  "en": "Faded Agate Mace",
+  "cat": "전곤",
+  "grade": "Rare"
+ },
+ {
+  "id": "110760001",
+  "tw": "老舊釘錘",
+  "kr": "낡은 전곤",
+  "en": "Worn Mace",
+  "cat": "전곤",
+  "grade": "Common"
+ },
+ {
+  "id": "110760008",
+  "tw": "訓練用釘錘",
+  "kr": "훈련용 전곤",
+  "en": "Training Mace",
+  "cat": "전곤",
+  "grade": "Common"
+ },
+ {
+  "id": "110760017",
+  "tw": "被遺忘的釘錘",
+  "kr": "잊혀진 전곤",
+  "en": "Forgotten Mace",
+  "cat": "전곤",
+  "grade": "Common"
+ },
+ {
+  "id": "110760018",
+  "tw": "河邊釘錘",
+  "kr": "강가의 전곤",
+  "en": "Riverside Mace",
+  "cat": "전곤",
+  "grade": "Common"
+ },
+ {
+  "id": "110760021",
+  "tw": "陰影釘錘",
+  "kr": "그늘의 전곤",
+  "en": "Shade Mace",
+  "cat": "전곤",
+  "grade": "Common"
+ },
+ {
+  "id": "110760022",
+  "tw": "幻夢釘錘",
+  "kr": "환몽의 전곤",
+  "en": "Phantasm Mace",
+  "cat": "전곤",
+  "grade": "Common"
+ },
+ {
+  "id": "110760023",
+  "tw": "奧里哈康釘錘",
+  "kr": "오리하르콘 전곤",
+  "en": "Orichalcum Mace",
+  "cat": "전곤",
+  "grade": "Common"
+ },
+ {
+  "id": "110760025",
+  "tw": "大地釘錘",
+  "kr": "대지의 전곤",
+  "en": "Earth Mace",
+  "cat": "전곤",
+  "grade": "Common"
+ },
+ {
+  "id": "110820001",
+  "tw": "應龍王法杖",
+  "kr": "응룡왕의 법봉",
+  "en": "Yinglong Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820003",
+  "tw": "盧德萊天命杖",
+  "kr": "루드라의 천명장",
+  "en": "Ludra's Heavenbound Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820004",
+  "tw": "守衛者軍團長法杖",
+  "kr": "가디언 군단장의 법봉",
+  "en": "Guardian High Commander Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820005",
+  "tw": "執政官軍團長法杖",
+  "kr": "아칸 군단장의 법봉",
+  "en": "Archon High Commander Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820006",
+  "tw": "閃耀的應龍王法杖",
+  "kr": "빛나는 응룡왕의 법봉",
+  "en": "Splendent Yinglong Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820012",
+  "tw": "精銳守衛者軍團長法杖",
+  "kr": "정예 가디언 군단장의 법봉",
+  "en": "Elite Guardian High Commander Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820013",
+  "tw": "精銳執政官軍團長法杖",
+  "kr": "정예 아칸 군단장의 법봉",
+  "en": "Elite Archon High Commander Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820015",
+  "tw": "被侵蝕的支配者赤熱杖",
+  "kr": "침식된 지배자의 적열장",
+  "en": "Eroded Dominator's Searing Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820017",
+  "tw": "創龍王法杖",
+  "kr": "창룡왕의 법봉",
+  "en": "Genesis Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820019",
+  "tw": "閃耀的創龍王法杖",
+  "kr": "빛나는 창룡왕의 법봉",
+  "en": "Splendent Genesis Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820029",
+  "tw": "熔岩心臟火焰杖",
+  "kr": "용암 심장의 화염봉",
+  "en": "Lava Heart Flame Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820031",
+  "tw": "守衛者親衛隊長法杖",
+  "kr": "가디언 친위대장의 법봉",
+  "en": "Guardian Praetorian Captain Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820032",
+  "tw": "執政官親衛隊長法杖",
+  "kr": "아칸 친위대장의 법봉",
+  "en": "Archon Praetorian Captain Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820033",
+  "tw": "精銳守衛者親衛隊長法杖",
+  "kr": "정예 가디언 친위대장의 법봉",
+  "en": "Elite Guardian Praetorian Captain Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820034",
+  "tw": "精銳執政官親衛隊長法杖",
+  "kr": "정예 아칸 친위대장의 법봉",
+  "en": "Elite Archon Praetorian Captain Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820035",
+  "tw": "[真]創龍王法杖",
+  "kr": "[진] 창룡왕의 법봉",
+  "en": "[True] Genesis Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820037",
+  "tw": "[真]閃耀的創龍王法杖",
+  "kr": "[진] 빛나는 창룡왕의 법봉",
+  "en": "[True] Splendent Genesis Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820043",
+  "tw": "解放白夜啟示",
+  "kr": "해방된 백야의 계시",
+  "en": "Liberated White Night's Revelation",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820045",
+  "tw": "[真]守衛者親衛隊長法杖",
+  "kr": "[진] 가디언 친위대장의 법봉",
+  "en": "[True] Guardian Praetorian Captain Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110820046",
+  "tw": "[真]執政官親衛隊長法杖",
+  "kr": "[진] 아칸 친위대장의 법봉",
+  "en": "[True] Archon Praetorian Captain Staff",
+  "cat": "법봉",
+  "grade": "Epic"
+ },
+ {
+  "id": "110830002",
+  "tw": "智慧法杖",
+  "kr": "지혜의 법봉",
+  "en": "Wisdom Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830003",
+  "tw": "聖靈法杖",
+  "kr": "성령의 법봉",
+  "en": "Holy Spirit Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830006",
+  "tw": "幻象法杖",
+  "kr": "환상의 법봉",
+  "en": "Fantasy Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830007",
+  "tw": "死靈法杖",
+  "kr": "사령의 법봉",
+  "en": "Spectral Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830010",
+  "tw": "平靜法杖",
+  "kr": "평정의 법봉",
+  "en": "Tranquility Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830011",
+  "tw": "勇氣法杖",
+  "kr": "용기의 법봉",
+  "en": "Courage Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830012",
+  "tw": "沒落古代神法杖",
+  "kr": "몰락한 고대신의 법봉",
+  "en": "Fallen Ancient God Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830013",
+  "tw": "達人閃耀的世界樹法杖",
+  "kr": "달인의 빛나는 이그드라실 법봉",
+  "en": "Artisan's Splendent Yggdrasil Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830015",
+  "tw": "真龍王法杖",
+  "kr": "진룡왕의 법봉",
+  "en": "True Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830016",
+  "tw": "白龍王法杖",
+  "kr": "백룡왕의 법봉",
+  "en": "White Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830017",
+  "tw": "閃耀的真龍王法杖",
+  "kr": "빛나는 진룡왕의 법봉",
+  "en": "Splendent True Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830018",
+  "tw": "閃耀的白龍王法杖",
+  "kr": "빛나는 백룡왕의 법봉",
+  "en": "Splendent White Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830023",
+  "tw": "鳴龍王法杖",
+  "kr": "명룡왕의 법봉",
+  "en": "Wise Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830026",
+  "tw": "守衛者十夫長法杖",
+  "kr": "가디언 십부장의 법봉",
+  "en": "Guardian Decurion Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830027",
+  "tw": "守衛者百夫長法杖",
+  "kr": "가디언 백부장의 법봉",
+  "en": "Guardian Centurion Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830028",
+  "tw": "守衛者千夫長法杖",
+  "kr": "가디언 천부장의 법봉",
+  "en": "Guardian Chiliarch Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830030",
+  "tw": "執政官十夫長法杖",
+  "kr": "아칸 십부장의 법봉",
+  "en": "Archon Decurion Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830031",
+  "tw": "執政官百夫長法杖",
+  "kr": "아칸 백부장의 법봉",
+  "en": "Archon Centurion Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830032",
+  "tw": "執政官千夫長法杖",
+  "kr": "아칸 천부장의 법봉",
+  "en": "Archon Chiliarch Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830033",
+  "tw": "克羅梅德法杖",
+  "kr": "크로메데의 지팡이",
+  "en": "Kromede Rod",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830035",
+  "tw": "破裂法杖",
+  "kr": "파열의 지팡이",
+  "en": "Rupture Rod",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830036",
+  "tw": "奧拉姆斯法杖",
+  "kr": "아울라무스의 법봉",
+  "en": "Aulamus Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830037",
+  "tw": "憤怒的克羅梅德法杖",
+  "kr": "분노한 크로메데의 지팡이",
+  "en": "Enraged Kromede Rod",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830039",
+  "tw": "太陽熾熱",
+  "kr": "태양의 온기",
+  "en": "Warmth of the Sun",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830044",
+  "tw": "壓倒性支持",
+  "kr": "압도적인 지지",
+  "en": "Overwhelming Support",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830045",
+  "tw": "閃耀的鳴龍王法杖",
+  "kr": "빛나는 명룡왕의 법봉",
+  "en": "Splendent Wise Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830047",
+  "tw": "魂魄法杖",
+  "kr": "혼백의 법봉",
+  "en": "Spiritforged Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830060",
+  "tw": "深淵法杖",
+  "kr": "심연의 법봉",
+  "en": "Abyssal Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830085",
+  "tw": "苦惱的巴卡爾摩法杖",
+  "kr": "고뇌하는 바카르마의 법봉",
+  "en": "Anguished Bakarma Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830087",
+  "tw": "天龍王法杖",
+  "kr": "천룡왕의 법봉",
+  "en": "Heavenly Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830089",
+  "tw": "閃耀的天龍王法杖",
+  "kr": "빛나는 천룡왕의 법봉",
+  "en": "Splendent Heavenly Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830096",
+  "tw": "閃耀的真龍王法杖",
+  "kr": "빛나는 진룡왕의 법봉",
+  "en": "Splendent True Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830097",
+  "tw": "閃耀的白龍王法杖",
+  "kr": "빛나는 백룡왕의 법봉",
+  "en": "Splendent White Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830110",
+  "tw": "納特哈拉法杖",
+  "kr": "나트하라의 법봉",
+  "en": "Nathara Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830112",
+  "tw": "玄龍王法杖",
+  "kr": "현룡왕의 법봉",
+  "en": "Obsidian Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830114",
+  "tw": "閃耀的玄龍王法杖",
+  "kr": "빛나는 현룡왕의 법봉",
+  "en": "Splendent Obsidian Dragon Lord Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830120",
+  "tw": "飛翔的守護者法杖",
+  "kr": "비상하는 데바의 법봉",
+  "en": "Soaring Daeva Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830121",
+  "tw": "玄祕法杖",
+  "kr": "신비의 법봉",
+  "en": "Mystic Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830122",
+  "tw": "救援法杖",
+  "kr": "구원의 법봉",
+  "en": "Salvation Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830123",
+  "tw": "悲嘆法杖",
+  "kr": "비탄의 법봉",
+  "en": "Lament Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830124",
+  "tw": "詛咒法杖",
+  "kr": "저주의 법봉",
+  "en": "Cursed Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110830129",
+  "tw": "亞提埃爾法杖",
+  "kr": "아티엘의 법봉",
+  "en": "Atiel Staff",
+  "cat": "법봉",
+  "grade": "Unique"
+ },
+ {
+  "id": "110840002",
+  "tw": "元老法杖",
+  "kr": "원로의 법봉",
+  "en": "Elder Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840003",
+  "tw": "神殿守護者法杖",
+  "kr": "신전 수호자의 법봉",
+  "en": "Temple Guardian Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840004",
+  "tw": "幻影法杖",
+  "kr": "환영의 법봉",
+  "en": "Illusion Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840006",
+  "tw": "遺物發現者法杖",
+  "kr": "유물 발견자의 법봉",
+  "en": "Relic Collector Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840007",
+  "tw": "實利主義者法杖",
+  "kr": "실리주의자의 법봉",
+  "en": "Pragmatist Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840008",
+  "tw": "破壞法杖",
+  "kr": "파괴의 법봉",
+  "en": "Destruction Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840009",
+  "tw": "防衛兵法杖",
+  "kr": "방위병의 법봉",
+  "en": "Defender Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840010",
+  "tw": "呢喃忘卻法杖",
+  "kr": "속삭이는 망각의 법봉",
+  "en": "Whispering Oblivion Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840011",
+  "tw": "求血法杖",
+  "kr": "피를 부르는 법봉",
+  "en": "Bloodthirsty Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840012",
+  "tw": "匠人閃耀的世界樹法杖",
+  "kr": "장인의 빛나는 이그드라실 법봉",
+  "en": "Expert's Splendent Yggdrasil Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840013",
+  "tw": "達人世界樹法杖",
+  "kr": "달인의 이그드라실 법봉",
+  "en": "Artisan's Yggdrasil Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840022",
+  "tw": "赤剛玉法杖",
+  "kr": "붉은 강옥의 법봉",
+  "en": "Red Agate Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840023",
+  "tw": "信仰法杖",
+  "kr": "신앙의 법봉",
+  "en": "Faith Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840025",
+  "tw": "煩惱法杖",
+  "kr": "번뇌의 법봉",
+  "en": "Anguish Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840026",
+  "tw": "分裂法杖",
+  "kr": "분열의 법봉",
+  "en": "Division Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840027",
+  "tw": "神聖峽谷法杖",
+  "kr": "신성한 협곡의 법봉",
+  "en": "Divine Canyon Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840028",
+  "tw": "墮落審判官法杖",
+  "kr": "타락한 심판관의 법봉",
+  "en": "Corrupted Judicator Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840030",
+  "tw": "漂流者法杖",
+  "kr": "표류자의 법봉",
+  "en": "Drifter Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840031",
+  "tw": "朝聖者法杖",
+  "kr": "순례자의 법봉",
+  "en": "Pilgrim Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840034",
+  "tw": "復仇者法杖",
+  "kr": "복수자의 법봉",
+  "en": "Avenger Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840035",
+  "tw": "解放者法杖",
+  "kr": "해방자의 법봉",
+  "en": "Liberator Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840038",
+  "tw": "秩序法杖",
+  "kr": "질서의 법봉",
+  "en": "Order Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840039",
+  "tw": "規律法杖",
+  "kr": "규율의 법봉",
+  "en": "Discipline Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840040",
+  "tw": "誓約法杖",
+  "kr": "서약의 법봉",
+  "en": "Vowed Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840045",
+  "tw": "不屈法杖",
+  "kr": "불굴의 법봉",
+  "en": "Unyielding Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840046",
+  "tw": "黑爪法杖",
+  "kr": "검은 발톱의 법봉",
+  "en": "Black Claw Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840053",
+  "tw": "狂氣法杖",
+  "kr": "광기의 법봉",
+  "en": "Lunatic Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110840056",
+  "tw": "密約法杖",
+  "kr": "밀약의 법봉",
+  "en": "Pact-Bound Staff",
+  "cat": "법봉",
+  "grade": "Legend"
+ },
+ {
+  "id": "110850003",
+  "tw": "雨林法杖",
+  "kr": "비오는 숲의 법봉",
+  "en": "Rainy Forest Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850004",
+  "tw": "青空法杖",
+  "kr": "천공의 법봉",
+  "en": "Ethereal Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850005",
+  "tw": "流星法杖",
+  "kr": "유성의 법봉",
+  "en": "Comet Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850008",
+  "tw": "暴風法杖",
+  "kr": "폭풍의 법봉",
+  "en": "Tempest Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850009",
+  "tw": "渾沌法杖",
+  "kr": "혼돈의 법봉",
+  "en": "Chaos Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850010",
+  "tw": "光明法杖",
+  "kr": "광명의 법봉",
+  "en": "Luminous Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850011",
+  "tw": "戰線法杖",
+  "kr": "전선의 법봉",
+  "en": "Frontline Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850012",
+  "tw": "侵入者法杖",
+  "kr": "침입자의 법봉",
+  "en": "Intruder Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850013",
+  "tw": "浪人法杖",
+  "kr": "떠돌이의 법봉",
+  "en": "Vagabond Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850014",
+  "tw": "閃耀的世界樹法杖",
+  "kr": "빛나는 이그드라실 법봉",
+  "en": "Splendent Yggdrasil Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850015",
+  "tw": "匠人世界樹法杖",
+  "kr": "장인의 이그드라실 법봉",
+  "en": "Expert's Yggdrasil Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850026",
+  "tw": "微風法杖",
+  "kr": "산들바람의 법봉",
+  "en": "Wind Breeze Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850027",
+  "tw": "清晨法杖",
+  "kr": "새벽의 법봉",
+  "en": "Dawn Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850028",
+  "tw": "黎明法杖",
+  "kr": "여명의 법봉",
+  "en": "Twilight Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850033",
+  "tw": "追趕者法杖",
+  "kr": "쫓는 자의 법봉",
+  "en": "Chaser Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850034",
+  "tw": "昔日傭兵團長法杖",
+  "kr": "옛 용병단장의 법봉",
+  "en": "Old Mercenary Commander Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850035",
+  "tw": "奇緣法杖",
+  "kr": "기연의 법봉",
+  "en": "Strange Karma Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110850046",
+  "tw": "褪色的剛玉法杖",
+  "kr": "빛바랜 강옥의 법봉",
+  "en": "Faded Agate Staff",
+  "cat": "법봉",
+  "grade": "Rare"
+ },
+ {
+  "id": "110860001",
+  "tw": "老舊法杖",
+  "kr": "낡은 법봉",
+  "en": "Worn Staff",
+  "cat": "법봉",
+  "grade": "Common"
+ },
+ {
+  "id": "110860008",
+  "tw": "訓練用法杖",
+  "kr": "훈련용 법봉",
+  "en": "Training Staff",
+  "cat": "법봉",
+  "grade": "Common"
+ },
+ {
+  "id": "110860017",
+  "tw": "被遺忘的法杖",
+  "kr": "잊혀진 법봉",
+  "en": "Forgotten Staff",
+  "cat": "법봉",
+  "grade": "Common"
+ },
+ {
+  "id": "110860018",
+  "tw": "河邊法杖",
+  "kr": "강가의 법봉",
+  "en": "Riverside Staff",
+  "cat": "법봉",
+  "grade": "Common"
+ },
+ {
+  "id": "110860021",
+  "tw": "陰影法杖",
+  "kr": "그늘의 법봉",
+  "en": "Shade Staff",
+  "cat": "법봉",
+  "grade": "Common"
+ },
+ {
+  "id": "110860022",
+  "tw": "幻夢法杖",
+  "kr": "환몽의 법봉",
+  "en": "Phantasm Staff",
+  "cat": "법봉",
+  "grade": "Common"
+ },
+ {
+  "id": "110860023",
+  "tw": "世界樹法杖",
+  "kr": "이그드라실 법봉",
+  "en": "Yggdrasil Staff",
+  "cat": "법봉",
+  "grade": "Common"
+ },
+ {
+  "id": "110860025",
+  "tw": "大地法杖",
+  "kr": "대지의 법봉",
+  "en": "Earth Staff",
+  "cat": "법봉",
+  "grade": "Common"
+ },
+ {
+  "id": "110920001",
+  "tw": "應龍王拳甲",
+  "kr": "응룡왕의 권갑",
+  "en": "Yinglong Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920003",
+  "tw": "盧德萊絕滅拳",
+  "kr": "루드라의 절멸권",
+  "en": "Ludra's Fist of Extinction",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920004",
+  "tw": "守衛者軍團長拳甲",
+  "kr": "가디언 군단장의 권갑",
+  "en": "Guardian High Commander Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920005",
+  "tw": "執政官軍團長拳甲",
+  "kr": "아칸 군단장의 권갑",
+  "en": "Archon High Commander Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920006",
+  "tw": "閃耀的應龍王拳甲",
+  "kr": "빛나는 응룡왕의 권갑",
+  "en": "Splendent Yinglong Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920012",
+  "tw": "精銳守衛者軍團長拳甲",
+  "kr": "정예 가디언 군단장의 권갑",
+  "en": "Elite Guardian High Commander Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920013",
+  "tw": "精銳執政官軍團長拳甲",
+  "kr": "정예 아칸 군단장의 권갑",
+  "en": "Elite Archon High Commander Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920015",
+  "tw": "被侵蝕的支配者炎玉拳",
+  "kr": "침식된 지배자의 염옥권",
+  "en": "Eroded Dominator's Flamejade Fist",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920017",
+  "tw": "創龍王拳甲",
+  "kr": "창룡왕의 권갑",
+  "en": "Genesis Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920019",
+  "tw": "閃耀的創龍王拳甲",
+  "kr": "빛나는 창룡왕의 권갑",
+  "en": "Splendent Genesis Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920029",
+  "tw": "熔岩心臟拳套",
+  "kr": "용암 심장의 건틀릿",
+  "en": "Lava Heart Gauntlets",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920031",
+  "tw": "守衛者親衛隊長拳甲",
+  "kr": "가디언 친위대장의 권갑",
+  "en": "Guardian Praetorian Captain Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920032",
+  "tw": "執政官親衛隊長拳甲",
+  "kr": "아칸 친위대장의 권갑",
+  "en": "Archon Praetorian Captain Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920033",
+  "tw": "精銳守衛者親衛隊長拳甲",
+  "kr": "정예 가디언 친위대장의 권갑",
+  "en": "Elite Guardian Praetorian Captain Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920034",
+  "tw": "精銳執政官親衛隊長拳甲",
+  "kr": "정예 아칸 친위대장의 권갑",
+  "en": "Elite Archon Praetorian Captain Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920035",
+  "tw": "[真]創龍王拳甲",
+  "kr": "[진] 창룡왕의 권갑",
+  "en": "[True] Genesis Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920037",
+  "tw": "[真]閃耀的創龍王拳甲",
+  "kr": "[진] 빛나는 창룡왕의 권갑",
+  "en": "[True] Splendent Genesis Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920043",
+  "tw": "解放白夜冰霜拳",
+  "kr": "해방된 백야의 서리주먹",
+  "en": "Liberated White Night's Frost Fist",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920045",
+  "tw": "[真]守衛者親衛隊長拳甲",
+  "kr": "[진] 가디언 친위대장의 권갑",
+  "en": "[True] Guardian Praetorian Captain Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110920046",
+  "tw": "[真]執政官親衛隊長拳甲",
+  "kr": "[진] 아칸 친위대장의 권갑",
+  "en": "[True] Archon Praetorian Captain Knuckles",
+  "cat": "권갑",
+  "grade": "Epic"
+ },
+ {
+  "id": "110930002",
+  "tw": "智慧拳甲",
+  "kr": "지혜의 권갑",
+  "en": "Wisdom Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930003",
+  "tw": "聖靈拳甲",
+  "kr": "성령의 권갑",
+  "en": "Holy Spirit Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930006",
+  "tw": "幻象拳甲",
+  "kr": "환상의 권갑",
+  "en": "Fantasy Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930007",
+  "tw": "死靈拳甲",
+  "kr": "사령의 권갑",
+  "en": "Spectral Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930010",
+  "tw": "平靜拳甲",
+  "kr": "평정의 권갑",
+  "en": "Tranquility Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930011",
+  "tw": "勇氣拳甲",
+  "kr": "용기의 권갑",
+  "en": "Courage Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930012",
+  "tw": "沒落古代神拳甲",
+  "kr": "몰락한 고대신의 권갑",
+  "en": "Fallen Ancient God Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930013",
+  "tw": "達人閃耀的奧里哈康拳甲",
+  "kr": "달인의 빛나는 오리하르콘 권갑",
+  "en": "Artisan's Splendent Orichalcum Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930015",
+  "tw": "真龍王拳甲",
+  "kr": "진룡왕의 권갑",
+  "en": "True Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930016",
+  "tw": "白龍王拳甲",
+  "kr": "백룡왕의 권갑",
+  "en": "White Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930017",
+  "tw": "閃耀的真龍王拳甲",
+  "kr": "빛나는 진룡왕의 권갑",
+  "en": "Splendent True Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930018",
+  "tw": "閃耀的白龍王拳甲",
+  "kr": "빛나는 백룡왕의 권갑",
+  "en": "Splendent White Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930023",
+  "tw": "鳴龍王拳甲",
+  "kr": "명룡왕의 권갑",
+  "en": "Wise Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930026",
+  "tw": "守衛者十夫長拳甲",
+  "kr": "가디언 십부장의 권갑",
+  "en": "Guardian Decurion Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930027",
+  "tw": "守衛者百夫長拳甲",
+  "kr": "가디언 백부장의 권갑",
+  "en": "Guardian Centurion Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930028",
+  "tw": "守衛者千夫長拳甲",
+  "kr": "가디언 천부장의 권갑",
+  "en": "Guardian Chiliarch Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930030",
+  "tw": "執政官十夫長拳甲",
+  "kr": "아칸 십부장의 권갑",
+  "en": "Archon Decurion Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930031",
+  "tw": "執政官百夫長拳甲",
+  "kr": "아칸 백부장의 권갑",
+  "en": "Archon Centurion Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930032",
+  "tw": "執政官千夫長拳甲",
+  "kr": "아칸 천부장의 권갑",
+  "en": "Archon Chiliarch Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930033",
+  "tw": "克羅梅德拳套",
+  "kr": "크로메데의 건틀릿",
+  "en": "Kromede Gauntlets",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930035",
+  "tw": "破裂拳套",
+  "kr": "파열의 건틀릿",
+  "en": "Rupture Gauntlets",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930036",
+  "tw": "奧拉姆斯拳甲",
+  "kr": "아울라무스의 권갑",
+  "en": "Aulamus Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930037",
+  "tw": "憤怒的克羅梅德拳套",
+  "kr": "분노한 크로메데의 건틀릿",
+  "en": "Enraged Kromede Gauntlets",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930039",
+  "tw": "鋼鐵之拳",
+  "kr": "강철의 주먹",
+  "en": "Steel Fist",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930044",
+  "tw": "正義審判",
+  "kr": "정의의 심판",
+  "en": "Judgment of Justice",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930045",
+  "tw": "閃耀的鳴龍王拳甲",
+  "kr": "빛나는 명룡왕의 권갑",
+  "en": "Splendent Wise Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930047",
+  "tw": "魂魄拳甲",
+  "kr": "혼백의 권갑",
+  "en": "Spiritforged Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930060",
+  "tw": "深淵拳套",
+  "kr": "심연의 건틀릿",
+  "en": "Abyssal Gauntlets",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930085",
+  "tw": "苦惱的巴卡爾摩拳套",
+  "kr": "고뇌하는 바카르마의 건틀릿",
+  "en": "Anguished Bakarma Gauntlets",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930087",
+  "tw": "天龍王拳甲",
+  "kr": "천룡왕의 권갑",
+  "en": "Heavenly Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930089",
+  "tw": "閃耀的天龍王拳甲",
+  "kr": "빛나는 천룡왕의 권갑",
+  "en": "Splendent Heavenly Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930110",
+  "tw": "納特哈拉拳套",
+  "kr": "나트하라의 건틀릿",
+  "en": "Nathara Gauntlets",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930112",
+  "tw": "玄龍王拳甲",
+  "kr": "현룡왕의 권갑",
+  "en": "Obsidian Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930114",
+  "tw": "閃耀的玄龍王拳甲",
+  "kr": "빛나는 현룡왕의 권갑",
+  "en": "Splendent Obsidian Dragon Lord Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930120",
+  "tw": "飛翔的守護者拳套",
+  "kr": "비상하는 데바의 건틀릿",
+  "en": "Soaring Daeva Gauntlets",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930121",
+  "tw": "玄祕拳甲",
+  "kr": "신비의 권갑",
+  "en": "Mystic Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930122",
+  "tw": "救援拳甲",
+  "kr": "구원의 권갑",
+  "en": "Salvation Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930123",
+  "tw": "悲嘆拳甲",
+  "kr": "비탄의 권갑",
+  "en": "Lament Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930124",
+  "tw": "詛咒拳甲",
+  "kr": "저주의 권갑",
+  "en": "Cursed Knuckles",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110930129",
+  "tw": "亞提埃爾拳套",
+  "kr": "아티엘의 건틀릿",
+  "en": "Atiel Gauntlets",
+  "cat": "권갑",
+  "grade": "Unique"
+ },
+ {
+  "id": "110940002",
+  "tw": "元老拳甲",
+  "kr": "원로의 권갑",
+  "en": "Elder Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940003",
+  "tw": "神殿守護者拳甲",
+  "kr": "신전 수호자의 권갑",
+  "en": "Temple Guardian Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940004",
+  "tw": "幻影拳甲",
+  "kr": "환영의 권갑",
+  "en": "Illusion Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940006",
+  "tw": "遺物發現者拳甲",
+  "kr": "유물 발견자의 권갑",
+  "en": "Relic Collector Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940007",
+  "tw": "實利主義者拳甲",
+  "kr": "실리주의자의 권갑",
+  "en": "Pragmatist Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940008",
+  "tw": "破壞拳甲",
+  "kr": "파괴의 권갑",
+  "en": "Destruction Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940009",
+  "tw": "防衛兵拳甲",
+  "kr": "방위병의 권갑",
+  "en": "Defender Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940010",
+  "tw": "呢喃忘卻拳甲",
+  "kr": "속삭이는 망각의 권갑",
+  "en": "Whispering Oblivion Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940011",
+  "tw": "求血拳甲",
+  "kr": "피를 부르는 권갑",
+  "en": "Bloodthirsty Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940012",
+  "tw": "匠人閃耀的奧里哈康拳甲",
+  "kr": "장인의 빛나는 오리하르콘 권갑",
+  "en": "Expert's Splendent Orichalcum Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940013",
+  "tw": "達人奧里哈康拳甲",
+  "kr": "달인의 오리하르콘 권갑",
+  "en": "Artisan's Orichalcum Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940022",
+  "tw": "赤剛玉拳甲",
+  "kr": "붉은 강옥의 권갑",
+  "en": "Red Agate Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940023",
+  "tw": "信仰拳甲",
+  "kr": "신앙의 권갑",
+  "en": "Faith Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940025",
+  "tw": "煩惱拳甲",
+  "kr": "번뇌의 권갑",
+  "en": "Anguish Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940026",
+  "tw": "分裂拳甲",
+  "kr": "분열의 권갑",
+  "en": "Division Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940027",
+  "tw": "神聖峽谷拳甲",
+  "kr": "신성한 협곡의 권갑",
+  "en": "Divine Canyon Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940028",
+  "tw": "墮落審判官拳甲",
+  "kr": "타락한 심판관의 권갑",
+  "en": "Corrupted Judicator Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940030",
+  "tw": "漂流者拳甲",
+  "kr": "표류자의 권갑",
+  "en": "Drifter Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940031",
+  "tw": "朝聖者拳甲",
+  "kr": "순례자의 권갑",
+  "en": "Pilgrim Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940034",
+  "tw": "復仇者拳甲",
+  "kr": "복수자의 권갑",
+  "en": "Avenger Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940035",
+  "tw": "解放者拳甲",
+  "kr": "해방자의 권갑",
+  "en": "Liberator Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940038",
+  "tw": "秩序拳甲",
+  "kr": "질서의 권갑",
+  "en": "Order Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940039",
+  "tw": "規律拳甲",
+  "kr": "규율의 권갑",
+  "en": "Discipline Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940040",
+  "tw": "誓約拳甲",
+  "kr": "서약의 권갑",
+  "en": "Vowed Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940045",
+  "tw": "不屈拳甲",
+  "kr": "불굴의 권갑",
+  "en": "Unyielding Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940046",
+  "tw": "黑爪拳甲",
+  "kr": "검은 발톱의 권갑",
+  "en": "Black Claw Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940053",
+  "tw": "狂氣拳甲",
+  "kr": "광기의 권갑",
+  "en": "Lunatic Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110940056",
+  "tw": "密約拳甲",
+  "kr": "밀약의 권갑",
+  "en": "Pact-Bound Knuckles",
+  "cat": "권갑",
+  "grade": "Legend"
+ },
+ {
+  "id": "110950003",
+  "tw": "雨林拳甲",
+  "kr": "비오는 숲의 권갑",
+  "en": "Rainy Forest Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950004",
+  "tw": "青空拳甲",
+  "kr": "천공의 권갑",
+  "en": "Ethereal Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950005",
+  "tw": "流星拳甲",
+  "kr": "유성의 권갑",
+  "en": "Comet Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950008",
+  "tw": "暴風拳甲",
+  "kr": "폭풍의 권갑",
+  "en": "Tempest Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950009",
+  "tw": "渾沌拳甲",
+  "kr": "혼돈의 권갑",
+  "en": "Chaos Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950010",
+  "tw": "光明拳甲",
+  "kr": "광명의 권갑",
+  "en": "Luminous Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950011",
+  "tw": "戰線拳甲",
+  "kr": "전선의 권갑",
+  "en": "Frontline Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950012",
+  "tw": "侵入者拳甲",
+  "kr": "침입자의 권갑",
+  "en": "Intruder Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950013",
+  "tw": "浪人拳甲",
+  "kr": "떠돌이의 권갑",
+  "en": "Vagabond Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950014",
+  "tw": "閃耀的奧里哈康拳甲",
+  "kr": "빛나는 오리하르콘 권갑",
+  "en": "Splendent Orichalcum Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950015",
+  "tw": "匠人奧里哈康拳甲",
+  "kr": "장인의 오리하르콘 권갑",
+  "en": "Expert's Orichalcum Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950026",
+  "tw": "微風拳甲",
+  "kr": "산들바람의 권갑",
+  "en": "Wind Breeze Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950027",
+  "tw": "清晨拳甲",
+  "kr": "새벽의 권갑",
+  "en": "Dawn Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950028",
+  "tw": "黎明拳甲",
+  "kr": "여명의 권갑",
+  "en": "Twilight Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950033",
+  "tw": "追趕者拳甲",
+  "kr": "쫓는 자의 권갑",
+  "en": "Chaser Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950034",
+  "tw": "昔日傭兵團長拳甲",
+  "kr": "옛 용병단장의 권갑",
+  "en": "Old Mercenary Commander Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950035",
+  "tw": "奇緣拳甲",
+  "kr": "기연의 권갑",
+  "en": "Strange Karma Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110950046",
+  "tw": "褪色的剛玉拳甲",
+  "kr": "빛바랜 강옥의 권갑",
+  "en": "Faded Agate Knuckles",
+  "cat": "권갑",
+  "grade": "Rare"
+ },
+ {
+  "id": "110960001",
+  "tw": "老舊拳甲",
+  "kr": "낡은 권갑",
+  "en": "Worn Knuckles",
+  "cat": "권갑",
+  "grade": "Common"
+ },
+ {
+  "id": "110960008",
+  "tw": "訓練用拳甲",
+  "kr": "훈련용 권갑",
+  "en": "Training Knuckles",
+  "cat": "권갑",
+  "grade": "Common"
+ },
+ {
+  "id": "110960017",
+  "tw": "被遺忘的拳甲",
+  "kr": "잊혀진 권갑",
+  "en": "Forgotten Knuckles",
+  "cat": "권갑",
+  "grade": "Common"
+ },
+ {
+  "id": "110960018",
+  "tw": "河邊拳甲",
+  "kr": "강가의 권갑",
+  "en": "Riverside Knuckles",
+  "cat": "권갑",
+  "grade": "Common"
+ },
+ {
+  "id": "110960021",
+  "tw": "陰影拳甲",
+  "kr": "그늘의 권갑",
+  "en": "Shade Knuckles",
+  "cat": "권갑",
+  "grade": "Common"
+ },
+ {
+  "id": "110960022",
+  "tw": "幻夢拳甲",
+  "kr": "환몽의 권갑",
+  "en": "Phantasm Knuckles",
+  "cat": "권갑",
+  "grade": "Common"
+ },
+ {
+  "id": "110960023",
+  "tw": "奧里哈康拳甲",
+  "kr": "오리하르콘 권갑",
+  "en": "Orichalcum Knuckles",
+  "cat": "권갑",
+  "grade": "Common"
+ },
+ {
+  "id": "110960025",
+  "tw": "大地拳甲",
+  "kr": "대지의 권갑",
+  "en": "Earth Knuckles",
+  "cat": "권갑",
+  "grade": "Common"
+ },
+ {
+  "id": "115020001",
+  "tw": "應龍王臂甲",
+  "kr": "응룡왕의 가더",
+  "en": "Yinglong Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020003",
+  "tw": "盧德萊心臟",
+  "kr": "루드라의 심장",
+  "en": "Ludra's Heart",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020004",
+  "tw": "守衛者軍團長臂甲",
+  "kr": "가디언 군단장의 가더",
+  "en": "Guardian High Commander Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020005",
+  "tw": "執政官軍團長臂甲",
+  "kr": "아칸 군단장의 가더",
+  "en": "Archon High Commander Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020006",
+  "tw": "閃耀的應龍王臂甲",
+  "kr": "빛나는 응룡왕의 가더",
+  "en": "Splendent Yinglong Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020015",
+  "tw": "被侵蝕的支配者鎖鏈",
+  "kr": "침식된 지배자의 사슬",
+  "en": "Eroded Dominator's Chains",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020017",
+  "tw": "創龍王臂甲",
+  "kr": "창룡왕의 가더",
+  "en": "Genesis Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020019",
+  "tw": "閃耀的創龍王臂甲",
+  "kr": "빛나는 창룡왕의 가더",
+  "en": "Splendent Genesis Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020029",
+  "tw": "熔岩心臟結界",
+  "kr": "용암 심장의 결계",
+  "en": "Lava Heart's Barrier",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020031",
+  "tw": "守衛者親衛隊長臂甲",
+  "kr": "가디언 친위대장의 가더",
+  "en": "Guardian Praetorian Captain Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020032",
+  "tw": "執政官親衛隊長臂甲",
+  "kr": "아칸 친위대장의 가더",
+  "en": "Archon Praetorian Captain Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020033",
+  "tw": "[真]創龍王臂甲",
+  "kr": "[진] 창룡왕의 가더",
+  "en": "[True] Genesis Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020035",
+  "tw": "[真]閃耀的創龍王臂甲",
+  "kr": "[진] 빛나는 창룡왕의 가더",
+  "en": "[True] Splendent Genesis Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020041",
+  "tw": "解放白夜盟誓",
+  "kr": "해방된 백야의 맹세",
+  "en": "Oath of the Liberated White Night",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020043",
+  "tw": "[真]守衛者親衛隊長臂甲",
+  "kr": "[진] 가디언 친위대장의 가더",
+  "en": "[True] Guardian Praetorian Captain Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115020044",
+  "tw": "[真]執政官親衛隊長臂甲",
+  "kr": "[진] 아칸 친위대장의 가더",
+  "en": "[True] Archon Praetorian Captain Guard",
+  "cat": "가더",
+  "grade": "Epic"
+ },
+ {
+  "id": "115030002",
+  "tw": "智慧臂甲",
+  "kr": "지혜의 가더",
+  "en": "Wisdom Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030003",
+  "tw": "聖靈臂甲",
+  "kr": "성령의 가더",
+  "en": "Holy Spirit Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030006",
+  "tw": "幻象臂甲",
+  "kr": "환상의 가더",
+  "en": "Fantasy Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030007",
+  "tw": "死靈臂甲",
+  "kr": "사령의 가더",
+  "en": "Spectral Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030010",
+  "tw": "平靜臂甲",
+  "kr": "평정의 가더",
+  "en": "Tranquility Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030011",
+  "tw": "勇氣臂甲",
+  "kr": "용기의 가더",
+  "en": "Courage Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030012",
+  "tw": "沒落古代神臂甲",
+  "kr": "몰락한 고대신의 가더",
+  "en": "Fallen Ancient God Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030013",
+  "tw": "達人閃耀的奧里哈康臂甲",
+  "kr": "달인의 빛나는 오리하르콘 가더",
+  "en": "Artisan's Splendent Orichalcum Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030015",
+  "tw": "真龍王臂甲",
+  "kr": "진룡왕의 가더",
+  "en": "True Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030016",
+  "tw": "白龍王臂甲",
+  "kr": "백룡왕의 가더",
+  "en": "White Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030017",
+  "tw": "閃耀的真龍王臂甲",
+  "kr": "빛나는 진룡왕의 가더",
+  "en": "Splendent True Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030018",
+  "tw": "閃耀的白龍王臂甲",
+  "kr": "빛나는 백룡왕의 가더",
+  "en": "Splendent White Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030023",
+  "tw": "鳴龍王臂甲",
+  "kr": "명룡왕의 가더",
+  "en": "Wise Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030026",
+  "tw": "守衛者十夫長臂甲",
+  "kr": "가디언 십부장의 가더",
+  "en": "Guardian Decurion Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030027",
+  "tw": "守衛者百夫長臂甲",
+  "kr": "가디언 백부장의 가더",
+  "en": "Guardian Centurion Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030028",
+  "tw": "守衛者千夫長臂甲",
+  "kr": "가디언 천부장의 가더",
+  "en": "Guardian Chiliarch Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030030",
+  "tw": "執政官十夫長臂甲",
+  "kr": "아칸 십부장의 가더",
+  "en": "Archon Decurion Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030031",
+  "tw": "執政官百夫長臂甲",
+  "kr": "아칸 백부장의 가더",
+  "en": "Archon Centurion Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030032",
+  "tw": "執政官千夫長臂甲",
+  "kr": "아칸 천부장의 가더",
+  "en": "Archon Chiliarch Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030033",
+  "tw": "超越者臂甲",
+  "kr": "초월자의 가더",
+  "en": "Transcendent Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030034",
+  "tw": "巴卡爾摩臂甲",
+  "kr": "바카르마의 가더",
+  "en": "Bakarma Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030039",
+  "tw": "納赫瑪心臟",
+  "kr": "나흐마의 심장",
+  "en": "Nahma's Heart",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030044",
+  "tw": "不屈精神",
+  "kr": "불굴의 정신",
+  "en": "Unyielding Spirit",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030045",
+  "tw": "閃耀的鳴龍王臂甲",
+  "kr": "빛나는 명룡왕의 가더",
+  "en": "Splendent Wise Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030050",
+  "tw": "巴克隆臂甲",
+  "kr": "바크론의 가더",
+  "en": "Vakron Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030051",
+  "tw": "努亞庫臂甲",
+  "kr": "누아쿰의 가더",
+  "en": "Nuakum Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030058",
+  "tw": "深淵臂甲",
+  "kr": "심연의 가더",
+  "en": "Abyssal Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030083",
+  "tw": "杜勒巴提臂甲",
+  "kr": "두르바티의 가더",
+  "en": "Durbati Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030085",
+  "tw": "天龍王臂甲",
+  "kr": "천룡왕의 가더",
+  "en": "Heavenly Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030087",
+  "tw": "閃耀的天龍王臂甲",
+  "kr": "빛나는 천룡왕의 가더",
+  "en": "Splendent Heavenly Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030108",
+  "tw": "甦醒的艾圖拉頓臂甲",
+  "kr": "깨어난 알투라돈의 가더",
+  "en": "Awakened Alturadon Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030110",
+  "tw": "玄龍王臂甲",
+  "kr": "현룡왕의 가더",
+  "en": "Obsidian Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030112",
+  "tw": "閃耀的玄龍王臂甲",
+  "kr": "빛나는 현룡왕의 가더",
+  "en": "Splendent Obsidian Dragon Lord Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030118",
+  "tw": "飛翔的守護者臂甲",
+  "kr": "비상하는 데바의 가더",
+  "en": "Soaring Daeva Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030119",
+  "tw": "玄祕臂甲",
+  "kr": "신비의 가더",
+  "en": "Mystic Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030120",
+  "tw": "救援臂甲",
+  "kr": "구원의 가더",
+  "en": "Salvation Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030121",
+  "tw": "悲嘆臂甲",
+  "kr": "비탄의 가더",
+  "en": "Lament Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030122",
+  "tw": "詛咒臂甲",
+  "kr": "저주의 가더",
+  "en": "Cursed Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115030127",
+  "tw": "巴席路斯臂甲",
+  "kr": "바실루스의 가더",
+  "en": "Basilus Guard",
+  "cat": "가더",
+  "grade": "Unique"
+ },
+ {
+  "id": "115040002",
+  "tw": "元老臂甲",
+  "kr": "원로의 가더",
+  "en": "Elder Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040003",
+  "tw": "神殿守護者臂甲",
+  "kr": "신전 수호자의 가더",
+  "en": "Temple Guardian Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040004",
+  "tw": "幻影臂甲",
+  "kr": "환영의 가더",
+  "en": "Illusion Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040006",
+  "tw": "遺物發現者臂甲",
+  "kr": "유물 발견자의 가더",
+  "en": "Relic Collector Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040007",
+  "tw": "實利主義者臂甲",
+  "kr": "실리주의자의 가더",
+  "en": "Pragmatist Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040008",
+  "tw": "破壞臂甲",
+  "kr": "파괴의 가더",
+  "en": "Destruction Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040009",
+  "tw": "防衛兵臂甲",
+  "kr": "방위병의 가더",
+  "en": "Defender Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040010",
+  "tw": "呢喃忘卻臂甲",
+  "kr": "속삭이는 망각의 가더",
+  "en": "Whispering Oblivion Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040011",
+  "tw": "求血臂甲",
+  "kr": "피를 부르는 가더",
+  "en": "Bloodthirsty Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040012",
+  "tw": "匠人閃耀的奧里哈康臂甲",
+  "kr": "장인의 빛나는 오리하르콘 가더",
+  "en": "Expert's Splendent Orichalcum Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040013",
+  "tw": "達人奧里哈康臂甲",
+  "kr": "달인의 오리하르콘 가더",
+  "en": "Artisan's Orichalcum Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040022",
+  "tw": "赤剛玉臂甲",
+  "kr": "붉은 강옥의 가더",
+  "en": "Red Agate Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040023",
+  "tw": "信仰臂甲",
+  "kr": "신앙의 가더",
+  "en": "Faith Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040025",
+  "tw": "煩惱臂甲",
+  "kr": "번뇌의 가더",
+  "en": "Anguish Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040026",
+  "tw": "封印意志",
+  "kr": "봉인된 의지",
+  "en": "Sealed Will",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040027",
+  "tw": "激盪臂甲",
+  "kr": "격동의 가더",
+  "en": "Turbulence Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040028",
+  "tw": "伊格努斯臂甲",
+  "kr": "이그누스의 가더",
+  "en": "Ignus Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040030",
+  "tw": "漂流者臂甲",
+  "kr": "표류자의 가더",
+  "en": "Drifter Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040031",
+  "tw": "朝聖者臂甲",
+  "kr": "순례자의 가더",
+  "en": "Pilgrim Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040034",
+  "tw": "復仇者臂甲",
+  "kr": "복수자의 가더",
+  "en": "Avenger Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040035",
+  "tw": "解放者臂甲",
+  "kr": "해방자의 가더",
+  "en": "Liberator Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040038",
+  "tw": "秩序臂甲",
+  "kr": "질서의 가더",
+  "en": "Order Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040039",
+  "tw": "規律臂甲",
+  "kr": "규율의 가더",
+  "en": "Discipline Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040040",
+  "tw": "誓約臂甲",
+  "kr": "서약의 가더",
+  "en": "Vowed Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040045",
+  "tw": "不屈臂甲",
+  "kr": "불굴의 가더",
+  "en": "Unyielding Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040046",
+  "tw": "黑爪臂甲",
+  "kr": "검은 발톱의 가더",
+  "en": "Black Claw Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040053",
+  "tw": "狂氣臂甲",
+  "kr": "광기의 가더",
+  "en": "Lunatic Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115040056",
+  "tw": "密約臂甲",
+  "kr": "밀약의 가더",
+  "en": "Pact-Bound Guard",
+  "cat": "가더",
+  "grade": "Legend"
+ },
+ {
+  "id": "115050003",
+  "tw": "雨林臂甲",
+  "kr": "비오는 숲의 가더",
+  "en": "Rainy Forest Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050004",
+  "tw": "青空臂甲",
+  "kr": "천공의 가더",
+  "en": "Ethereal Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050005",
+  "tw": "流星臂甲",
+  "kr": "유성의 가더",
+  "en": "Comet Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050008",
+  "tw": "暴風臂甲",
+  "kr": "폭풍의 가더",
+  "en": "Tempest Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050009",
+  "tw": "渾沌臂甲",
+  "kr": "혼돈의 가더",
+  "en": "Chaos Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050010",
+  "tw": "光明臂甲",
+  "kr": "광명의 가더",
+  "en": "Luminous Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050011",
+  "tw": "戰線臂甲",
+  "kr": "전선의 가더",
+  "en": "Frontline Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050012",
+  "tw": "侵入者臂甲",
+  "kr": "침입자의 가더",
+  "en": "Intruder Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050013",
+  "tw": "浪人臂甲",
+  "kr": "떠돌이의 가더",
+  "en": "Vagabond Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050014",
+  "tw": "閃耀的奧里哈康臂甲",
+  "kr": "빛나는 오리하르콘 가더",
+  "en": "Splendent Orichalcum Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050015",
+  "tw": "匠人奧里哈康臂甲",
+  "kr": "장인의 오리하르콘 가더",
+  "en": "Expert's Orichalcum Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050026",
+  "tw": "微風臂甲",
+  "kr": "산들바람의 가더",
+  "en": "Wind Breeze Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050027",
+  "tw": "清晨臂甲",
+  "kr": "새벽의 가더",
+  "en": "Dawn Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050029",
+  "tw": "偽裝者臂甲",
+  "kr": "위장자의 가더",
+  "en": "Facade Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050033",
+  "tw": "追趕者臂甲",
+  "kr": "쫓는 자의 가더",
+  "en": "Chaser Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050034",
+  "tw": "昔日傭兵團長臂甲",
+  "kr": "옛 용병단장의 가더",
+  "en": "Old Mercenary Commander Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115050036",
+  "tw": "異鄉人臂甲",
+  "kr": "이방인의 가더",
+  "en": "Outsider Guard",
+  "cat": "가더",
+  "grade": "Rare"
+ },
+ {
+  "id": "115060001",
+  "tw": "老舊臂甲",
+  "kr": "낡은 가더",
+  "en": "Worn Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060008",
+  "tw": "訓練用臂甲",
+  "kr": "훈련용 가더",
+  "en": "Training Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060017",
+  "tw": "被遺忘的臂甲",
+  "kr": "잊혀진 가더",
+  "en": "Forgotten Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060018",
+  "tw": "河邊臂甲",
+  "kr": "강가의 가더",
+  "en": "Riverside Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060021",
+  "tw": "陰影臂甲",
+  "kr": "그늘의 가더",
+  "en": "Shade Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060022",
+  "tw": "幻夢臂甲",
+  "kr": "환몽의 가더",
+  "en": "Phantasm Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060023",
+  "tw": "奧里哈康臂甲",
+  "kr": "오리하르콘 가더",
+  "en": "Orichalcum Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060025",
+  "tw": "大地臂甲",
+  "kr": "대지의 가더",
+  "en": "Earth Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060026",
+  "tw": "黎明臂甲",
+  "kr": "여명의 가더",
+  "en": "Twilight Guard",
+  "cat": "가더",
+  "grade": "Common"
+ },
+ {
+  "id": "115060028",
+  "tw": "奇緣臂甲",
+  "kr": "기연의 가더",
+  "en": "Strange Karma Guard",
+  "cat": "가더",
+  "grade": "Common"
+ }
+]

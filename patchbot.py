@@ -158,6 +158,17 @@ def skill_names():
             **FIXED}
 
 
+def item_names():
+    """Ten trang bi (items_db.json, TW/KR/EN tu gamewith TW/KR)."""
+    base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+    rows = load(os.path.join(base, "items_db.json"), [])
+    return {x["tw"]: x["en"] for x in rows if isinstance(x, dict) and x.get("tw") and x.get("en")}
+
+
+def all_names():
+    return {**item_names(), **skill_names()}
+
+
 def latest_updates():
     d = json.loads(http(API + "/article/search/moreArticle?isVote=false&moreSize=10&moreDirection=BEFORE&previousArticleId=0"))
     return [(a["id"], a["title"]) for a in d["contentList"] if "更新" in a["title"] and "新聞" in a["title"]]
@@ -187,6 +198,7 @@ def translate(aid, title):
         raise RuntimeError("Chua co OPENCODE_API_KEY (dat trong Secrets cua repo GitHub).")
     text, tiles = article_parts(aid)
     table = skill_names()
+    lookup = all_names()
     system = PROMPT + "\n".join(f"{z} = {e}" for z, e in table.items())
     parts = [("image", "image/jpeg", t) for t in tiles]
     parts.append(f"Tieu de: {title}\nChu trong bai (neu co): {text[:4000]}")
@@ -206,7 +218,7 @@ def translate(aid, title):
         return out
 
     zh = ask(parts[:-1] + [OCR], None)
-    found = names_in(zh + text, table)
+    found = names_in(zh + text, lookup)
     must = "Tên riêng có trong bài này (dùng đúng, đủ, không thay bằng tên khác):\n" + "\n".join(f"{z} = {e}" for z, e in found)
     best = None
     skills = re.findall(r"【([^】]+)】", zh)
@@ -238,7 +250,7 @@ def translate(aid, title):
                 missing = [m for m in missing if not (m.startswith("tên ") and m.replace("tên ", "").lower() in out.lower())]
         except Exception as ex:
             print("fix pass loi:", ex, flush=True)
-    for z, e in sorted(table.items(), key=lambda x: -len(x[0])):
+    for z, e in sorted(lookup.items(), key=lambda x: -len(x[0])):
         out = out.replace(z, e)
     if HAN.search(out) or THAI.search(out):
         out = ask(["Trong văn bản tiếng Việt sau còn sót vài chữ Trung, Hàn hoặc Thái. Thay mỗi cụm đó bằng tên tiếng Anh chính thức "
