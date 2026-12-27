@@ -35,8 +35,10 @@ Quy tắc bắt buộc:
 - Viết tiếng Việt CÓ DẤU đầy đủ. Không còn chữ Hán nào trong bản dịch.
 - Tên riêng (class, skill, dungeon, vật phẩm, trang bị, tiền tệ, vật liệu, hiệu ứng, chế độ chơi, boss, NPC, địa danh): GIỮ NGUYÊN TIẾNG ANH theo BẢNG TÊN bên dưới. KHÔNG dịch tên riêng hay tên vật phẩm sang tiếng Việt, KHÔNG tự chế tên tiếng Anh mới.
 - Tên vật phẩm (kể cả rương, vé, nguyên liệu, tiền, danh hiệu) luôn viết bằng tiếng Anh, kể cả trong danh sách phần thưởng. "(刻印)" trong tên vật phẩm viết là "(Bound)".
-- Tên không có trong bảng: nếu là tên vật phẩm/skill/hệ thống thì dùng tên tiếng Anh chính thức của game nếu biết chắc; nếu không chắc thì mô tả ngắn bằng tiếng Việt trong ngoặc, KHÔNG tự đặt tên tiếng Anh mới và KHÔNG dịch tên riêng thành tên tiếng Việt.
-- Tên pass/sự kiện không có trong bảng: bỏ hẳn tên riêng, chỉ gọi chung là "sự kiện Giáng Sinh", "Daeva Pass mới"...
+- Tên không có trong bảng: KHÔNG được tự chế tên tiếng Anh, KHÔNG phiên âm và KHÔNG dịch tên riêng sang tiếng Việt. Tên boss/NPC/địa danh không có trong bảng thì TUYỆT ĐỐI không viết tên riêng (kể cả phiên âm); chỉ ghi vai trò như "boss giữa", "boss cuối", "boss 1", "boss 2", "boss 3", "NPC". Nếu là vật phẩm thì ghi mô tả tiếng Việt ngắn trong ngoặc; nếu là skill/hệ thống thì dùng tên tiếng Anh chính thức của game nếu biết chắc, không chắc thì mô tả ngắn trong ngoặc.
+- Giữ đúng ý khẳng định/phủ định và con số của bài gốc: "giữ nguyên" thì viết "giữ nguyên", "tăng" thì viết "tăng", "giảm" thì viết "giảm"; không tự đổi ý, không thêm hay bớt điều kiện.
+- Tên pass/sự kiện không có trong bảng: bỏ hẳn tên riêng, chỉ gọi chung là "sự kiện Giáng Sinh", "Daeva Pass mới"... TUYỆT ĐỐI không dịch tên pass/sự kiện sang tiếng Việt và không đặt tên mới cho nó.
+- Tiêu đề mục và tên chế độ/phó bản/hệ thống phải giữ đúng tên tiếng Anh trong bảng, không dịch sang tiếng Việt. Ví dụ: "CONQUEST: HOLLOW ARCANIS", "TRANSCENDENCE: FROST WIND CANYON", "EMPYREAN PRAYER: COMPASS", "NIGHTMARE", "RIFT OF TIME AND SPACE", "CLASS CHANGES", "OTHER CHANGES", "DAEVA PASS".
 - Phần class: trình bày đúng theo MẪU CLASS bên dưới. Tên class chỉ viết tiếng Anh (viết "Gladiator", không viết "Đấu sĩ"). Không thêm nhãn kiểu "Kỹ năng khắc ấn", "chủ động/bị động".
 - Mọi chữ Trung có trong bảng (kể cả hiệu ứng như 跌打損傷, 萎縮, 強擊) PHẢI viết đúng tên Anh tương ứng, không dịch nghĩa. Đọc kỹ tên skill ở cột bên trái từng bảng.
 - Dịch từng dòng một, giữ đúng mọi con số, ngày giờ, PVE hay PVP, tăng hay giảm, thêm hay bỏ. Không tóm lược mất ý, không thêm ý.
@@ -180,31 +182,27 @@ def article_parts(aid):
 
 
 def translate(aid, title):
-    from google import genai  # noqa: F401
-    from google.genai import types
     cfg = {**app.DEFAULT, **app.load_cfg()}
-    if not cfg.get("gemini_key"):
-        raise RuntimeError("Chua co key Gemini (mo app > Cai dat).")
+    if not cfg.get("oa_key"):
+        raise RuntimeError("Chua co OPENCODE_API_KEY (dat trong Secrets cua repo GitHub).")
     text, tiles = article_parts(aid)
     table = skill_names()
     system = PROMPT + "\n".join(f"{z} = {e}" for z, e in table.items())
-    parts = [types.Part.from_bytes(data=t, mime_type="image/jpeg") for t in tiles]
+    parts = [("image", "image/jpeg", t) for t in tiles]
     parts.append(f"Tieu de: {title}\nChu trong bai (neu co): {text[:4000]}")
     def ask(contents, system):
-        conf = types.GenerateContentConfig(system_instruction=system, max_output_tokens=24000, temperature=0,
-                                           thinking_config=types.ThinkingConfig(thinking_budget=2048))
         for wait in (30, 90, 180, None):   # bot chay ngam: qua tai thi cho roi thu lai
             try:
-                r = app.gem_gen(cfg["gemini_key"], cfg["gemini_model"], contents, conf)
+                r = app.llm_gen(cfg["oa_key"], cfg["oa_base"], cfg["oa_model"], system, contents)
                 break
             except Exception as e:
-                if wait is None or not any(x in str(e) for x in ("503", "UNAVAILABLE", "429", "500")):
+                if wait is None or not any(x in str(e) for x in ("503", "UNAVAILABLE", "429", "500", "502", "504")):
                     raise
-                print(f"Gemini dang ban, cho {wait}s...", flush=True)
+                print(f"Model dang ban, cho {wait}s...", flush=True)
                 time.sleep(wait)
         out = (r.text or "").strip()
         if not out:
-            raise RuntimeError("Gemini tra ve rong.")
+            raise RuntimeError("Model tra ve rong.")
         return out
 
     zh = ask(parts[:-1] + [OCR], None)
@@ -215,10 +213,10 @@ def translate(aid, title):
     for attempt in range(3):
         out = ask(parts + [must], system)
         left = len(HAN.findall(out))
-        missing = [table[s.strip()] for s in skills if s.strip() in table and table[s.strip()] not in out]
+        missing = [table[s.strip()] for s in skills if s.strip() in table and table[s.strip()].lower() not in out.lower()]
         missing += ["mục ngày " + d for d in missing_dates(zh, out)]
         for z, e in found:   # ten vat pham / ten rieng phai giu tieng Anh
-            if e != "(Bound)" and e not in out and e not in [m.replace("tên ", "") for m in missing]:
+            if e != "(Bound)" and e.lower() not in out.lower() and e not in [m.replace("tên ", "") for m in missing]:
                 missing.append("tên " + e)
         if best is None or (len(missing), left) < best[0]:
             best = ((len(missing), left), out, missing)
@@ -229,6 +227,17 @@ def translate(aid, title):
             break   # chi con sot chu Han: sua rieng ben duoi, khoi dich lai ca bai
         must += "\nBản trước còn thiếu: " + ", ".join(missing)
     _, out, missing = best
+    fix_names = [m.replace("tên ", "") for m in missing if m.startswith("tên ")]
+    if fix_names:   # sua rieng cac ten vat pham / ten rieng con thieu
+        try:
+            fixed = ask(["Văn bản sau còn dùng sai hoặc thiếu các tên tiếng Anh sau: " + ", ".join(fix_names) +
+                         ". Hãy thay các tên tiếng Việt tương ứng trong văn bản bằng đúng các tên tiếng Anh này. "
+                         "Giữ nguyên mọi nội dung khác, không bỏ dòng nào, không thêm ý, trả về toàn bộ văn bản:\n\n" + out], None)
+            if fixed and len(HAN.findall(fixed)) <= len(HAN.findall(out)):
+                out = fixed
+                missing = [m for m in missing if not (m.startswith("tên ") and m.replace("tên ", "").lower() in out.lower())]
+        except Exception as ex:
+            print("fix pass loi:", ex, flush=True)
     for z, e in sorted(table.items(), key=lambda x: -len(x[0])):
         out = out.replace(z, e)
     if HAN.search(out) or THAI.search(out):

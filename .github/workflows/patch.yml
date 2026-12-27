@@ -23,7 +23,7 @@ jobs:
       - run: python run.py
         env:
           APPDATA: ${{ runner.temp }}
-          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
       - name: Luu danh sach bai da gui
         if: always()

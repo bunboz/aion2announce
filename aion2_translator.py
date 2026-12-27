@@ -1,27 +1,56 @@
-"""Phan toi thieu patchbot.py can khi chay tren GitHub Actions (key lay tu Secrets)."""
-import os, time
+"""Client goi model qua OpenCode Go (OpenAI-compatible) cho patchbot.
 
-DEFAULT = {"gemini_key": "", "gemini_model": "gemini-2.5-flash"}
+Can bien moi truong OPENCODE_API_KEY (OpenCode Go key). Tuy chon:
+OPENCODE_BASE (mac dinh https://opencode.ai/inference/go/openai/v1),
+OPENCODE_MODEL (mac dinh deepseek-v4.1-flash-fast).
+"""
+import base64, json, os, urllib.error, urllib.request
+
+DEFAULT = {
+    "oa_key": "",
+    "oa_base": "https://opencode.ai/inference/go/openai/v1",
+    "oa_model": "deepseek-v4.1-flash-fast",
+}
+SESSION = "aion2-patchbot"
+UA = "aion2announce/1.0"
 
 
 def load_cfg():
-    return {"gemini_key": os.environ.get("GEMINI_KEY", "").strip()}
+    return {
+        "oa_key": (os.environ.get("OPENCODE_API_KEY") or os.environ.get("OPENCODE_GO_KEY") or "").strip(),
+        "oa_base": (os.environ.get("OPENCODE_BASE") or DEFAULT["oa_base"]).strip().rstrip("/"),
+        "oa_model": (os.environ.get("OPENCODE_MODEL") or DEFAULT["oa_model"]).strip(),
+    }
 
 
-def gem_gen(key, model, contents, config):
-    """Thu lan luot cac model: key moi khong con duoc dung 2.5 (404), hoac model dang qua tai."""
-    from google import genai
-    client, last = genai.Client(api_key=key), None
-    for i, mdl in enumerate((model, "gemini-3.5-flash", "gemini-3.5-flash-lite")):
-        try:
-            r = client.models.generate_content(model=mdl, contents=contents, config=config)
-            print("model:", mdl, flush=True)
-            return r
-        except Exception as e:
-            if getattr(e, "code", None) not in (404, 429, 500, 503, 504):
-                raise
-            print(mdl, "loi", e.code, flush=True)
-            if last is None or e.code != 404:   # giu loi "qua tai" de patchbot cho roi thu lai
-                last = e
-            time.sleep(2 * (i + 1))
-    raise last
+class Reply:
+    def __init__(self, text):
+        self.text = text
+
+
+def llm_gen(key, base, model, system, parts, max_tokens=24000):
+    """parts: list cua str (text) hoac tuple ("image", mime, bytes). Tra ve object co .text."""
+    content = []
+    for part in parts:
+        if isinstance(part, str):
+            if part:
+                content.append({"type": "text", "text": part})
+        else:
+            _, mime, data = part
+            url = "data:%s;base64,%s" % (mime, base64.b64encode(data).decode("ascii"))
+            content.append({"type": "image_url", "image_url": {"url": url}})
+    messages = []
+    if system:
+        messages.append({"role": "system", "content": system})
+    messages.append({"role": "user", "content": content})
+    body = json.dumps({"model": model, "messages": messages, "max_tokens": max_tokens, "temperature": 0}).encode("utf-8")
+    req = urllib.request.Request(base + "/chat/completions", data=body, headers={
+        "Content-Type": "application/json", "Accept": "application/json", "Authorization": "Bearer " + key,
+        "User-Agent": UA, "x-opencode-session": SESSION})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            j = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("%s %s" % (e.code, e.read().decode("utf-8", "replace")[:300]))
+    msg = (j.get("choices") or [{}])[0].get("message") or {}
+    return Reply((msg.get("content") or "").strip())
