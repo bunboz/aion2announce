@@ -19,28 +19,32 @@ THAI = re.compile(r"[฀-๿가-힣]+")   # chu Thai / chu Han Quoc lot vao
 # Ten da kiem chung (nguoi dung xac nhan, hoac doi chieu questlog ban KR/TW)
 FIXED = {"劍星": "Gladiator", "守護星": "Templar", "殺星": "Assassin", "弓星": "Ranger", "魔道星": "Sorcerer",
          "精靈星": "Spiritmaster", "治癒星": "Cleric", "護法星": "Chanter", "拳星": "Fighter",
-         "永恆寶石": "Quna", "基納": "Kinah", "奧德能量": "Od", "超越": "Transcendence", "聖域": "Sanctuary",
+         "永恆寶石": "Quna", "基納": "Kinah", "奧德能量": "Od Energy",
+         "遠征": "Conquest", "超越": "Transcendence", "聖域": "Sanctuary", "惡夢": "Nightmare",
          "諾伊蘭隱藏的遺產": "Noiran's Hidden Legacy", "穆斯費爾聖杯": "Chalice of Muspel", "樹古慶典": "Shugo Festa",
+         "主神祈願": "Empyrean Prayer", "靈魂刻印": "Soul Sync", "強擊": "Double Chance",
+         "傷害增幅": "Damage Boost", "傷害耐性": "Damage Tolerance", "武器傷害增幅": "Weapon Damage Boost",
+         "刻印": "(Bound)",
          "跌打損傷": "Wounded", "萎縮": "Shrink", "破碎": "Pulverize", "連環拳": "Chain Fist", "迴旋腳": "Sweeping Kick",
-         "地面強擊": "Ground Smash", "巨大憤怒": "Massive Rage", "暴走": "Rampage",
-         "延續的旅程": "pass năng lượng Od mới"}
+         "地面強擊": "Ground Smash", "巨大憤怒": "Massive Rage", "暴走": "Rampage"}
 
 PROMPT = """Đây là bài tin cập nhật của game AION 2 (server Đài Loan), nội dung nằm trong các ảnh, cắt liên tiếp từ trên xuống (có thể lặp vài dòng ở chỗ nối).
-Hãy dịch TOÀN BỘ sang tiếng Việt cho người chơi Việt.
+Hãy dịch TOÀN BỘ sang tiếng Việt cho người chơi Việt, theo kiểu THÔNG BÁO NGẮN GỌN, DỄ HIỂU, ĐẦY ĐỦ cho mọi người.
 
 Quy tắc bắt buộc:
-- Viết tiếng Việt CÓ DẤU đầy đủ. Không còn chữ Hán nào.
-- Tên riêng (class, skill, dungeon, vật phẩm, hiệu ứng, pass, chế độ chơi): CHỈ dùng tên tiếng Anh trong BẢNG TÊN bên dưới.
-  Tên không có trong bảng: không được tự đặt tên tiếng Anh và không dịch thành tên riêng; chỉ mô tả bằng tiếng Việt thường (ví dụ "một buff lửa", "pass năng lượng Od mới", "chế độ xâm nhập trong Shugo Festa").
-- Tên pass, tên sự kiện không có trong bảng: bỏ hẳn tên, kể cả trong tiêu đề và trong ngoặc kép (không viết bản dịch của tên đó). Tiêu đề mục dùng đúng tên Anh trong bảng, không dịch tên dungeon.
+- Viết tiếng Việt CÓ DẤU đầy đủ. Không còn chữ Hán nào trong bản dịch.
+- Tên riêng (class, skill, dungeon, vật phẩm, trang bị, tiền tệ, vật liệu, hiệu ứng, chế độ chơi, boss, NPC, địa danh): GIỮ NGUYÊN TIẾNG ANH theo BẢNG TÊN bên dưới. KHÔNG dịch tên riêng hay tên vật phẩm sang tiếng Việt, KHÔNG tự chế tên tiếng Anh mới.
+- Tên vật phẩm (kể cả rương, vé, nguyên liệu, tiền, danh hiệu) luôn viết bằng tiếng Anh, kể cả trong danh sách phần thưởng. "(刻印)" trong tên vật phẩm viết là "(Bound)".
+- Tên không có trong bảng: nếu là tên vật phẩm/skill/hệ thống thì dùng tên tiếng Anh chính thức của game nếu biết chắc; nếu không chắc thì mô tả ngắn bằng tiếng Việt trong ngoặc, KHÔNG tự đặt tên tiếng Anh mới và KHÔNG dịch tên riêng thành tên tiếng Việt.
+- Tên pass/sự kiện không có trong bảng: bỏ hẳn tên riêng, chỉ gọi chung là "sự kiện Giáng Sinh", "Daeva Pass mới"...
 - Phần class: trình bày đúng theo MẪU CLASS bên dưới. Tên class chỉ viết tiếng Anh (viết "Gladiator", không viết "Đấu sĩ"). Không thêm nhãn kiểu "Kỹ năng khắc ấn", "chủ động/bị động".
-- Mọi chữ Trung có trong bảng (kể cả hiệu ứng như 跌打損傷, 萎縮) PHẢI viết đúng tên Anh tương ứng, không dịch nghĩa. Đọc kỹ tên skill ở cột bên trái từng bảng.
+- Mọi chữ Trung có trong bảng (kể cả hiệu ứng như 跌打損傷, 萎縮, 強擊) PHẢI viết đúng tên Anh tương ứng, không dịch nghĩa. Đọc kỹ tên skill ở cột bên trái từng bảng.
 - Dịch từng dòng một, giữ đúng mọi con số, ngày giờ, PVE hay PVP, tăng hay giảm, thêm hay bỏ. Không tóm lược mất ý, không thêm ý.
-- Thuật ngữ: Damage Boost, Damage Tolerance, Front Attack, Back Attack, Block, Block Penetration, "khắc ấn" (烙印), "chuyên hóa" (特化).
+- Thuật ngữ chỉ số: Damage Boost, Damage Tolerance, Weapon Damage Boost, Double Chance, Perfect, Multi-Hit, Front Attack, Back Attack, Block, Block Penetration, Stun, Taunt, Specialization, Stigma, Soul Sync.
 - Dịch đủ MỌI mục của bài, kể cả mục sắp cập nhật (COMING SOON) và lịch áp dụng. Ngày viết dạng 16/12/2026.
 - Bỏ phần lưu ý pháp lý cuối bài.
-- Viết CHI TIẾT và DỄ HIỂU, câu ngắn, giọng tự nhiên như người chơi nói với nhau; không dịch kiểu từng chữ.
-  Đầu mỗi thay đổi class ghi một nhãn:
+- Viết CHI TIẾT và DỄ HIỂU, câu ngắn, giọng tự nhiên như thông báo cho người chơi; không dịch kiểu từng chữ; giải thích ngắn trong ngoặc thuật ngữ khó ở lần xuất hiện đầu. Không bịa thêm tác dụng mà bài không nói.
+- Đầu mỗi thay đổi class ghi một nhãn:
   [BUFF] CHỈ khi con số tăng giảm rõ ràng theo hướng có lợi (sát thương, hút máu, thời gian hiệu ứng có lợi tăng; hồi chiêu, tiêu hao giảm).
   [NERF] CHỈ khi con số tăng giảm rõ ràng theo hướng bất lợi.
   [ĐỔI] cho MỌI trường hợp còn lại: đổi hiệu ứng này sang hiệu ứng khác, thêm hoặc bỏ hiệu ứng, sửa lỗi, hình ảnh, âm thanh,
@@ -53,8 +57,15 @@ Quy tắc bắt buộc:
     Cũ: hút máu 5%
   "Mới" chỉ ghi trạng thái mới, "Cũ" chỉ ghi trạng thái cũ. Chỉ nói "tăng X%" mà không có trước/sau thì viết một dòng. Bài không nói trước đó thế nào thì viết một dòng "[ĐỔI] Tên Skill: nội dung", không tự bịa phần Cũ.
   Một skill có nhiều thay đổi thì mỗi thay đổi một cụm riêng với nhãn riêng.
-  Thuật ngữ khó thì giải thích ngắn trong ngoặc ở lần xuất hiện đầu. Không bịa thêm tác dụng mà bài không nói.
-- Văn bản thuần: mở đầu bằng "TÓM TẮT NHANH" (3-6 gạch đầu dòng), sau đó từng mục có tiêu đề IN HOA; phần class chia theo từng class theo MẪU CLASS. Không dùng bảng, không markdown.
+
+TRÌNH BÀY (bắt buộc):
+- Văn bản thuần, KHÔNG dùng bảng, KHÔNG dùng markdown (không **, không #, không backtick).
+- Mở đầu bằng dòng "TÓM TẮT NHANH", dưới đó 3-6 dòng bắt đầu bằng "- ", mỗi dòng một ý lớn, dễ hiểu cho người không đọc bản gốc.
+- Sau đó đi lần lượt từng mục theo đúng thứ tự bài gốc. Mỗi mục có tiêu đề IN HOA trên một dòng riêng, cách mục trước bằng một dòng trống.
+- Trong mỗi mục, mỗi ý một dòng bắt đầu bằng "- ". Ý phụ lùi vào 2 dấu cách, cũng bắt đầu bằng "- ". Không viết thành đoạn văn dài.
+- Thông tin dạng thẻ/bảng trong bài gốc (cấp, chiến lực, số người, độ khó, số lần, thời gian, giá...) viết thành dòng "- Tên mục: giá trị", giữ đủ mọi giá trị, không bỏ sót.
+- Phần class: mỗi class một dòng tên class (chỉ tên class, ví dụ "Gladiator"); dưới đó mỗi thay đổi một dòng theo MẪU CLASS.
+- Phần sự kiện/pass: ghi rõ Thời gian, Giá, Điều kiện (nếu có); danh sách thưởng thì mỗi vật phẩm một dòng.
 
 MẪU CLASS (bắt buộc; "Mới" và "Cũ" luôn nằm trên hai dòng riêng, không viết "từ A lên B" trong một câu):
 Gladiator
@@ -138,9 +149,11 @@ def save(path, obj):
 
 
 def skill_names():
-    """Ten skill ban KR/TW (questlog.gg, en-nc/zh-nc), luu san trong names_twkr.json."""
-    path = os.path.join(getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__))), "names_twkr.json")
-    return {**load(path, {}), **FIXED}
+    """Ten skill (names_twkr.json) + ten vat pham/he thong (names_items.json) + FIXED."""
+    base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+    return {**load(os.path.join(base, "names_twkr.json"), {}),
+            **load(os.path.join(base, "names_items.json"), {}),
+            **FIXED}
 
 
 def latest_updates():
@@ -204,6 +217,9 @@ def translate(aid, title):
         left = len(HAN.findall(out))
         missing = [table[s.strip()] for s in skills if s.strip() in table and table[s.strip()] not in out]
         missing += ["mục ngày " + d for d in missing_dates(zh, out)]
+        for z, e in found:   # ten vat pham / ten rieng phai giu tieng Anh
+            if e != "(Bound)" and e not in out and e not in [m.replace("tên ", "") for m in missing]:
+                missing.append("tên " + e)
         if best is None or (len(missing), left) < best[0]:
             best = ((len(missing), left), out, missing)
         if not missing and left <= 15:
@@ -216,15 +232,16 @@ def translate(aid, title):
     for z, e in sorted(table.items(), key=lambda x: -len(x[0])):
         out = out.replace(z, e)
     if HAN.search(out) or THAI.search(out):
-        out = ask(["Trong văn bản tiếng Việt sau còn sót vài chữ Trung, Hàn hoặc Thái. Thay mỗi cụm đó bằng mô tả tiếng Việt thường "
-                   "(không đặt tên tiếng Anh). Giữ nguyên mọi phần khác, trả về toàn bộ văn bản.\n\n" + out], None)
+        out = ask(["Trong văn bản tiếng Việt sau còn sót vài chữ Trung, Hàn hoặc Thái. Thay mỗi cụm đó bằng tên tiếng Anh chính thức "
+                   "nếu là tên riêng/vật phẩm; nếu không thì mô tả tiếng Việt ngắn trong ngoặc (không đặt tên tiếng Anh mới). "
+                   "Giữ nguyên mọi phần khác, trả về toàn bộ văn bản.\n\n" + out], None)
     if len(HAN.findall(out)) > 15:
         raise RuntimeError("Ban dich con nhieu chu Han, khong gui. Thu lai sau.")
     if missing:
         out += "\n\nCẦN KIỂM TRA LẠI trong bài gốc (có thể thiếu): " + ", ".join(missing)
     out = labels(tidy(out))
     out = re.sub(r"(?mi)^(\s*-?\s*)Kỹ năng (chủ động/bị động|khắc ấn)\s+(?=[A-Z(])", r"\1", out)
-    return f"AION 2 (Đài Loan) - BẢN DỊCH CẬP NHẬT\nNguồn: {VIEW}{aid}\nBản dịch máy, hãy đối chiếu bài gốc.\n\n{out}\n"
+    return f"AION 2 (TW) - BẢN TIN CẬP NHẬT\nNguồn: {VIEW}{aid}\nBản dịch tham khảo từ tin chính thức Đài Loan (tên riêng và vật phẩm giữ tiếng Anh).\n\n{out}\n"
 
 
 def post(webhook, content, name, data, ctype):
@@ -239,7 +256,7 @@ def post(webhook, content, name, data, ctype):
 def send(webhook, aid, text):
     """Gui tom tat + file .txt day du vao kenh Discord."""
     m = re.search(r"TÓM TẮT NHANH.*?(?=\n\n|\Z)", text, re.S | re.I)
-    msg = f"📢 **AION 2 TW có bản cập nhật mới**\n<{VIEW}{aid}>\n\n{(m.group(0) if m else '')}"[:1900]
+    msg = f"📢 **AION 2 (TW) - CẬP NHẬT MỚI**\n<{VIEW}{aid}>\n📄 Bản dịch đầy đủ: file đính kèm.\n\n{(m.group(0) if m else '')}"[:1990]
     post(webhook, msg, "aion2_cap_nhat.txt", text.encode("utf-8-sig"), "text/plain; charset=utf-8")
 
 
