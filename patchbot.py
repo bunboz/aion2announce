@@ -42,7 +42,7 @@ Quy tắc bắt buộc:
 - Phần class: trình bày đúng theo MẪU CLASS bên dưới. Tên class chỉ viết tiếng Anh (viết "Gladiator", không viết "Đấu sĩ"). Không thêm nhãn kiểu "Kỹ năng khắc ấn", "chủ động/bị động".
 - Mọi chữ Trung có trong bảng (kể cả hiệu ứng như 跌打損傷, 萎縮, 強擊) PHẢI viết đúng tên Anh tương ứng, không dịch nghĩa. Đọc kỹ tên skill ở cột bên trái từng bảng.
 - Dịch từng dòng một, giữ đúng mọi con số, ngày giờ, PVE hay PVP, tăng hay giảm, thêm hay bỏ. Không tóm lược mất ý, không thêm ý.
-- Thuật ngữ chỉ số: Damage Boost, Damage Tolerance, Weapon Damage Boost, Double Chance, Perfect, Multi-Hit, Front Attack, Back Attack, Block, Block Penetration, Stun, Taunt, Specialization, Stigma, Soul Sync.
+- Thuật ngữ chỉ số: Damage Boost, Damage Tolerance, Weapon Damage Boost, Double Chance, Double Resist, Perfect Chance, Multi-Hit Chance, Endurance, Endurance Penetration, Regeneration, Front Attack, Back Attack, Block, Block Penetration, Stun, Taunt, Specialization, Stigma, Soul Sync.
 - Dịch đủ MỌI mục của bài, kể cả mục sắp cập nhật (COMING SOON) và lịch áp dụng. Ngày viết dạng 16/12/2026.
 - Bỏ phần lưu ý pháp lý cuối bài.
 - Viết CHI TIẾT và DỄ HIỂU, câu ngắn, giọng tự nhiên như thông báo cho người chơi; không dịch kiểu từng chữ; giải thích ngắn trong ngoặc thuật ngữ khó ở lần xuất hiện đầu. Không bịa thêm tác dụng mà bài không nói.
