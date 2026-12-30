@@ -7,7 +7,8 @@ import io, json, os, re, sys, time, urllib.request
 
 import aion2_translator as app
 
-API = "https://api-tw-community.ncsoft.com/aion2_tw/board/cm_story_zh"
+BASE = "https://api-tw-community.ncsoft.com/aion2_tw/board"
+BOARDS = ("cm_story_zh", "update_zh")   # tin tuan [新聞] + bai cap nhat chi tiet [說明]
 VIEW = "https://tw.ncsoft.com/aion2/board/cm_story/view?articleId="
 HEAD = {"User-Agent": "Mozilla/5.0", "Referer": "https://tw.ncsoft.com/"}
 DIR = os.path.join(os.environ.get("APPDATA", os.path.expanduser("~")), "Aion2ChatTranslator")
@@ -174,14 +175,30 @@ def all_names():
 
 
 def latest_updates():
-    d = json.loads(http(API + "/article/search/moreArticle?isVote=false&moreSize=10&moreDirection=BEFORE&previousArticleId=0"))
-    return [(a["id"], a["title"]) for a in d["contentList"] if "更新" in a["title"] and "新聞" in a["title"]]
+    found = {}
+    for board in BOARDS:
+        d = json.loads(http(f"{BASE}/{board}/article/search/moreArticle?isVote=false&moreSize=10&moreDirection=BEFORE&previousArticleId=0"))
+        for a in d.get("contentList") or []:
+            if "更新" in a["title"] and "新聞" in a["title"]:
+                ts = ((a.get("timestamps") or {}).get("postedEpoch")) or 0
+                found[a["id"]] = (ts, a["id"], a["title"])
+    return [(aid, title) for _, aid, title in sorted(found.values(), reverse=True)]
+
+
+def article_page(aid):
+    """-> (html, link bai goc)"""
+    for board in BOARDS:
+        art = json.loads(http(f"{BASE}/{board}/article/{aid}")).get("article")
+        if art:
+            pat = (art.get("categoryBoard") or {}).get("boardUrlPattern") or VIEW + "{articleId}"
+            return art["content"]["content"], pat.replace("{articleId}", aid)
+    raise RuntimeError(f"Khong tim thay bai {aid}")
 
 
 def article_parts(aid):
-    """-> (van ban, [anh JPEG da cat nho])"""
+    """-> (van ban, [anh JPEG da cat nho], link bai goc)"""
     from PIL import Image
-    html = json.loads(http(f"{API}/article/{aid}"))["article"]["content"]["content"]
+    html, link = article_page(aid)
     text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
     tiles = []
     for src in dict.fromkeys(re.findall(r'<img[^>]+src="(https://[^"]+playnccdn\.com/[^"]+)"', html)):
@@ -193,14 +210,14 @@ def article_parts(aid):
             tile = im.crop((0, top, im.width, min(im.height, top + 1600)))
             tile.resize((tile.width * 3 // 2, tile.height * 3 // 2), Image.LANCZOS).save(buf, "JPEG", quality=92)
             tiles.append(buf.getvalue())
-    return text, tiles
+    return text, tiles, link
 
 
 def translate(aid, title):
     cfg = {**app.DEFAULT, **app.load_cfg()}
     if not cfg.get("oa_key"):
         raise RuntimeError("Chua co OPENCODE_API_KEY (dat trong Secrets cua repo GitHub).")
-    text, tiles = article_parts(aid)
+    text, tiles, link = article_parts(aid)
     table = skill_names()
     lookup = all_names()
     system = PROMPT + "\n".join(f"{z} = {e}" for z, e in table.items())
@@ -266,7 +283,7 @@ def translate(aid, title):
         out += "\n\nCẦN KIỂM TRA LẠI trong bài gốc (có thể thiếu): " + ", ".join(missing)
     out = labels(tidy(out))
     out = re.sub(r"(?mi)^(\s*-?\s*)Kỹ năng (chủ động/bị động|khắc ấn)\s+(?=[A-Z(])", r"\1", out)
-    return f"AION 2 (TW) - BẢN TIN CẬP NHẬT\nNguồn: {VIEW}{aid}\nBản dịch tham khảo từ tin chính thức Đài Loan (tên riêng và vật phẩm giữ tiếng Anh).\n\n{out}\n"
+    return f"AION 2 (TW) - BẢN TIN CẬP NHẬT\nNguồn: {link}\nBản dịch tham khảo từ tin chính thức Đài Loan (tên riêng và vật phẩm giữ tiếng Anh).\n\n{out}\n"
 
 
 def post(webhook, content, name, data, ctype):
@@ -280,8 +297,9 @@ def post(webhook, content, name, data, ctype):
 
 def send(webhook, aid, text):
     """Gui tom tat + file .txt day du vao kenh Discord."""
-    m = re.search(r"TÓM TẮT NHANH.*?(?=\n\n|\Z)", text, re.S | re.I)
-    msg = f"📢 **AION 2 (TW) - CẬP NHẬT MỚI**\n<{VIEW}{aid}>\n📄 Bản dịch đầy đủ: file đính kèm.\n\n{(m.group(0) if m else '')}"[:1990]
+    src = re.search(r"^Nguồn: (\S+)", text, re.M)
+    sm = re.search(r"TÓM TẮT NHANH.*?(?=\n\n|\Z)", text, re.S | re.I)
+    msg = f"📢 **AION 2 (TW) - CẬP NHẬT MỚI**\n<{src.group(1) if src else VIEW + aid}>\n📄 Bản dịch đầy đủ: file đính kèm.\n\n{(sm.group(0) if sm else '')}"[:1990]
     post(webhook, msg, "aion2_cap_nhat.txt", text.encode("utf-8-sig"), "text/plain; charset=utf-8")
 
 
